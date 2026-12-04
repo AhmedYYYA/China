@@ -1,85 +1,45 @@
 {
   "asOfDate": "2026-12-04",
-  "method": "Phase 2 in-memory reconciliation and structural checks, not application QA or full source verification.",
+  "method": "M01 composite attachment metadata checks only; previous phase validation remains in Git history. No application tests.",
   "checks": [
     {
-      "label": "Unique company IDs",
+      "label": "User source reference unique",
       "passed": true
     },
     {
-      "label": "Unique participation IDs",
+      "label": "All new assertions linked to source",
       "passed": true
     },
     {
-      "label": "Unique location IDs",
+      "label": "Ten unique panel records",
       "passed": true
     },
     {
-      "label": "Unique reference IDs",
+      "label": "No panel geometry or routing accepted",
       "passed": true
     },
     {
-      "label": "Unique assertion IDs",
+      "label": "No raw asset redistributed",
       "passed": true
     },
     {
-      "label": "Unique crosswalk IDs",
+      "label": "No previous map accepted",
       "passed": true
     },
     {
-      "label": "Participation relationships resolve",
+      "label": "Existing booth conflicts retained",
       "passed": true
     },
     {
-      "label": "Location and crosswalk relationships resolve",
+      "label": "Original directory and current original floor plan still pending",
       "passed": true
     },
     {
-      "label": "Assertion source links resolve",
-      "passed": true
-    },
-    {
-      "label": "Assertion links resolve",
-      "passed": true
-    },
-    {
-      "label": "Superseded assertions retained",
-      "passed": true
-    },
-    {
-      "label": "Both conflicting records retain alternatives, no accepted label",
-      "passed": true
-    },
-    {
-      "label": "Published filter arithmetic",
-      "passed": true
-    },
-    {
-      "label": "Official denominator and coverage unset",
-      "passed": true
-    },
-    {
-      "label": "No route geometry or verified routing",
-      "passed": true
-    },
-    {
-      "label": "No asset marked accepted",
-      "passed": true
-    },
-    {
-      "label": "No invented classification",
-      "passed": true
-    },
-    {
-      "label": "No staged records promoted",
-      "passed": true
-    },
-    {
-      "label": "Version consistency",
+      "label": "Versions consistent",
       "passed": true
     }
   ],
-  "passed": 19,
+  "passed": 9,
   "failed": 0,
   "applicationTests": "NOT RUN"
 }

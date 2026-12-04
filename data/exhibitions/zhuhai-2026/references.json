@@ -307,6 +307,21 @@
       "usageRights": "link_only_no_asset_redistribution",
       "limitations": "Reports a public directory announcement on 2026-11-26; not original document and does not establish a count.",
       "revision": 1
+    },
+    {
+      "id": "REF-023",
+      "title": "User-supplied Airshow China 2026 composite exhibition plans",
+      "issuer": "Airshow China branding visible; actual issuer and original revision not authenticated",
+      "sourceKind": "S5",
+      "urlOrFilename": "IMG_6225.webp",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": "Ten plan panels",
+      "access": "user_attachment_visually_reviewed",
+      "usageRights": "not_established_metadata_only",
+      "limitations": "217 × 1536 pixels; legible high-level headings and repeated printed December 2026 event dates; booth text mostly unreadable, no authenticated revision, original dimensions, map scale, public access or redistribution rights. Original WeChat connection asserted by conversation context, not independently authenticated.",
+      "sha256": "04c28938ed7199f3ce2af7533ecc06cc5d7e56632bd7b8ebd3ac7bb91fbfa5ac",
+      "revision": 1
     }
   ],
   "assertions": [
@@ -2859,6 +2874,101 @@
       "checkedDate": "2026-12-04",
       "checkedBy": "AI source review; owner review pending",
       "rationale": "Candidate for manual identity or label reconciliation; no new location or entity merger accepted.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0147",
+      "subjectType": "Evidence",
+      "subjectId": "MAP-LEAD-005",
+      "fieldPath": "printedExhibitionDateRange",
+      "value": [
+        "2026-12-07",
+        "2026-12-13"
+      ],
+      "sourceIds": [
+        "REF-023"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual review; owner review pending",
+      "rationale": "Printed on composite panel headers; corroborates existing event date record, not the publication or plan revision date.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0148",
+      "subjectType": "Evidence",
+      "subjectId": "MAP-LEAD-005",
+      "fieldPath": "pixelDimensions",
+      "value": {
+        "width": 217,
+        "height": 1536
+      },
+      "sourceIds": [
+        "REF-023"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual review; owner review pending",
+      "rationale": "Read from source file using image decoder.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0149",
+      "subjectType": "Evidence",
+      "subjectId": "MAP-LEAD-005",
+      "fieldPath": "panelHeadings",
+      "value": [
+        {
+          "id": "FP01",
+          "title": "Aviation and Aerospace Halls 1–7"
+        },
+        {
+          "id": "FP02",
+          "title": "Hall 8"
+        },
+        {
+          "id": "FP03",
+          "title": "Halls 9–10"
+        },
+        {
+          "id": "FP04",
+          "title": "Halls 11–13"
+        },
+        {
+          "id": "FP05",
+          "title": "Chalet plan — Halls 12–13"
+        },
+        {
+          "id": "FP06",
+          "title": "Hall 14"
+        },
+        {
+          "id": "FP07",
+          "title": "Chalet plan — Blocks A–D"
+        },
+        {
+          "id": "FP08",
+          "title": "Chalet plan — Block E"
+        },
+        {
+          "id": "FP09",
+          "title": "Chalet plan — Airshow Complex"
+        },
+        {
+          "id": "FP10",
+          "title": "Lianzhou Unmanned Systems Exhibition Zone"
+        }
+      ],
+      "sourceIds": [
+        "REF-023"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual review; owner review pending",
+      "rationale": "Manual visual reading of headings; not an authoritative complete map inventory.",
       "supersedesId": null,
       "revision": 1
     }

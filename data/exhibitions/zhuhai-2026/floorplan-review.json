@@ -1,0 +1,145 @@
+{
+  "asOfDate": "2026-12-04",
+  "recordStatus": "draft",
+  "sourceId": "REF-023",
+  "sourceFile": "IMG_6225.webp",
+  "sha256": "04c28938ed7199f3ce2af7533ecc06cc5d7e56632bd7b8ebd3ac7bb91fbfa5ac",
+  "dimensions": {
+    "width": 217,
+    "height": 1536
+  },
+  "printedEventDates": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "panels": [
+    {
+      "id": "FP01",
+      "title": "Aviation and Aerospace Halls 1–7",
+      "kind": "exhibition_halls",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP02",
+      "title": "Hall 8",
+      "kind": "exhibition_hall",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP03",
+      "title": "Halls 9–10",
+      "kind": "exhibition_halls",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP04",
+      "title": "Halls 11–13",
+      "kind": "exhibition_halls",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP05",
+      "title": "Chalet plan — Halls 12–13",
+      "kind": "business_meeting_area",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP06",
+      "title": "Hall 14",
+      "kind": "exhibition_hall",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP07",
+      "title": "Chalet plan — Blocks A–D",
+      "kind": "business_meeting_area",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP08",
+      "title": "Chalet plan — Block E",
+      "kind": "business_meeting_area",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP09",
+      "title": "Chalet plan — Airshow Complex",
+      "kind": "business_meeting_area",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    },
+    {
+      "id": "FP10",
+      "title": "Lianzhou Unmanned Systems Exhibition Zone",
+      "kind": "exhibition_zone",
+      "sourceId": "REF-023",
+      "headingStatus": "direct_observation",
+      "originalRevision": null,
+      "geometry": null,
+      "publicAccessStatus": "unverified",
+      "acceptedForRouting": false,
+      "recordStatus": "draft"
+    }
+  ],
+  "limitations": [
+    "Publication/revision date unknown",
+    "Booth labels mostly illegible; no booth-level cross-check attempted",
+    "No original directory included",
+    "No calibrated geometry or verified public visitor access",
+    "Asset redistribution permission not established"
+  ],
+  "rawAssetCommitted": false
+}

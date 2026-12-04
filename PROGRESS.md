@@ -34,3 +34,6 @@ Draft package 0.1.0-staging staged on develop. 30 organisations, 23 source-repor
 
 ## M01 Phase 2 — 2026-12-04
 Version 0.2.0-staging: 1125 secondary listing count arithmetically reconciled, not officially audited; 20 existing record crosswalks and two conflicting labels. 22 source records, 146 assertions, 19 checks passed. Current original directory and floor-plan retrieval blocked; no full import or geometry, no G02 approval, no deployment.
+
+## M01 composite map review — 2026-12-04
+User-supplied low-resolution December-dated plan received: ten panel headings inventoried, 9 targeted metadata checks passed. Dataset 0.2.1-staging; original directory and current high-resolution authenticated floor plans remain outstanding. No geometry, booth changes, raw asset redistribution or deployment.

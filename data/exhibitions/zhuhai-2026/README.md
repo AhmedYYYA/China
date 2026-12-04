@@ -14,3 +14,7 @@ Review manifest.json, quality.json, references.json and validation.json before a
 ## Phase 2 — 0.2.0-staging
 
 30 organisation records retained. 20 crosswalk candidates checked; 14 existing labels match secondary transcriptions, two conflict, and four require identity or label review. The source-reported 1,125 count is internally consistent (first and last number observed, 18 reported filter totals sum to 1,125) but the full official list, row-by-row audit and current floor-plan originals are not acquired. 21 records retain nonconflicting reported labels, two are in conflict, seven have no reported label. None are verified for routing. See reconciliation.json. 19 structural checks passed. No deployment.
+
+## User-provided composite — 0.2.1-staging
+
+Received IMG_6225.webp (217 × 1536 pixels). Ten high-level plan headings are legible and repeat the December event dates. Original map revision, individual booth assignments, original directory and asset rights remain unverified. See floorplan-review.json. No raw image or geometry committed. 9 targeted metadata checks passed; no application tests.

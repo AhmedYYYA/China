@@ -459,7 +459,7 @@
   "visitorEdges": [],
   "mapAssets": [],
   "verifiedForRouting": false,
-  "reason": "Current organiser map and reuse rights not verified; historical or unresolved references only. Two booth conflicts require manual review. No verified routes.",
+  "reason": "User-supplied December-dated composite received; exact original revision and detailed booth data remain unverified. Prior booth conflicts unresolved. No routing or geometry accepted.",
   "mapAcquisitionLeads": [
     {
       "id": "MAP-LEAD-001",
@@ -488,6 +488,23 @@
       "status": "cutoff_reported_original_unavailable",
       "reportedCutoff": "2026-11-27",
       "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-005",
+      "sourceId": "REF-023",
+      "status": "user_composite_received_headings_readable",
+      "currentRevision": null,
+      "printedEventDates": [
+        "2026-12-07",
+        "2026-12-13"
+      ],
+      "accepted": false,
+      "assertionIds": [
+        "AST-0147",
+        "AST-0148",
+        "AST-0149"
+      ],
+      "notes": "No booth-level verification or route geometry. Original high-resolution plans required."
     }
   ]
 }

@@ -350,6 +350,23 @@
       "status": "cutoff_reported_original_unavailable",
       "reportedCutoff": "2026-11-27",
       "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-005",
+      "sourceId": "REF-023",
+      "status": "user_composite_received_headings_readable",
+      "currentRevision": null,
+      "printedEventDates": [
+        "2026-12-07",
+        "2026-12-13"
+      ],
+      "accepted": false,
+      "assertionIds": [
+        "AST-0147",
+        "AST-0148",
+        "AST-0149"
+      ],
+      "notes": "No booth-level verification or route geometry. Original high-resolution plans required."
     }
   ],
   "originalDirectoryAcquired": false,
@@ -360,5 +377,6 @@
     "Publish map assets",
     "Enable automated visitor routes"
   ],
-  "note": "A full official directory or rights-cleared copy is required for row-level ingestion. No external source files were downloaded or republished."
+  "note": "A full official directory or rights-cleared copy is required for row-level ingestion. No external source files were downloaded or republished.",
+  "userCompositeReceived": true
 }

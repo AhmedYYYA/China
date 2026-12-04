@@ -11,8 +11,8 @@
   "unlocated": 7,
   "verifiedRoutingLocations": 0,
   "classificationAssociations": 0,
-  "sourceRecords": 22,
-  "fieldAssertions": 146,
+  "sourceRecords": 23,
+  "fieldAssertions": 149,
   "identityReviewCandidates": 6,
   "officialDirectoryTotal": null,
   "directoryCoveragePercent": null,
@@ -23,5 +23,7 @@
   "secondaryDirectoryClaimedRows": 1125,
   "secondaryDirectoryFilterSum": 1125,
   "originalDirectoryAcquired": false,
-  "currentFloorPlansAcquired": false
+  "currentFloorPlansAcquired": false,
+  "userCompositePanels": 10,
+  "userCompositeReceived": true
 }

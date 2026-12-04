@@ -44,3 +44,6 @@ Private development repository: `AhmedYYYA/China`. All nine decisions and G01 ba
 
 ## M05 local engineering review
 Run `node tests/run-m05.mjs` and `node scripts/build-m05.mjs` from repository root. Open `dist-m05/portable.html` locally in a capable browser; web output is in `dist-m05/web/`. No deployment authorised. See `docs/M05_ENGINEERING.md` for scope, tests and limitations.
+
+## M06 local review
+Run `node tests/run-m06.mjs`, `node tests/run-m06-ui.mjs`, and `node scripts/build-m06.mjs` from repository root. The build writes `dist-m06/portable.html` and `dist-m06/web/` locally, refuses existing output directory, and does not deploy. See `docs/M06_ENGINEERING.md`.

@@ -1,0 +1,41 @@
+{
+  "version": "0.3.0-administrative",
+  "sourceCommit": "603f80db6dc1618d87848f8f4c4c458796af8c91",
+  "execution": "Actual V8 execution using migrated M01 dataset, generated editions, simulated document, and memory storage. Browser and Node wrappers not run.",
+  "checks": [
+    {
+      "name": "Both editions compile with administrative module",
+      "passed": true
+    },
+    {
+      "name": "Portable has no external runtime dependencies",
+      "passed": true
+    },
+    {
+      "name": "Actual staged source package preserved in both editions",
+      "passed": true
+    },
+    {
+      "name": "Planner and note forms render",
+      "passed": true
+    },
+    {
+      "name": "All six workspaces remain accessible",
+      "passed": true
+    },
+    {
+      "name": "Unsaved note survives navigation and explicit save",
+      "passed": true
+    },
+    {
+      "name": "Draft revision and completion through UI",
+      "passed": true
+    },
+    {
+      "name": "Language change and directory retained",
+      "passed": true
+    }
+  ],
+  "passed": 8,
+  "failed": 0
+}

@@ -480,6 +480,35 @@
                 "type": "integer",
                 "minimum": 1,
                 "maximum": 2147483647
+              },
+              "administrativeChecklist": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100,
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                    },
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 500
+                    },
+                    "completed": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "title",
+                    "completed"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 1000
               }
             },
             "required": [

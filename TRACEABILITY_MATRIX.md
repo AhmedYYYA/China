@@ -70,3 +70,6 @@ Verified existing M04 commit ddc847215550e576fb6d3a880a7eb6cf7a3c0133 on private
 
 ## M05 component evidence
 25/25 checks in tests/m05-results.json: source row conservation, directory search/filter/page/card/table, profiles/source links, six workspaces, localisation/context persistence, data governance and backup/update/rollback, dual builds and no portable remote dependencies. Preliminary component evidence for relevant FR/UX requirements only; no full AT closure. Native browser/device and all formal acceptance tests remain outstanding.
+
+## M06 preliminary component evidence
+23 controller checks in tests/m06-results.json; 8 interface/build checks in tests/m06-ui-results.json. Covers generic appointment constraints, checklist and standalone note transactions, revision history, explicit draft recovery, private backup round trip, stale-write rejection, source conservation and build syntax. No full formal AT closure; prior suites not rerun. Native browser and integration acceptance remain pending.

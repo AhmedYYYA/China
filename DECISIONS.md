@@ -40,3 +40,6 @@ Owner conditionally accepted M03 and authorised application foundation on develo
 
 ## M05 authorisation
 Owner conditionally accepted M04 with documented storage and browser testing requirements and authorised M05 only on develop. No deployment. Integration choices: reuse M03 CSS and M04 controller, separate M05 build entry preserving M03/M04; no change to D01–D09 or release gate. Remaining workflows and verification requirements retained.
+
+## M06 authorisation
+Owner conditionally accepted M05 and authorised M06 personal administrative scheduling, appointments, checklists, completion and note capture on develop only, no deployment. Engineering choice: optional DayPlan administrativeChecklist instead of a new mandatory collection; existing standalone VisitRecord and Appointment entities; explicit saved drafts, not automatic persistence of every keystroke. Approved requirements remain recorded, and outstanding broader workflows are not waived.

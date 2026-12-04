@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs';
 import {migrateM01} from '../schemas/m02-contract.mjs';
 import {M04_INPUTS,renderBuilds} from '../src/core/build.mjs';
 const input=Object.fromEntries(M04_INPUTS.map(k=>[k,JSON.parse(readFileSync(new URL('../data/exhibitions/zhuhai-2026/'+k,import.meta.url),'utf8'))]));
-const modules=['schemas/m02-contract.mjs','src/services/storage.mjs','src/core/foundation.mjs','src/components/foundation-ui.mjs'].map(p=>readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+const modules=['schemas/m02-contract.mjs','src/services/storage.mjs','src/modules/administrative.mjs','src/core/foundation.mjs','src/components/foundation-ui.mjs'].map(p=>readFileSync(new URL('../'+p,import.meta.url),'utf8'));
 const style=readFileSync(new URL('../src/styles/foundation.css',import.meta.url),'utf8');
 const seed=migrateM01(input),out=renderBuilds(seed,modules,style,'test-m04');
 const checks=[];function check(name,fn){try{if(!fn())throw Error("false");checks.push({name,passed:true});}catch(e){checks.push({name,passed:false,error:e.message});}}

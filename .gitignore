@@ -26,3 +26,6 @@ tvp-staging-data*.json
 
 # Local M05 review builds (not deployment artifacts)
 dist-m05/
+
+# Local M06 builds (not deployment artifacts)
+dist-m06/

@@ -1,7 +1,7 @@
 
 import {makeContract,validatePackage,parsePackage,previewPublicUpdate,applyPublicUpdate} from "../../schemas/m02-contract.mjs";
 import {COPY} from "../services/storage.mjs";
-import {applyAdministrativeCommand} from "../modules/administrative.mjs";
+import {applyAdministrativeCommand,applyKnowledgeCommand} from "../modules/administrative.mjs";
 const FOUNDATION_VERSION="0.1.1-foundation";
 function requirePackage(p,type,context=null){
  if(!p||p.packageType!==type)throw Error("incorrect package scope");
@@ -53,6 +53,7 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
    requirePackage(w,"private",s.publicPackage);return write({privateWorkspace:w});
   },
   async administrative(command){const s=active(),w=applyAdministrativeCommand(s.privateWorkspace,s.publicPackage,command,clock());requirePackage(w,"private",s.publicPackage);return write({privateWorkspace:w});},
+  async knowledge(command){const s=active(),w=applyKnowledgeCommand(s.privateWorkspace,s.publicPackage,command,clock(),s.revision);requirePackage(w,"private",s.publicPackage);return write({privateWorkspace:w});},
   previewPublic(text){const s=active(),p=requirePackage(parsePackage(text),"public");return previewPublicUpdate(s.publicPackage,p,s.privateWorkspace);},
   async updatePublic(text,approved=false){
    const s=active(),next=requirePackage(parsePackage(text),"public");

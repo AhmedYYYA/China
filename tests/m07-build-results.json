@@ -1,0 +1,28 @@
+{
+  "milestone": "M07",
+  "version": "0.4.0-knowledge",
+  "testedBase": "8b1c5fb1c91ba753fbdcc538b4d7711419659b67",
+  "execution": "Actual V8 in-memory dual-edition generation and syntax/static checks on migrated M01 data. No browser or Node filesystem wrapper executed.",
+  "checks": [
+    {
+      "name": "Both editions compile with knowledge controller",
+      "passed": true
+    },
+    {
+      "name": "Portable has no external runtime dependencies",
+      "passed": true
+    },
+    {
+      "name": "Actual staged public source package preserved",
+      "passed": true
+    },
+    {
+      "name": "M07 label and no seeded private records",
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "portableCharacters": 1157520,
+  "browserTests": "NOT RUN"
+}

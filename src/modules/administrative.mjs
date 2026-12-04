@@ -31,4 +31,53 @@ function applyAdministrativeCommand(workspace,pub,command,now){
  }
  return w;
 }
-export {applyAdministrativeCommand};
+
+const ADMIN_REPORT_TYPES=["daily","meeting","gap","executive","final"];
+function applyKnowledgeCommand(workspace,pub,command,now,snapshotRevision){
+ const w=COPY(workspace),r=w.records,event=pub.records.exhibitions.find(x=>x.id===pub.eventId),c=command;
+ if(!event||!c||typeof c!=="object")throw Error("invalid knowledge command");
+ const txt=(v,max=12000,required=false)=>{if(typeof v!=="string"||v.length>max||required&&!v.trim())throw Error("invalid text");return v.trim();};
+ const choice=(v,values)=>{if(!values.includes(v))throw Error("invalid choice");return v;};
+ const due=v=>{if(v===null||v==="")return null;if(typeof v!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(v)||!Number.isFinite(Date.parse(v+"T00:00:00Z"))||new Date(v+"T00:00:00Z").toISOString().slice(0,10)!==v)throw Error("invalid date");return v;};
+ const by=(k,id)=>{const x=r[k].find(x=>x.id===id);if(!x)throw Error("record not found");return x;};
+ const source=id=>{if(!pub.records.references.some(x=>x.id===id))throw Error("unknown source");return id;};
+ const note=id=>{const n=by("visitRecords",id);if(n.eventId!==event.id||n.visitId!==null||n.participationId!==null)throw Error("standalone local note required");return n;};
+ const make=(k,id,values)=>{if(typeof id!=="string"||!/^KN-[A-Za-z0-9_-]{1,65}$/.test(id)||Object.values(r).some(xs=>xs.some(x=>x.id===id)))throw Error("invalid or duplicate knowledge ID");const x={id,revision:1,createdAt:now,updatedAt:now,...values};r[k].push(x);audit(k,x,null,"Created local knowledge record");return x;};
+ const audit=(k,x,prev,reason)=>{r.workspaceRevisions.push({id:"REV-"+x.id+"-"+x.revision,revision:1,createdAt:now,updatedAt:now,entityType:k,entityId:x.id,previousRevision:prev,newRevision:x.revision,changedAt:now,reason});};
+ const change=(k,x,values,reason)=>{const prev=x.revision;Object.assign(x,values);x.revision++;x.updatedAt=now;audit(k,x,prev,reason);};
+ switch(c.type){
+ case "question":make("questions",c.id,{text:txt(c.text,12000,true),category:"Q10",classificationCodes:[],companyIds:[],active:true});break;
+ case "questionActive":{const q=by("questions",c.id);if(typeof c.active!=="boolean")throw Error("invalid active flag");change("questions",q,{active:c.active},"Question availability changed");break;}
+ case "answer":{const q=by("questions",c.questionId);if(!q.active||q.category!=="Q10"||q.companyIds.length||q.classificationCodes.length)throw Error("general active question required");
+ const n=c.noteId?note(c.noteId):null;if(n&&n.status!=="draft")throw Error("link answers to draft notes only");
+ const status=choice(c.status,["unanswered","partial","answered","requires_verification"]),body=txt(c.text??"",12000,status!=="unanswered");
+ if(status==="unanswered"&&body)throw Error("unanswered record must not contain answer");
+ const a=make("answers",c.id,{questionId:q.id,visitRecordId:n?.id??null,text:body,status,sourceIds:c.sourceId?[source(c.sourceId)]:[],evidenceIds:[],reviewStatus:"unverified"});
+ if(n)change("visitRecords",n,{questionAnswerIds:[...n.questionAnswerIds,a.id]},"General answer linked");break;}
+ case "answerEdit":{const a=by("answers",c.id),q=by("questions",a.questionId);if(q.category!=="Q10"||q.companyIds.length||q.classificationCodes.length)throw Error("general question required");if(a.visitRecordId&&note(a.visitRecordId).status!=="draft")throw Error("completed note answer locked");const status=choice(c.status,["unanswered","partial","answered","requires_verification"]),body=txt(c.text??"",12000,status!=="unanswered");if(status==="unanswered"&&body)throw Error("unanswered record must not contain answer");change("answers",a,{text:body,status,sourceIds:c.sourceId?[source(c.sourceId)]:[],reviewStatus:"unverified"},"Answer revised");break;}
+ case "reference":{const n=note(c.noteId);if(n.status!=="draft")throw Error("link references to draft notes only");const sid=source(c.sourceId);if(n.evidenceIds.some(id=>by("evidence",id).sourceId===sid))throw Error("reference already linked");const e=make("evidence",c.id,{kind:"reference",title:txt(c.title,500,true),description:txt(c.description??""),capturedAt:now,sourceId:sid,assetId:null,linkedEntityIds:[n.id],permissionStatus:"unknown",verificationStatus:"unverified"});change("visitRecords",n,{evidenceIds:[...n.evidenceIds,e.id]},"Reference metadata linked");break;}
+ case "gap":make("gaps",c.id,{subject:txt(c.subject,500,true),companyId:null,classificationCodes:[],reason:txt(c.reason??""),priority:choice(c.priority,["high","medium","low"]),owner:txt(c.owner??""),dueDate:due(c.dueDate??null),evidenceIds:[],status:"open",closureReason:""});break;
+ case "gapStatus":{const g=by("gaps",c.id);if(g.companyId!==null||g.classificationCodes.length)throw Error("general administrative gap required");const transitions={open:["requested","closed"],requested:["received","open","closed"],received:["under_review","requested","closed"],under_review:["closed","requested"],closed:["open"]};const status=choice(c.status,transitions[g.status]);const reason=status==="closed"?txt(c.reason,12000,true):"";change("gaps",g,{status,closureReason:reason},"Administrative gap status changed");break;}
+ case "followUp":{const g=c.gapId?by("gaps",c.gapId):null;if(g&&(g.companyId!==null||g.classificationCodes.length))throw Error("general gap required");make("followUps",c.id,{gapId:g?.id??null,companyId:null,action:txt(c.action,12000,true),owner:txt(c.owner??""),dueDate:due(c.dueDate??null),status:"open",notes:txt(c.notes??"")});break;}
+ case "followStatus":{const f=by("followUps",c.id);if(f.companyId!==null)throw Error("general follow-up required");const transitions={open:["in_progress","closed","cancelled"],in_progress:["closed","cancelled","open"],closed:["open"],cancelled:["open"]};change("followUps",f,{status:choice(c.status,transitions[f.status])},"Administrative follow-up status changed");break;}
+ case "report":{const reportType=choice(c.reportType,ADMIN_REPORT_TYPES),lang=choice(c.language,["en","ar"]),l=(en,ar)=>lang==="ar"?ar:en,day=c.date?due(c.date):null;if(reportType==="daily"&&(!day||day<event.startDate||day>event.endDate))throw Error("daily report requires event date");if(reportType!=="daily"&&day)throw Error("date scope only for daily report");
+ const localDay=instant=>{const p=new Intl.DateTimeFormat("en-CA",{timeZone:event.timeZone,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date(instant));return ["year","month","day"].map(k=>p.find(x=>x.type===k).value).join("-");};
+ const sourceIds=new Set(),sections=[],add=(title,body)=>sections.push({title,body:txt(body,12000)}),rows=r.visitRecords.filter(n=>n.eventId===event.id&&n.visitId===null&&n.participationId===null&&(!day||localDay(n.recordedAt)===day)); 
+ const appointments=r.appointments.filter(a=>a.eventId===event.id&&a.participationId===null&&a.locationId===null&&a.visitId===null&&(!day||a.date===day));
+ add(l("Identity and limitations","الهوية والقيود"),"© 2026 Ahmed Younis Alhammadi\n"+event.nameEn+"\n"+l("Dataset","البيانات")+": "+pub.datasetVersion+"\n"+l("Source workspace revision","مراجعة مساحة العمل")+": "+snapshotRevision+"\n"+l("Private administrative draft; source attendance and map verification remain unresolved. Personal statements are not independently verified.","مسودة إدارية خاصة؛ الحضور والمخططات قيد التحقق. الملاحظات الشخصية ليست حقائق متحققة.")+(day?"\n"+day+"\n"+l("Notes filtered by event-local recording date.","الملاحظات مصفاة بتاريخ التسجيل المحلي للمعرض."):""));
+ const lines=(a,fn)=>a.length?a.map(fn).join("\n"):l("No records.","لا توجد سجلات.");
+ if(reportType!=="gap")add(l("General appointments","المواعيد العامة"),lines(appointments,a=>a.id+" | "+a.date+" "+a.startTime+" | "+a.title+" | "+a.status));
+ if(["daily","executive","final"].includes(reportType))add(l("Personal notes — unverified","الملاحظات الشخصية — غير متحققة"),lines(rows,n=>{const refs=n.evidenceIds.map(id=>by("evidence",id)).filter(e=>e.kind==="reference"&&e.sourceId);for(const e of refs)sourceIds.add(e.sourceId);return n.id+" ["+n.status+"] "+n.title+"\n"+(n.summary??"")+"\n"+(n.observation??"")+"\n"+refs.map(e=>e.id+" / "+e.sourceId).join(", ");}));
+ if(["gap","executive","final"].includes(reportType)){add(l("Outstanding administrative information","المعلومات الإدارية المعلقة"),lines(r.gaps.filter(g=>g.companyId===null&&!g.classificationCodes.length),g=>g.id+" | "+g.subject+" | "+g.status+" | "+(g.dueDate??l("Unknown","غير معلوم"))));add(l("Follow-up actions","إجراءات المتابعة"),lines(r.followUps.filter(f=>f.companyId===null),f=>f.id+" | "+f.action+" | "+f.status+" | "+(f.dueDate??l("Unknown","غير معلوم"))));}
+ if(["executive","final"].includes(reportType))add(l("General question records — unverified","سجلات الأسئلة العامة — غير متحققة"),lines(r.answers.filter(a=>{const q=by("questions",a.questionId);return q.category==="Q10"&&!q.companyIds.length&&!q.classificationCodes.length;}),a=>{a.sourceIds.forEach(id=>sourceIds.add(id));return a.id+" | "+by("questions",a.questionId).text+" | "+a.status+" | "+(a.text??"")+" | "+a.sourceIds.join(", ");}));
+ add(l("Source references","المراجع"),lines([...sourceIds],id=>id+" | "+pub.records.references.find(x=>x.id===id).title));
+ make("reports",c.id,{eventId:event.id,reportType,title:txt(c.title,500,true),scope:day??"event administrative workspace",generatedAt:now,sections,sourceIds:[...sourceIds],status:"draft",snapshotRevision});break;}
+ case "reportEdit":{const p=by("reports",c.id);if(p.status!=="draft"||p.eventId!==event.id||!ADMIN_REPORT_TYPES.includes(p.reportType))throw Error("editable local draft required");if(!Number.isInteger(c.index)||c.index<=0||c.index>=p.sections.length-1)throw Error("identity and source register are locked");const sections=COPY(p.sections);sections[c.index].body=txt(c.body);change("reports",p,{sections},"Report draft edited; user text unverified");break;}
+ case "reportApprove":{const p=by("reports",c.id);if(p.status!=="draft"||p.eventId!==event.id||!ADMIN_REPORT_TYPES.includes(p.reportType)||c.approved!==true)throw Error("explicit draft approval required");change("reports",p,{status:"approved"},"Owner approved local report; not factual verification or publication");break;}
+ default:throw Error("unknown knowledge command");
+ }
+ return w;
+}
+function localReportExport(p){return JSON.stringify({type:"private-administrative-report",warning:"Private report; personal statements unverified; approval is not publication or fact verification.",report:p},null,2);}
+
+export {applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport};

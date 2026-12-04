@@ -1,0 +1,58 @@
+{
+  "milestone": "M07",
+  "version": "0.4.0-knowledge",
+  "testedBase": "8b1c5fb1c91ba753fbdcc538b4d7711419659b67",
+  "execution": "Actual V8 execution of revised UI with simulated document, memory adapter, and simulated print/download actions. Not actual browser, print/PDF or IndexedDB testing.",
+  "checks": [
+    {
+      "name": "Six knowledge tabs and original capture form render",
+      "passed": true
+    },
+    {
+      "name": "Create local draft from existing capture workflow",
+      "passed": true
+    },
+    {
+      "name": "Question input survives tab switch and saves",
+      "passed": true
+    },
+    {
+      "name": "Independent answer saves with source",
+      "passed": true
+    },
+    {
+      "name": "Reference links to draft note",
+      "passed": true
+    },
+    {
+      "name": "Gap and linked follow-up creation",
+      "passed": true
+    },
+    {
+      "name": "History search shows escaped note and excludes nonmatching query",
+      "passed": true
+    },
+    {
+      "name": "Generate and edit saved report",
+      "passed": true
+    },
+    {
+      "name": "Declined approval leaves report draft",
+      "passed": true
+    },
+    {
+      "name": "Approved local report and explicit export",
+      "passed": true
+    },
+    {
+      "name": "Print contains selected report only",
+      "passed": true
+    },
+    {
+      "name": "Language toggle and all six workspaces retained",
+      "passed": true
+    }
+  ],
+  "passed": 12,
+  "failed": 0
+}

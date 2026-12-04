@@ -1,0 +1,106 @@
+{
+  "milestone": "M07",
+  "version": "0.4.0-knowledge",
+  "testedBase": "8b1c5fb1c91ba753fbdcc538b4d7711419659b67",
+  "execution": "Actual V8 execution of revised modules against migrated M01 fixture with memory storage. Native browser/IndexedDB and physical-device tests not run.",
+  "checks": [
+    {
+      "name": "Create reusable general question",
+      "passed": true
+    },
+    {
+      "name": "Blank and duplicate questions rejected",
+      "passed": true
+    },
+    {
+      "name": "Save two independent answers",
+      "passed": true
+    },
+    {
+      "name": "Invalid source or answer state rejected",
+      "passed": true
+    },
+    {
+      "name": "Answer editing does not promote verification",
+      "passed": true
+    },
+    {
+      "name": "Inactive question rejects new answer",
+      "passed": true
+    },
+    {
+      "name": "Saved draft accepts linked reference metadata",
+      "passed": true
+    },
+    {
+      "name": "Duplicate source link and unknown note rejected",
+      "passed": true
+    },
+    {
+      "name": "Answer linked bidirectionally to draft",
+      "passed": true
+    },
+    {
+      "name": "Completed note rejects new links",
+      "passed": true
+    },
+    {
+      "name": "Create general gap and due date",
+      "passed": true
+    },
+    {
+      "name": "Invalid due date rejected",
+      "passed": true
+    },
+    {
+      "name": "Gap status sequence and closure reason",
+      "passed": true
+    },
+    {
+      "name": "Follow-up linked and closed",
+      "passed": true
+    },
+    {
+      "name": "Invalid gap link rejected",
+      "passed": true
+    },
+    {
+      "name": "Five local administrative report types generated",
+      "passed": true
+    },
+    {
+      "name": "Report source and uncertainty retained",
+      "passed": true
+    },
+    {
+      "name": "Report edits preserve identity and source register",
+      "passed": true
+    },
+    {
+      "name": "Explicit approval and locked approved report",
+      "passed": true
+    },
+    {
+      "name": "Arabic report and daily date validation",
+      "passed": true
+    },
+    {
+      "name": "Local export contains selected report only",
+      "passed": true
+    },
+    {
+      "name": "Backup round trip preserves knowledge history",
+      "passed": true
+    },
+    {
+      "name": "Public source package unchanged",
+      "passed": true
+    },
+    {
+      "name": "No binary assets or public promotions",
+      "passed": true
+    }
+  ],
+  "passed": 24,
+  "failed": 0
+}

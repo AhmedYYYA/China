@@ -1,0 +1,92 @@
+{
+  "milestone": "M05",
+  "testedCommit": "9ba3ecf7c3d3784d94f5abe31d9aba5a809a19d1",
+  "sourceDataset": "0.5.0-staging",
+  "scope": "Re-executed the first 20 workspace component checks from tests/run-m05.mjs against current develop source with actual migrated fixture, memory adapter and simulated document. Build-specific checks excluded from this re-run; previous 25-check report retained. Native browser/IndexedDB/PWA and physical-device tests not run.",
+  "checks": [
+    {
+      "name": "Integrated startup validates actual data",
+      "passed": true
+    },
+    {
+      "name": "Memory fallback clearly visible",
+      "passed": true
+    },
+    {
+      "name": "Opening screen appears only after boot",
+      "passed": true
+    },
+    {
+      "name": "Six-second timer and skip",
+      "passed": true
+    },
+    {
+      "name": "Actual source row conservation",
+      "passed": true
+    },
+    {
+      "name": "All six workspace renderers",
+      "passed": true
+    },
+    {
+      "name": "All six mobile navigation entries",
+      "passed": true
+    },
+    {
+      "name": "General directory search via global form",
+      "passed": true
+    },
+    {
+      "name": "Country filter and empty state",
+      "passed": true
+    },
+    {
+      "name": "Card and table views",
+      "passed": true
+    },
+    {
+      "name": "Pagination bounds",
+      "passed": true
+    },
+    {
+      "name": "Source profile provenance",
+      "passed": true
+    },
+    {
+      "name": "Profile location remains under review",
+      "passed": true
+    },
+    {
+      "name": "Language persists through foundation transaction",
+      "passed": true
+    },
+    {
+      "name": "Context preference persists without hiding workspaces",
+      "passed": true
+    },
+    {
+      "name": "Governance shows real issues and unknown official total",
+      "passed": true
+    },
+    {
+      "name": "Invalid local backup rejected without mutation",
+      "passed": true
+    },
+    {
+      "name": "Valid private restore uses controller",
+      "passed": true
+    },
+    {
+      "name": "Public update retains private preferences and rollback",
+      "passed": true
+    },
+    {
+      "name": "No source association promoted by UI",
+      "passed": true
+    }
+  ],
+  "passed": 20,
+  "failed": 0,
+  "ownerM05Acceptance": "PENDING",
+  "note": "Current branch already contains M06 implementation and its historical acceptance note. This request authorises M05 only; no M06 acceptance inferred and no M06 implementation changed."
+}

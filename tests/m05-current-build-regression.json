@@ -1,0 +1,32 @@
+{
+  "milestone": "M05",
+  "testedCommit": "9ba3ecf7c3d3784d94f5abe31d9aba5a809a19d1",
+  "execution": "Actual in-memory generation from current branch modules, CSS and actual migrated M01 data; syntax/static checks only",
+  "checks": [
+    {
+      "name": "Both editions generated and same bundle",
+      "passed": true
+    },
+    {
+      "name": "Generated code parses",
+      "passed": true
+    },
+    {
+      "name": "Portable no remote runtime dependency",
+      "passed": true
+    },
+    {
+      "name": "Generated seed conserved exactly",
+      "passed": true
+    },
+    {
+      "name": "Build retains approved identity and fallback",
+      "passed": true
+    }
+  ],
+  "passed": 5,
+  "failed": 0,
+  "portableCharacters": 1130571,
+  "webFiles": 7,
+  "browserTests": "NOT RUN"
+}

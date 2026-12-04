@@ -1,0 +1,30 @@
+# Decision register
+
+**Baseline:** 1.0.0-spec · 4 December 2026 · Owner-approved requirements; not a software release.
+
+The owner retains final approval authority. The owner explicitly approved all nine decisions, including final ratification of D02, and authorised documentation-only M00 initialisation in AhmedYYYA/China after private visibility was verified. This does not authorise deployment, approve final mockups or certify implementation.
+
+| ID | Decision | Status | Binding outcome |
+|---|---|---|---|
+| D01 | Database scope C | Approved | Complete obtainable public directory, dedicated L01–L11 filter; no invented entries. |
+| D02 | Adaptive depth C | Approved | Basic profiles for all; enriched relevant profiles; expand any record. |
+| D03 | Hybrid mapping C | Approved | Official map reference plus verified interactive public visitor features. |
+| D04 | Hybrid planning C | Approved | Manual, automatic and hybrid visitor scheduling; owner controls proposals. |
+| D05 | Integrated knowledge management C | Approved | Adaptive capture, linked evidence, questions, verification, reporting and multi-event history. |
+| D06 | Integrated data governance C | Approved | Staging, independent packages, field provenance, verification, duplicate review and revisions. |
+| D07 | Adaptive executive and field workspace C | Approved | Six main workspaces, three contexts, bilingual responsive design. |
+| D08 | Modular dual-edition C | Approved | Shared source, hosted offline-capable web edition and portable single-file edition; local private data. |
+| D09 | Controlled engineering and acceptance C | Approved | Milestones, independent role responsibilities, traceable tests, owner release gates. |
+
+## Decision precedence
+Newer explicit owner decisions supersede earlier conflicting ones. The old single-file-only development mandate is superseded by D08, but its offline guarantees still apply to the portable build. Six seconds (within the original 5–10 second window) with immediate skip supersedes the original seven-second target. No login supersedes earlier password discussion. Six main workspaces supersede the legacy fourteen-menu layout; retain functionality through subviews. The approved visual direction is not final high-fidelity design acceptance. D09 Option C was approved by name in the conversation even though its original option text was truncated; the roadmap and gates preceding that option define its scope.
+
+## Additional decisions to record before implementation
+- O01: D02 ratified; existing repository `AhmedYYYA/China` selected; private visibility verified; M00 documentation/scaffolding authorised. Licensing and dependency choices remain open. Deployment is not authorised.
+- O02: Approve final wireframes and high-fidelity prototypes at G03; prior interface designs were rejected.
+- O03: Confirm actual event dates, access days, opening hours, official directory and map revision through original sources before using them for live planning.
+- O04: Confirm build tooling and device/storage compatibility; agree reference devices, measured performance targets, attachment limits and import package sizes.
+- O05: Decide distribution rights for each map, brochure and photograph. Publicly accessible does not imply redistributable.
+- O06: Decide whether any future online collaboration, accounts or cloud backups are required. None are included initially.
+
+Change requests must record ID, reason, impacted requirements, data/security implications, test updates, owner decision and date. Never silently reinterpret a frozen decision. All numerical targets below are proposed engineering acceptance baselines unless a specific decision fixed them.

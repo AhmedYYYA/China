@@ -1,0 +1,30 @@
+# Project status and blockers
+
+**Baseline:** 1.0.0-spec · 4 December 2026 · Owner-approved requirements; not a software release.
+
+## Status at consolidation
+D01–D09 explicitly approved. Owner authorised M00 in the existing repository AhmedYYYA/China; GitHub confirmed private visibility and write access on 4 December 2026. This commit records the approved documentation and scaffolding. No new production software, exhibition data acquisition, application tests or deployment. Previous versions are historical artifacts, not accepted releases.
+
+| Milestone | Status | Evidence / next step |
+|---|---|---|
+| M00 | Documentation baseline approved | G01 approved; verify repository commit and branches |
+| M01 | Not started in new baseline | Obtain authoritative current directory, access windows and lawful maps |
+| M02 | Conceptual contract prepared | Implement executable schemas and review migration |
+| M03 | Direction approved; final design pending | Produce actual high-fidelity prototypes and usability review |
+| M04–M07 | Not started | Wait for data/design gates; implement shared source |
+| M08 | Not run | All AT rows not run; actual device evidence mandatory |
+| M09 | Not authorised | Explicit repository and release permissions separate |
+
+## Blocker register
+| ID | Blocker | Impact | Resolution |
+|---|---|---|---|
+| B01 | Complete official directory not acquired/reconciled | Coverage and participation unknown | Obtain original sources, document coverage and provenance |
+| B02 | Detailed booth assignments and current maps not validated | Actual visitor routes cannot be verified | Obtain rights-cleared current plan and validate public locations |
+| B03 | Event access dates/hours inconsistently reported in discussion | Daily schedule may be invalid | Reconcile original current organiser notices |
+| B04 | Prior blank screen and rejected visual designs | No approved production UX | Prototype and physical-device testing |
+| B05 | Native iOS/direct file support and persistent storage not independently verified | Offline readiness uncertain | Run physical device and restart/restore tests |
+| B06 | Licensing and final dependency versions remain open | Release and implementation choices pending | Owner review before distribution |
+| B07 | Asset permissions and storage/package sizes unknown | Distribution constraints | Rights review and storage measurements |
+| B08 | Short lead time before reported exhibition | Full feature release may not be feasible | Prioritise verified preview without false completion claim |
+
+G01 approved. Next milestone M01 (data foundation); G02 data/schema review and G03 final UX approval remain pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.

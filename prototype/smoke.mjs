@@ -6,14 +6,14 @@ function inspect(html){
  if(!payload||scripts.length!==1)throw Error("Invalid embedded data or script");
  return {payload,js:scripts[0][1],data:JSON.parse(payload)};
 }
-function simulate(html,denyStorage=false){
+function simulate(html,denyStorage=false,seed=null){
  const {payload,js,data}=inspect(html);
- const elements=new Map(),timers=[],store=new Map(),listeners={};
- function element(id){if(!elements.has(id))elements.set(id,{id,innerHTML:"",textContent:"",value:"",hidden:false,inert:false,open:false,setAttribute(){},focus(){},showModal(){this.open=true},close(){this.open=false},click(){}});return elements.get(id);}
+ const elements=new Map(),timers=[],store=new Map(),listeners={};if(seed!==null)store.set("tvp-m03-preview",seed);
+ function element(id){if(!elements.has(id))elements.set(id,{id,innerHTML:"",textContent:"",value:"",hidden:false,inert:false,open:false,setAttribute(){},focus(){this.focusCalls=(this.focusCalls??0)+1;},showModal(){this.open=true},close(){this.open=false},click(){}});return elements.get(id);}
  element("dataset").textContent=payload;element("splash").hidden=true;
  const document={documentElement:{dataset:{},lang:"",dir:""},getElementById:element,addEventListener:(k,v)=>listeners[k]=v,createElement:()=>element("export-link")};
  const localStorage={getItem:k=>{if(denyStorage)throw Error("denied");return store.get(k)??null},setItem:(k,v)=>{if(denyStorage)throw Error("denied");store.set(k,v)}};
- const api=new Function("document","localStorage","window","matchMedia","setTimeout","confirm",js+"\nreturn {S,D,act,go,filtered,input,change,submit,render,date,esc};")(document,localStorage,{scrollTo(){},print(){}},()=>({matches:false,addEventListener(){}}),(fn,ms)=>timers.push({fn,ms}),()=>true);
+ const api=new Function("document","localStorage","window","matchMedia","setTimeout","confirm",js+"\nreturn {S,D,act,go,filtered,input,change,submit,render,date,esc,parsePreviewBackup,applyPreviewBackup};")(document,localStorage,{scrollTo(){},print(){}},()=>({matches:false,addEventListener(){}}),(fn,ms)=>timers.push({fn,ms}),()=>true);
  return {api,element,document,store,timers,data,js};
 }
 function run(html,originalRows){
@@ -43,6 +43,21 @@ function run(html,originalRows){
  check("No map geometry or booth index embedded",()=>data.rows.every(r=>r.length===4)&&!Object.hasOwn(data,"geometry"));
  check("Responsive CSS and reduced-motion declarations",()=>html.includes("max-width:700px")&&html.includes("max-width:1100px")&&html.includes("prefers-reduced-motion"));
  check("Static no-script fallback",()=>html.includes("Interactive review requires JavaScript"));
+
+ check("Manual splash skip is idempotent and timer does not steal focus",()=>{const t=simulate(html);t.api.act("skip");const count=t.element("main").focusCalls;t.timers.find(x=>x.ms===6000).fn();return t.element("main").focusCalls===count;});
+ check("Selected date persists",()=>{api.go("planner");api.change({target:{id:"day",value:"2026-12-10"}});return JSON.parse(store.get("tvp-m03-preview")).day==="2026-12-10";});
+ check("Invalid date does not change selection",()=>{const old=api.S.day;api.change({target:{id:"day",value:"2026-12-0x"}});return api.S.day===old;});
+ check("Corrupt stored preview remains unchanged",()=>{const t=simulate(html,false,"{bad JSON");return t.store.get("tvp-m03-preview")==="{bad JSON"&&t.element("save-status").textContent.includes("الأصل");});
+ check("Valid stored preview preserves date and notes",()=>{const t=simulate(html,false,JSON.stringify({lang:"en",day:"2026-12-10",tasks:[],notes:[{id:"local-test",title:"Generic",body:"Note"}],draft:"",draftTitle:""}));return t.api.S.day==="2026-12-10"&&t.api.S.notes.length===1&&t.document.documentElement.dir==="ltr";});
+ const sample=JSON.stringify({type:"m03-preview-only",tasks:[{id:"local-t",title:"Registration",date:"2026-12-08",done:false}],notes:[{id:"local-n",title:"Generic",body:"Administrative note"}],draft:"",draftTitle:""});
+ check("Valid backup parses with no mutation",()=>{const before=JSON.stringify(api.S);const v=api.parsePreviewBackup(sample);return v.tasks.length===1&&v.notes.length===1&&JSON.stringify(api.S)===before;});
+ check("Unapproved backup restore leaves data unchanged",()=>{const before=JSON.stringify(api.S);return api.applyPreviewBackup(sample,false)===false&&JSON.stringify(api.S)===before;});
+ check("Approved preview backup replaces only local records",()=>{const oldLang=api.S.lang,oldTheme=api.S.theme;return api.applyPreviewBackup(sample,true)&&api.S.tasks[0].id==="local-t"&&api.S.notes[0].id==="local-n"&&api.S.lang===oldLang&&api.S.theme===oldTheme;});
+ check("Invalid backup fails without data changes",()=>{const before=JSON.stringify(api.S);try{api.applyPreviewBackup('{"type":"public"}',true);return false;}catch{return JSON.stringify(api.S)===before;}});
+ check("Duplicate local IDs rejected",()=>{const p=JSON.parse(sample);p.notes[0].id=p.tasks[0].id;try{api.parsePreviewBackup(JSON.stringify(p));return false;}catch{return true;}});
+ check("Oversized or incomplete backup rejected",()=>{for(const x of ["x".repeat(1048577),'{"type":"m03-preview-only"}']){try{api.parsePreviewBackup(x);return false;}catch{}}return true;});
+ check("Backup cannot overwrite source data",()=>{const p=JSON.parse(sample);p.rows=[];try{api.parsePreviewBackup(JSON.stringify(p));return false;}catch{return api.D.rows.length===1097;}});
+ check("Accessible mobile field labels and search announcement",()=>{api.go("directory");api.S.query="";api.S.country="all";api.act("display:table");return element("results").innerHTML.includes("data-label=")&&element("search-status").textContent.length>0&&html.includes('id="skip-content"');});
  return checks;
 }
 

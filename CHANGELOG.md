@@ -27,3 +27,6 @@ This is a specification version, not application v1.0. No release or source code
 - M02 conditionally accepted; M03 standalone interactive prototype and 24 executed test cases added on develop.
 - Preserved source data, approved identity and six workspace structure; production UI, complete workflows and browser/device acceptance remain pending.
 - No hosting, deployment, CI or production release enabled.
+
+## M03 refinement — 0.1.1-design · 4 December 2026
+Continuation interpreted as further M03 review, not G03 approval or permission for M04. Refined responsive spacing, mobile navigation target size, field labels, search announcement, skip link, splash focus idempotence, print contrast, date persistence and guarded preview-only backup validation/restoration. Corrupt stored local data is preserved pending explicit restore/reset. No source payload changed. 37/37 executed simulated-document/static checks passed. A reconstructed English dashboard layout fixture was rendered in Chromium at four viewport sizes; all fit without horizontal overflow and navigation targets were at least 44px. Full repository HTML browser/device, Arabic visual, accessibility and usability acceptance remain pending. No deployment, no new map/routing, no M04 authorisation.

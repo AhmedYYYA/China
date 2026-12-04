@@ -1,0 +1,42 @@
+{
+  "scope": "Reconstructed English dashboard layout fixture rendered in local Chromium, not direct private repository HTML or full application browser test. Matching CSS refinement applied to repository HTML; no physical device tests.",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "baselineDocumentHeight": 1188,
+      "refinedDocumentHeight": 1113,
+      "refinedScrollWidth": 1440,
+      "minNavWidth": 220,
+      "minNavHeight": 44
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "baselineDocumentHeight": 1362,
+      "refinedDocumentHeight": 1304,
+      "refinedScrollWidth": 768,
+      "minNavWidth": 60,
+      "minNavHeight": 44
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "baselineDocumentHeight": 2106,
+      "refinedDocumentHeight": 1982,
+      "refinedScrollWidth": 360,
+      "minNavWidth": 57,
+      "minNavHeight": 48
+    },
+    {
+      "width": 932,
+      "height": 430,
+      "baselineDocumentHeight": 1288,
+      "refinedDocumentHeight": 1228,
+      "refinedScrollWidth": 932,
+      "minNavWidth": 60,
+      "minNavHeight": 44
+    }
+  ],
+  "result": "All four reconstructed fixture widths fit; navigation targets at least 44×44. Actual full prototype browser and physical device tests pending."
+}

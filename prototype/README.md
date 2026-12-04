@@ -1,3 +1,6 @@
 # M03 standalone interactive design preview
 
 Download `index.html` and open locally in a browser; no server or deployment. See `../docs/M03_DESIGN_REVIEW.md` for scope and limitations. `validation.json` records 24 simulated-document/static checks; `smoke.mjs` reproduces them; `browser-review.mjs` is an unexecuted optional visual review script. Source data remain staging; no map or routing approval. G03 pending.
+
+## M03 refinement — 0.1.1-design · 4 December 2026
+Continuation interpreted as further M03 review, not G03 approval or permission for M04. Refined responsive spacing, mobile navigation target size, field labels, search announcement, skip link, splash focus idempotence, print contrast, date persistence and guarded preview-only backup validation/restoration. Corrupt stored local data is preserved pending explicit restore/reset. No source payload changed. 37/37 executed simulated-document/static checks passed. A reconstructed English dashboard layout fixture was rendered in Chromium at four viewport sizes; all fit without horizontal overflow and navigation targets were at least 44px. Full repository HTML browser/device, Arabic visual, accessibility and usability acceptance remain pending. No deployment, no new map/routing, no M04 authorisation.

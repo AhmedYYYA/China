@@ -2,9 +2,9 @@
 import {chooseStorage} from "../services/storage.mjs";
 import {createFoundation,directoryProjection,searchDirectory} from "../core/foundation.mjs";
 async function startFoundation(doc=document,env=globalThis){
- const by=id=>doc.getElementById(id),seed=JSON.parse(by("seed").textContent);
+ const by=id=>doc.getElementById(id);
  const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
- let app=null,state=null,rows=[],query="",country="all",page=0,busy=false,warning=null;
+ let app=null,state=null,rows=[],query="",country="all",page=0,busy=false,warning=null,invalidated=false;
  const say=(message,error=false)=>{by("message").textContent=message;by("message").dataset.error=String(error);};
  const settings=()=>state.privateWorkspace.records.settings[0];
  const L=(e,a)=>settings().language==="ar"?a:e;
@@ -45,13 +45,13 @@ async function startFoundation(doc=document,env=globalThis){
   by("country").setAttribute("aria-label",L("Country filter","تصفية الدولة"));
   by("country").innerHTML='<option value="all">'+L("All countries / regions","كل الدول والمناطق")+'</option>'+[...new Set(rows.map(r=>r.country))].sort().map(x=>'<option value="'+esc(x)+'" '+(country===x?"selected":"")+'>'+esc(x)+'</option>').join("");
   by("edition-status").textContent=by("edition-status").dataset.edition==="portable"?L("Portable · embedded resources; device offline test pending","محمول · موارد مضمنة؛ اختبار الجهاز دون اتصال معلق"):L("Web · cache installation and offline reload require verification","ويب · تثبيت التخزين المؤقت واختبار إعادة التحميل معلقان");
-  if(warning)say(warning,true);renderRows();
+  renderRows();
  }
  async function operation(fn){
-  if(busy)return;busy=true;by("controls").inert=true;
-  try{state=await fn();rows=directoryProjection(state.publicPackage);render();if(!warning)say(L("Transaction completed","اكتملت المعاملة"));}
+  if(busy||invalidated)return;busy=true;by("controls").inert=true;
+  try{state=await fn();rows=directoryProjection(state.publicPackage);render();say(warning||L("Transaction completed","اكتملت المعاملة"),!!warning);}
   catch(e){say(e.message,true);if(state)render();}
-  finally{busy=false;by("controls").inert=false;}
+  finally{busy=false;by("controls").inert=invalidated;}
  }
  function download(text,name){const url=env.URL.createObjectURL(new env.Blob([text],{type:"application/json"})),a=doc.createElement("a");a.href=url;a.download=name;a.click();env.setTimeout(()=>env.URL.revokeObjectURL(url),1000);}
  async function importFile(kind){
@@ -64,7 +64,7 @@ async function startFoundation(doc=document,env=globalThis){
  }
  try{
   let factory=null;try{factory=env.indexedDB;}catch{}
-  const choice=await chooseStorage(factory,msg=>{warning=msg;say(msg,true);by("controls").inert=true;});warning=choice.warning;app=createFoundation(choice.store);state=await app.boot(seed);rows=directoryProjection(state.publicPackage);render();by("controls").inert=false;by("boot").hidden=true;
+  const seed=JSON.parse(by("seed").textContent);const choice=await chooseStorage(factory,msg=>{invalidated=true;warning=msg;say(msg,true);by("controls").inert=true;});warning=choice.warning;app=createFoundation(choice.store);state=await app.boot(seed);rows=directoryProjection(state.publicPackage);render();if(warning)say(warning,true);by("controls").inert=invalidated;by("boot").hidden=true;
   doc.addEventListener("change",e=>{const k=e.target.dataset?.pref;if(k)operation(()=>app.setPreference(k,e.target.value));else if(e.target.id==="country"){country=e.target.value;page=0;renderRows();}});
   by("query").addEventListener("input",e=>{query=e.target.value;page=0;renderRows();});
   by("prev").addEventListener("click",()=>{page--;renderRows();});by("next").addEventListener("click",()=>{page++;renderRows();});

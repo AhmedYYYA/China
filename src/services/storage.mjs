@@ -3,11 +3,11 @@ const DB_NAME="tvp-foundation-v1", DB_VERSION=1;
 const STORE_NAMES=["meta","publicPackages","privateWorkspaces","publicBackups"];
 const COPY=x=>JSON.parse(JSON.stringify(x));
 const emptySnapshot=()=>({revision:0,publicPackage:null,privateWorkspace:null,publicBackup:null});
-function assertRevision(expected,actual){if(!Number.isSafeInteger(expected)||expected!==actual)throw Error("revision conflict; reload before saving");}
+function assertRevision(expected,actual){if(!Number.isSafeInteger(expected)||expected<0||!Number.isSafeInteger(actual)||actual<0||expected!==actual){const e=Error("revision conflict; reload before saving");e.code="REVISION_CONFLICT";throw e;}if(actual===Number.MAX_SAFE_INTEGER)throw Error("revision limit reached");}
+function copyStoragePatch(patch){if(!patch||Object.getPrototypeOf(patch)!==Object.prototype||!Object.keys(patch).length||Object.keys(patch).some(k=>!["publicPackage","privateWorkspace","publicBackup"].includes(k)||patch[k]===undefined))throw Error("invalid storage patch");return COPY(patch);}
 function applyPatch(snapshot,expected,patch){
  assertRevision(expected,snapshot.revision);
- if(!patch||typeof patch!=="object"||!Object.keys(patch).length||Object.keys(patch).some(k=>!["publicPackage","privateWorkspace","publicBackup"].includes(k)))throw Error("invalid storage patch");
- return {...snapshot,...COPY(patch),revision:snapshot.revision+1};
+ return {...snapshot,...copyStoragePatch(patch),revision:snapshot.revision+1};
 }
 function createMemoryStore(initial=emptySnapshot()){
  let snapshot=COPY(initial),closed=false;
@@ -34,12 +34,12 @@ function openIndexedStore(factory,name=DB_NAME,onInvalidated=()=>{}){
     tx.onabort=()=>bad(tx.error||Error("read aborted"));tx.onerror=()=>{};
    });},commit(expected,patch){return new Promise((ok,bad)=>{
     if(closed){bad(Error("storage closed"));return;}
-    let tx;try{applyPatch(emptySnapshot(),0,patch);tx=db.transaction(STORE_NAMES,"readwrite");}catch(e){bad(e);return;}
+    let tx,safePatch;try{safePatch=copyStoragePatch(patch);tx=db.transaction(STORE_NAMES,"readwrite");}catch(e){bad(e);return;}
     let error=null,nextRevision=null;const meta=tx.objectStore("meta"),read=meta.get("active");
     read.onsuccess=()=>{try{
      const revision=read.result??0;assertRevision(expected,revision);nextRevision=revision+1;
      const names={publicPackage:"publicPackages",privateWorkspace:"privateWorkspaces",publicBackup:"publicBackups"};
-     for(const [k,v] of Object.entries(patch))tx.objectStore(names[k]).put(v,"active");
+     for(const [k,v] of Object.entries(safePatch))tx.objectStore(names[k]).put(v,"active");
      meta.put(nextRevision,"active");
     }catch(e){error=e;try{tx.abort();}catch{}}};
     tx.oncomplete=()=>ok(nextRevision);tx.onabort=()=>bad(error||tx.error||Error("transaction aborted"));tx.onerror=()=>{};

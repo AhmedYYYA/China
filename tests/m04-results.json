@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0-foundation",
-  "baseCommit": "e9d1817d407a0da72b19b0879659f126acc14a9f",
+  "version": "0.1.1-foundation",
+  "baseCommit": "ddc847215550e576fb6d3a880a7eb6cf7a3c0133",
   "sourceDataset": "0.5.0-staging",
-  "execution": "Actual V8 execution of pure foundation modules with in-memory storage adapter and simulated failure; native IndexedDB adapter, Node wrappers, browser/PWA/service worker and physical devices not executed.",
+  "execution": "Actual V8 component execution with memory adapter; native IndexedDB not executed in this pass.",
   "checks": [
     {
       "name": "Real M01 seed validated and staged",
@@ -95,8 +95,32 @@
     {
       "name": "Failed write does not report success or change controller state",
       "passed": true
+    },
+    {
+      "name": "Concurrent empty-store boot safely adopts winning initialization",
+      "passed": true
+    },
+    {
+      "name": "Invalid zero revision nonempty snapshot is preserved",
+      "passed": true
+    },
+    {
+      "name": "Missing settings in stored workspace blocks boot without overwrite",
+      "passed": true
+    },
+    {
+      "name": "Private backup preview rejects missing settings before confirmation",
+      "passed": true
+    },
+    {
+      "name": "Undefined and nonplain storage patches rejected",
+      "passed": true
+    },
+    {
+      "name": "Revision overflow rejected before write",
+      "passed": true
     }
   ],
-  "passed": 23,
+  "passed": 29,
   "failed": 0
 }

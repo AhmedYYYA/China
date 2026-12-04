@@ -1,6 +1,8 @@
 {
-  "version": "0.1.0-foundation",
-  "execution": "Actual pure build function execution with staged dataset in V8; generated code syntax checked. Filesystem build runner, full browser boot, cache installation and offline reload not executed.",
+  "version": "0.1.1-foundation",
+  "baseCommit": "ddc847215550e576fb6d3a880a7eb6cf7a3c0133",
+  "sourceDataset": "0.5.0-staging",
+  "execution": "Actual in-memory dual-edition generation and syntax/static checks; no Node filesystem or browser execution.",
   "checks": [
     {
       "name": "Both editions generated",
@@ -44,7 +46,5 @@
     }
   ],
   "passed": 10,
-  "failed": 0,
-  "portableCharacters": 1088594,
-  "webFiles": 7
+  "failed": 0
 }

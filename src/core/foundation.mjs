@@ -1,7 +1,7 @@
 
 import {makeContract,validatePackage,parsePackage,previewPublicUpdate,applyPublicUpdate} from "../../schemas/m02-contract.mjs";
 import {COPY} from "../services/storage.mjs";
-const FOUNDATION_VERSION="0.1.0-foundation";
+const FOUNDATION_VERSION="0.1.1-foundation";
 function requirePackage(p,type,context=null){
  if(!p||p.packageType!==type)throw Error("incorrect package scope");
  const v=validatePackage(p,context);if(!v.ok)throw Error(v.errors.slice(0,8).join("; "));
@@ -18,8 +18,10 @@ function inspectSnapshot(s){
  if(!s||!Number.isSafeInteger(s.revision)||s.revision<0)throw Error("invalid storage revision");
  if(s.publicPackage===null&&s.privateWorkspace===null&&s.publicBackup===null&&s.revision===0)return s;
  requirePackage(s.publicPackage,"public");requirePackage(s.privateWorkspace,"private",s.publicPackage);
+ if(s.revision===0)throw Error("nonempty snapshot has zero revision");
  if(s.publicPackage.eventId!==s.privateWorkspace.eventId)throw Error("workspace event mismatch");
- if(s.publicBackup!==null)requirePackage(s.publicBackup,"public");
+ if(s.privateWorkspace.records.settings.length!==1)throw Error("exactly one settings record required");
+ if(s.publicBackup!==null){requirePackage(s.publicBackup,"public");if(s.publicBackup.eventId!==s.publicPackage.eventId)throw Error("backup event mismatch");}
  return s;
 }
 function directoryProjection(pub){
@@ -36,10 +38,10 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
  async function boot(seed){
   requirePackage(seed,"public");
   const raw=await store.read();inspectSnapshot(raw);
-  if(raw.revision===0){const pub=COPY(seed),workspace=newWorkspace(pub,clock());await store.commit(0,{publicPackage:pub,privateWorkspace:workspace});}
+  if(raw.revision===0){const pub=COPY(seed),workspace=newWorkspace(pub,clock());try{await store.commit(0,{publicPackage:pub,privateWorkspace:workspace});}catch(e){if(e.code!=="REVISION_CONFLICT")throw e;const winner=inspectSnapshot(await store.read());if(winner.revision===0||winner.publicPackage.eventId!==pub.eventId)throw e;}}
   return reload();
  }
- async function write(patch){const s=active();await store.commit(s.revision,patch);return reload();}
+ async function write(patch){const s=active();inspectSnapshot({...s,...patch,revision:s.revision+1});await store.commit(s.revision,patch);return reload();}
  return {kind:store.kind,boot,reload,snapshot:()=>COPY(active()),
   async setPreference(key,value){
    const allowed={language:["ar","en"],theme:["light","dark","system"],digits:["western","arabic"],calendar:["gregory","hijri"],context:["prepare","explore","consolidate"]};
@@ -59,6 +61,7 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
   exportPublic(){return JSON.stringify(active().publicPackage,null,2);},
   previewPrivate(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
    if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");
+   if(p.records.settings.length!==1)throw Error("exactly one settings record required");
    return Object.fromEntries(Object.entries(p.records).map(([k,v])=>[k,v.length]));},
   async restorePrivate(text,approved=false){
    if(!approved)throw Error("restore requires explicit approval");

@@ -41,3 +41,6 @@ No package contains credentials, private visit records or a claimed authoritativ
 
 ## Repository status
 Private development repository: `AhmedYYYA/China`. All nine decisions and G01 baseline approved. M00 is documentation-only. The next milestone is M01; no deployment or application publication is authorised.
+
+## M05 local engineering review
+Run `node tests/run-m05.mjs` and `node scripts/build-m05.mjs` from repository root. Open `dist-m05/portable.html` locally in a capable browser; web output is in `dist-m05/web/`. No deployment authorised. See `docs/M05_ENGINEERING.md` for scope, tests and limitations.

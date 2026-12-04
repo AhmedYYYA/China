@@ -11,8 +11,9 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | M01 | Conditionally accepted by owner | 1,097 source rows and 1,223 locations; unresolved identity, visual, source and access verification retained |
 | M02 | Conditionally accepted by owner | 44 contracts; 51 tests passed; integration requirements remain open |
 | M03 | Conditionally accepted by owner | 37 component checks; actual browser/device and detailed design work remain |
-| M04 | Foundation implementation prepared; owner review pending | 39 component/build checks passed; native browser/offline acceptance outstanding |
-| M05–M07 | Not started | Integrate workspaces after foundation review |
+| M04 | Conditionally accepted by owner | 39 component/build checks passed; native browser/offline acceptance outstanding |
+| M05 | Integrated workspace baseline prepared; owner review pending | 25 component/build checks passed; browser and design acceptance open |
+| M06–M07 | Not started | Planning, capture and knowledge workflows remain open |
 | M08 | Not run | All AT rows not run; actual device evidence mandatory |
 | M09 | Not authorised | Explicit repository and release permissions separate |
 
@@ -28,7 +29,7 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | B07 | Asset permissions and storage/package sizes unknown | Distribution constraints | Rights review and storage measurements |
 | B08 | Short lead time before reported exhibition | Full feature release may not be feasible | Prioritise verified preview without false completion claim |
 
-G01 approved. M01 conditionally accepted. M02 conditionally accepted by owner; M03 conditionally accepted; M04 engineering review pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
+G01 approved. M01 conditionally accepted. M02 conditionally accepted by owner; M03 and M04 conditionally accepted; M05 engineering review pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
 
 ## M01 acquisition update — 2026-12-04
 Draft package 0.1.0-staging staged on develop. 30 organisations, 23 source-reported booth assignments, 17 references, 124 assertions; 18 in-memory checks passed. Full directory, current map, public hours, source rights and G02 review outstanding. No claim of full M01 completion. No application development, deployment or test execution.
@@ -66,3 +67,6 @@ Owner conditionally accepted M03, retaining the unresolved design/testing items,
 
 ## M04 verification and recovery refinement — 0.1.1-foundation
 Verified existing M04 commit ddc847215550e576fb6d3a880a7eb6cf7a3c0133 on private develop. Hardened concurrent first boot, snapshot revision/settings integrity, preview validation, storage patch copying, invalidation UI and error reporting. Executed 29 component/memory and 10 build checks in V8; all passed. Portable HTML generated in memory (1,089,551 characters for test build), not measured device footprint. Prior native Chromium IndexedDB attempt remains blocked by administrator navigation policy; no new native browser execution in this pass. M04 review still open. No deployment, source changes, prototype changes or main changes. Initial four-store snapshot storage and dependency-free modules remain engineering choices under review, not final scalability or stack acceptance. Full six-workspace integration, binary assets, indexed collection search, actual legacy migration and browser/device/PWA tests remain outstanding.
+
+## M05 — Exhibition workspaces integration · 0.2.0-workspaces
+Owner conditionally accepted M04 and explicitly authorised M05 on develop only, without deployment. Integrated M03 visual tokens, bilingual RTL/LTR navigation, six-second splash and responsive layout with the validated M04 application controller and existing storage adapters. Added general source directory with search, country filtering, pagination, table/cards, six-tab source profiles, exhibition information, descriptive taxonomy, source register and governance/settings with existing import/export/rollback. Planner and knowledge capture/editing remain later-stage workspaces, not functional M06/M07 implementations. Actual 1,097 source names, country labels and PDF source pages preserved; no new identity or location approval, classifications, detailed location index, routing or map redistribution. 25/25 executed V8 simulated-document/memory and build checks passed using actual M01 migration. Both editions generated in memory. Native IndexedDB, service worker, browser visual/touch/accessibility and physical device tests not executed; Node wrappers not separately executed. Existing M03 and M04 artifacts unchanged. No deployment; owner review pending.

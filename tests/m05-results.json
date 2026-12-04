@@ -1,0 +1,111 @@
+{
+  "version": "0.2.0-workspaces",
+  "baseCommit": "14ab93ef3baf6acc96e711e24531989ac0454912",
+  "sourceDataset": "0.5.0-staging",
+  "execution": "Actual V8 execution of workspace module with simulated document, M04 memory adapter, migrated M01 fixture and dual-edition build generation. No native browser, IndexedDB or physical-device tests.",
+  "checks": [
+    {
+      "name": "Integrated startup validates actual data",
+      "passed": true
+    },
+    {
+      "name": "Memory fallback clearly visible",
+      "passed": true
+    },
+    {
+      "name": "Opening screen appears only after boot",
+      "passed": true
+    },
+    {
+      "name": "Six-second timer and skip",
+      "passed": true
+    },
+    {
+      "name": "Actual source row conservation",
+      "passed": true
+    },
+    {
+      "name": "All six workspace renderers",
+      "passed": true
+    },
+    {
+      "name": "All six mobile navigation entries",
+      "passed": true
+    },
+    {
+      "name": "General directory search via global form",
+      "passed": true
+    },
+    {
+      "name": "Country filter and empty state",
+      "passed": true
+    },
+    {
+      "name": "Card and table views",
+      "passed": true
+    },
+    {
+      "name": "Pagination bounds",
+      "passed": true
+    },
+    {
+      "name": "Source profile provenance",
+      "passed": true
+    },
+    {
+      "name": "Profile location remains under review",
+      "passed": true
+    },
+    {
+      "name": "Language persists through foundation transaction",
+      "passed": true
+    },
+    {
+      "name": "Context preference persists without hiding workspaces",
+      "passed": true
+    },
+    {
+      "name": "Governance shows real issues and unknown official total",
+      "passed": true
+    },
+    {
+      "name": "Invalid local backup rejected without mutation",
+      "passed": true
+    },
+    {
+      "name": "Valid private restore uses controller",
+      "passed": true
+    },
+    {
+      "name": "Public update retains private preferences and rollback",
+      "passed": true
+    },
+    {
+      "name": "No source association promoted by UI",
+      "passed": true
+    },
+    {
+      "name": "Both editions generated and same bundle",
+      "passed": true
+    },
+    {
+      "name": "Generated code parses",
+      "passed": true
+    },
+    {
+      "name": "Portable no remote runtime dependency",
+      "passed": true
+    },
+    {
+      "name": "Generated seed conserved exactly",
+      "passed": true
+    },
+    {
+      "name": "Build retains approved identity and fallback",
+      "passed": true
+    }
+  ],
+  "passed": 25,
+  "failed": 0,
+  "browserTests": "NOT RUN"
+}

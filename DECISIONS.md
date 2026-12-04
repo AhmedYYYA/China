@@ -37,3 +37,6 @@ Owner conditionally accepted M02 with outstanding integration work preserved and
 
 ## M04 authorisation — 4 December 2026
 Owner conditionally accepted M03 and authorised application foundation on develop only, no deployment. Existing D01–D09 remain binding. Dependency-free modular ECMAScript and snapshot IndexedDB storage are provisional implementation choices, not a ratification or removal of proposed React/TypeScript/Vite stack, full indexed entity storage, or final UX. Browser, dependency and scale acceptance remain open.
+
+## M05 authorisation
+Owner conditionally accepted M04 with documented storage and browser testing requirements and authorised M05 only on develop. No deployment. Integration choices: reuse M03 CSS and M04 controller, separate M05 build entry preserving M03/M04; no change to D01–D09 or release gate. Remaining workflows and verification requirements retained.

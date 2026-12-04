@@ -23,3 +23,6 @@ dist-m04/
 m04-browser-review/
 tvp-private-backup*.json
 tvp-staging-data*.json
+
+# Local M05 review builds (not deployment artifacts)
+dist-m05/

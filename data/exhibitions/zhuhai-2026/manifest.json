@@ -1,0 +1,23 @@
+{
+  "eventId": "EVT-ZH2026",
+  "datasetVersion": "0.1.0-staging",
+  "asOfDate": "2026-12-04",
+  "recordStatus": "draft",
+  "publicationStatus": "staging_only",
+  "ownerReview": "pending",
+  "schemaCompatibility": "M02 pending; not runtime import format",
+  "packages": {
+    "DP01": "event.json",
+    "DP02": "exhibitors.json",
+    "DP03": "geography.json",
+    "DP04": "taxonomy.json",
+    "DP05": "products.json",
+    "DP06": "programme.json",
+    "DP07": "evidence-index.json",
+    "DP08": "references.json"
+  },
+  "qualityFile": "quality.json",
+  "previousVersion": null,
+  "scope": "Public exhibition administrative information only; no operational assessment",
+  "notForRouting": true
+}

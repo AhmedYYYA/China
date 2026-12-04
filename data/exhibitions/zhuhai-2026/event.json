@@ -1,0 +1,183 @@
+{
+  "exhibition": {
+    "id": "EVT-ZH2026",
+    "nameEn": "China International Aviation & Aerospace Exhibition",
+    "nameAr": "معرض الصين الدولي للطيران والفضاء",
+    "nameZh": "中国国际航空航天博览会",
+    "edition": 16,
+    "country": "China",
+    "city": "Zhuhai",
+    "venue": "Zhuhai International Airshow Center",
+    "organiser": "Zhuhai Airshow Group Co., Ltd.",
+    "officialUrl": "https://www.airshow.com.cn/",
+    "timeZone": "Asia/Shanghai",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-13",
+    "datasetVersion": "0.1.0-staging",
+    "recordStatus": "draft",
+    "revision": 1,
+    "assertionIds": [
+      "AST-0001",
+      "AST-0002",
+      "AST-0003",
+      "AST-0004",
+      "AST-0005",
+      "AST-0006",
+      "AST-0007",
+      "AST-0008",
+      "AST-0009",
+      "AST-0010",
+      "AST-0011",
+      "AST-0012",
+      "AST-0013",
+      "AST-0032",
+      "AST-0033",
+      "AST-0034"
+    ],
+    "expectedExhibitors": {
+      "operator": ">",
+      "value": 1100,
+      "status": "forecast"
+    },
+    "expectedCountriesRegions": 50,
+    "authoritativeFinalTotal": null,
+    "publicHours": null,
+    "accessWindows": [
+      "ACC-2026-12-08",
+      "ACC-2026-12-09",
+      "ACC-2026-12-10",
+      "ACC-2026-12-11",
+      "ACC-2026-12-12",
+      "ACC-2026-12-13"
+    ]
+  },
+  "accessWindows": [
+    {
+      "id": "ACC-2026-12-08",
+      "eventId": "EVT-ZH2026",
+      "date": "2026-12-08",
+      "visitorType": "professional",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "accessStatus": "unverified",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0014",
+        "AST-0015",
+        "AST-0016",
+        "AST-0017"
+      ]
+    },
+    {
+      "id": "ACC-2026-12-09",
+      "eventId": "EVT-ZH2026",
+      "date": "2026-12-09",
+      "visitorType": "professional",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "accessStatus": "unverified",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0018",
+        "AST-0019",
+        "AST-0020",
+        "AST-0021"
+      ]
+    },
+    {
+      "id": "ACC-2026-12-10",
+      "eventId": "EVT-ZH2026",
+      "date": "2026-12-10",
+      "visitorType": "professional",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "accessStatus": "unverified",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0022",
+        "AST-0023",
+        "AST-0024",
+        "AST-0025"
+      ]
+    },
+    {
+      "id": "ACC-2026-12-11",
+      "eventId": "EVT-ZH2026",
+      "date": "2026-12-11",
+      "visitorType": "public",
+      "startTime": null,
+      "endTime": null,
+      "accessStatus": "unverified",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0026",
+        "AST-0027"
+      ]
+    },
+    {
+      "id": "ACC-2026-12-12",
+      "eventId": "EVT-ZH2026",
+      "date": "2026-12-12",
+      "visitorType": "public",
+      "startTime": null,
+      "endTime": null,
+      "accessStatus": "unverified",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0028",
+        "AST-0029"
+      ]
+    },
+    {
+      "id": "ACC-2026-12-13",
+      "eventId": "EVT-ZH2026",
+      "date": "2026-12-13",
+      "visitorType": "public",
+      "startTime": null,
+      "endTime": null,
+      "accessStatus": "unverified",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0030",
+        "AST-0031"
+      ]
+    }
+  ],
+  "professionalRegistration": {
+    "deadlineLocal": "2026-12-05T00:00:00+08:00",
+    "deadlineUAE": "2026-12-04T20:00:00+04:00",
+    "minimumAge": 18,
+    "sourceIds": [
+      "REF-002"
+    ],
+    "status": "unverified",
+    "note": "Indexed organiser FAQ; no on-site processing reported. Check official channels directly."
+  }
+}

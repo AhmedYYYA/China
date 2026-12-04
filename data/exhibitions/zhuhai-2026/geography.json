@@ -1,0 +1,419 @@
+{
+  "locationCandidates": [
+    {
+      "id": "LOC-ZH-0001",
+      "participationId": "PTC-ZH-0001",
+      "reportedLabel": "H3N16-16",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0037"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0002",
+      "participationId": "PTC-ZH-0002",
+      "reportedLabel": "H3N16-14",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0040"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0003",
+      "participationId": "PTC-ZH-0003",
+      "reportedLabel": "H3N16",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "listed_pavilion",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0043"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0004",
+      "participationId": "PTC-ZH-0004",
+      "reportedLabel": "H3N16-11",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0047"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0005",
+      "participationId": "PTC-ZH-0005",
+      "reportedLabel": "H3N16-9",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0050"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0006",
+      "participationId": "PTC-ZH-0006",
+      "reportedLabel": "H3N16-19",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0054"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0007",
+      "participationId": "PTC-ZH-0007",
+      "reportedLabel": "H3N16-18",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0057"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0008",
+      "participationId": "PTC-ZH-0008",
+      "reportedLabel": "H3N16-6",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0060"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0009",
+      "participationId": "PTC-ZH-0009",
+      "reportedLabel": "H3N16",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "listed_pavilion",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0064"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0010",
+      "participationId": "PTC-ZH-0010",
+      "reportedLabel": "H3N16-13",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0068"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0011",
+      "participationId": "PTC-ZH-0011",
+      "reportedLabel": "H3N16-10",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0071"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0012",
+      "participationId": "PTC-ZH-0012",
+      "reportedLabel": "H3N16-2",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0074"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0013",
+      "participationId": "PTC-ZH-0013",
+      "reportedLabel": "H3N16-5",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0077"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0014",
+      "participationId": "PTC-ZH-0014",
+      "reportedLabel": "H3N16-7",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0080"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0015",
+      "participationId": "PTC-ZH-0015",
+      "reportedLabel": "H3N16-8",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0083"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0016",
+      "participationId": "PTC-ZH-0016",
+      "reportedLabel": "H3N16-4",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0087"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0017",
+      "participationId": "PTC-ZH-0017",
+      "reportedLabel": "H3N16-12",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0090"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0018",
+      "participationId": "PTC-ZH-0018",
+      "reportedLabel": "H3N16-3",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0093"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0019",
+      "participationId": "PTC-ZH-0019",
+      "reportedLabel": "H3N16-15",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0096"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0020",
+      "participationId": "PTC-ZH-0020",
+      "reportedLabel": "H3N16-1",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0100"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0021",
+      "participationId": "PTC-ZH-0021",
+      "reportedLabel": "H3N16-17",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "matched_within_pavilion_sources",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0103"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0029",
+      "participationId": "PTC-ZH-0029",
+      "reportedLabel": "Hall 5, Booth 26",
+      "sourceIds": [
+        "REF-009"
+      ],
+      "status": "company_statement",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0120"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0030",
+      "participationId": "PTC-ZH-0030",
+      "reportedLabel": "H11E16",
+      "sourceIds": [
+        "REF-010"
+      ],
+      "status": "company_statement",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0123"
+      ]
+    }
+  ],
+  "zones": [],
+  "halls": [],
+  "booths": [],
+  "maps": [],
+  "visitorNodes": [],
+  "visitorEdges": [],
+  "mapAssets": [],
+  "verifiedForRouting": false,
+  "reason": "No current organiser map revision or redistribution rights established; source-reported labels not accepted as map coordinates."
+}

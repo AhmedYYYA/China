@@ -1,0 +1,20 @@
+{
+  "records": 30,
+  "commercialOrganisations": 28,
+  "institutionalOrganisations": 2,
+  "participations": 30,
+  "pavilionPdfRows": 25,
+  "pavilionProfileRows": 19,
+  "pavilionNarrativeCount": 22,
+  "sourceReportedLocationRows": 23,
+  "distinctReportedLabels": 22,
+  "unlocated": 7,
+  "verifiedRoutingLocations": 0,
+  "classificationAssociations": 0,
+  "sourceRecords": 17,
+  "fieldAssertions": 124,
+  "identityReviewCandidates": 6,
+  "officialDirectoryTotal": null,
+  "directoryCoveragePercent": null,
+  "approvedForPublication": false
+}

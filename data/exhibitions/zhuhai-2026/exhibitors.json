@@ -1,0 +1,1185 @@
+{
+  "companies": [
+    {
+      "id": "CMP-ZH-0001",
+      "nameEn": "AEE Aircraft Electronic Engineering GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0035"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0002",
+      "nameEn": "AutoGyro GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0038"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0003",
+      "nameEn": "BDLI German Aerospace Industries Association",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "association",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0041"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0004",
+      "nameEn": "Bollhoff (China) Fastenings Co., Ltd.",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [
+        "Bollhoff Fastenings Co., Ltd"
+      ],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0044",
+        "AST-0045"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0005",
+      "nameEn": "Bossard Aerospace Germany GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0048"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0006",
+      "nameEn": "Broetje-Automation GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [
+        "Broetje-Automation Group"
+      ],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0051",
+        "AST-0052"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0007",
+      "nameEn": "Edgar Hausmann GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0055"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0008",
+      "nameEn": "E Fluid Technology Co., Ltd.",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0058"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0009",
+      "nameEn": "Federal Ministry of Economy and Energy (BMWE)",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [
+        "Federal Ministry for Economic Affairs and Climate Action (BMWE)"
+      ],
+      "kind": "government",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0061",
+        "AST-0062"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0010",
+      "nameEn": "GEDORE Tool Trading (Shanghai) Co., Ltd.",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [
+        "GEDORE Tool Trading Co., Ltd"
+      ],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0065",
+        "AST-0066"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0011",
+      "nameEn": "HQW Precision GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0069"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0012",
+      "nameEn": "IHSE GmbH Asia Pacific Pte Ltd",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0072"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0013",
+      "nameEn": "KNIPEX Tools (Shanghai) Co., Ltd.",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0075"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0014",
+      "nameEn": "Mankiewicz Gebr. & Co. (GmbH & Co. KG)",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0078"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0015",
+      "nameEn": "Metalux Metallveredelung GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0081"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0016",
+      "nameEn": "rose plastic (Kunshan) Co., Ltd.",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [
+        "ROSE CASE | rose plastic (Kunshan) Co., Ltd."
+      ],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0084",
+        "AST-0085"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0017",
+      "nameEn": "TechSAT GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0088"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0018",
+      "nameEn": "Teno GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0091"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0019",
+      "nameEn": "Transfact GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0094"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0020",
+      "nameEn": "ViscoTec Shanghai Ltd",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [
+        "ViscoTec"
+      ],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0097",
+        "AST-0098"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0021",
+      "nameEn": "Volz Servos GmbH",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0101"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0022",
+      "nameEn": "Airbus SE",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0104"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0023",
+      "nameEn": "Liebherr-Aerospace & Transportation SAS",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0106"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0024",
+      "nameEn": "Lufthansa Technik AG",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0108"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0025",
+      "nameEn": "MTU Aero Engines AG",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0110"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0026",
+      "nameEn": "Boeing",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0112"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0027",
+      "nameEn": "GE Aerospace",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0114"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0028",
+      "nameEn": "Rolls-Royce",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0116"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0029",
+      "nameEn": "Tecnam",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0118"
+      ]
+    },
+    {
+      "id": "CMP-ZH-0030",
+      "nameEn": "Guangzhou DSPPA Audio Co., Ltd.",
+      "nameZh": null,
+      "nameAr": null,
+      "aliases": [],
+      "kind": "company",
+      "country": null,
+      "parentCompanyId": null,
+      "officialWebsite": null,
+      "overview": null,
+      "classificationStatus": "unclassified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0121"
+      ]
+    }
+  ],
+  "participations": [
+    {
+      "id": "PTC-ZH-0001",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0001",
+      "displayName": "AEE Aircraft Electronic Engineering GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0036"
+      ],
+      "reportedLocationId": "LOC-ZH-0001"
+    },
+    {
+      "id": "PTC-ZH-0002",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0002",
+      "displayName": "AutoGyro GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0039"
+      ],
+      "reportedLocationId": "LOC-ZH-0002"
+    },
+    {
+      "id": "PTC-ZH-0003",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0003",
+      "displayName": "BDLI German Aerospace Industries Association",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0042"
+      ],
+      "reportedLocationId": "LOC-ZH-0003"
+    },
+    {
+      "id": "PTC-ZH-0004",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0004",
+      "displayName": "Bollhoff (China) Fastenings Co., Ltd.",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0046"
+      ],
+      "reportedLocationId": "LOC-ZH-0004"
+    },
+    {
+      "id": "PTC-ZH-0005",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0005",
+      "displayName": "Bossard Aerospace Germany GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0049"
+      ],
+      "reportedLocationId": "LOC-ZH-0005"
+    },
+    {
+      "id": "PTC-ZH-0006",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0006",
+      "displayName": "Broetje-Automation GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0053"
+      ],
+      "reportedLocationId": "LOC-ZH-0006"
+    },
+    {
+      "id": "PTC-ZH-0007",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0007",
+      "displayName": "Edgar Hausmann GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0056"
+      ],
+      "reportedLocationId": "LOC-ZH-0007"
+    },
+    {
+      "id": "PTC-ZH-0008",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0008",
+      "displayName": "E Fluid Technology Co., Ltd.",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0059"
+      ],
+      "reportedLocationId": "LOC-ZH-0008"
+    },
+    {
+      "id": "PTC-ZH-0009",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0009",
+      "displayName": "Federal Ministry of Economy and Energy (BMWE)",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0063"
+      ],
+      "reportedLocationId": "LOC-ZH-0009"
+    },
+    {
+      "id": "PTC-ZH-0010",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0010",
+      "displayName": "GEDORE Tool Trading (Shanghai) Co., Ltd.",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0067"
+      ],
+      "reportedLocationId": "LOC-ZH-0010"
+    },
+    {
+      "id": "PTC-ZH-0011",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0011",
+      "displayName": "HQW Precision GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0070"
+      ],
+      "reportedLocationId": "LOC-ZH-0011"
+    },
+    {
+      "id": "PTC-ZH-0012",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0012",
+      "displayName": "IHSE GmbH Asia Pacific Pte Ltd",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0073"
+      ],
+      "reportedLocationId": "LOC-ZH-0012"
+    },
+    {
+      "id": "PTC-ZH-0013",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0013",
+      "displayName": "KNIPEX Tools (Shanghai) Co., Ltd.",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0076"
+      ],
+      "reportedLocationId": "LOC-ZH-0013"
+    },
+    {
+      "id": "PTC-ZH-0014",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0014",
+      "displayName": "Mankiewicz Gebr. & Co. (GmbH & Co. KG)",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0079"
+      ],
+      "reportedLocationId": "LOC-ZH-0014"
+    },
+    {
+      "id": "PTC-ZH-0015",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0015",
+      "displayName": "Metalux Metallveredelung GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0082"
+      ],
+      "reportedLocationId": "LOC-ZH-0015"
+    },
+    {
+      "id": "PTC-ZH-0016",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0016",
+      "displayName": "rose plastic (Kunshan) Co., Ltd.",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0086"
+      ],
+      "reportedLocationId": "LOC-ZH-0016"
+    },
+    {
+      "id": "PTC-ZH-0017",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0017",
+      "displayName": "TechSAT GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0089"
+      ],
+      "reportedLocationId": "LOC-ZH-0017"
+    },
+    {
+      "id": "PTC-ZH-0018",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0018",
+      "displayName": "Teno GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0092"
+      ],
+      "reportedLocationId": "LOC-ZH-0018"
+    },
+    {
+      "id": "PTC-ZH-0019",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0019",
+      "displayName": "Transfact GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0095"
+      ],
+      "reportedLocationId": "LOC-ZH-0019"
+    },
+    {
+      "id": "PTC-ZH-0020",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0020",
+      "displayName": "ViscoTec Shanghai Ltd",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0099"
+      ],
+      "reportedLocationId": "LOC-ZH-0020"
+    },
+    {
+      "id": "PTC-ZH-0021",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0021",
+      "displayName": "Volz Servos GmbH",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0102"
+      ],
+      "reportedLocationId": "LOC-ZH-0021"
+    },
+    {
+      "id": "PTC-ZH-0022",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0022",
+      "displayName": "Airbus SE",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0105"
+      ]
+    },
+    {
+      "id": "PTC-ZH-0023",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0023",
+      "displayName": "Liebherr-Aerospace & Transportation SAS",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0107"
+      ]
+    },
+    {
+      "id": "PTC-ZH-0024",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0024",
+      "displayName": "Lufthansa Technik AG",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0109"
+      ]
+    },
+    {
+      "id": "PTC-ZH-0025",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0025",
+      "displayName": "MTU Aero Engines AG",
+      "status": "unverified",
+      "participationEvidence": "listed_pavilion",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-005"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0111"
+      ]
+    },
+    {
+      "id": "PTC-ZH-0026",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0026",
+      "displayName": "Boeing",
+      "status": "unverified",
+      "participationEvidence": "announced_government_report",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-003"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0113"
+      ]
+    },
+    {
+      "id": "PTC-ZH-0027",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0027",
+      "displayName": "GE Aerospace",
+      "status": "unverified",
+      "participationEvidence": "announced_government_report",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-003"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0115"
+      ]
+    },
+    {
+      "id": "PTC-ZH-0028",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0028",
+      "displayName": "Rolls-Royce",
+      "status": "unverified",
+      "participationEvidence": "announced_government_report",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-003"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0117"
+      ]
+    },
+    {
+      "id": "PTC-ZH-0029",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0029",
+      "displayName": "Tecnam",
+      "status": "unverified",
+      "participationEvidence": "announced_company",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-009"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0119"
+      ],
+      "reportedLocationId": "LOC-ZH-0029"
+    },
+    {
+      "id": "PTC-ZH-0030",
+      "eventId": "EVT-ZH2026",
+      "companyId": "CMP-ZH-0030",
+      "displayName": "Guangzhou DSPPA Audio Co., Ltd.",
+      "status": "unverified",
+      "participationEvidence": "announced_company",
+      "boothIds": [],
+      "sourceIds": [
+        "REF-010"
+      ],
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0122"
+      ],
+      "reportedLocationId": "LOC-ZH-0030"
+    }
+  ],
+  "identityReview": [
+    {
+      "companyId": "CMP-ZH-0004",
+      "labels": [
+        "Bollhoff (China) Fastenings Co., Ltd.",
+        "Bollhoff Fastenings Co., Ltd"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "companyId": "CMP-ZH-0006",
+      "labels": [
+        "Broetje-Automation GmbH",
+        "Broetje-Automation Group"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "companyId": "CMP-ZH-0009",
+      "labels": [
+        "Federal Ministry of Economy and Energy (BMWE)",
+        "Federal Ministry for Economic Affairs and Climate Action (BMWE)"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "companyId": "CMP-ZH-0010",
+      "labels": [
+        "GEDORE Tool Trading (Shanghai) Co., Ltd.",
+        "GEDORE Tool Trading Co., Ltd"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "companyId": "CMP-ZH-0016",
+      "labels": [
+        "rose plastic (Kunshan) Co., Ltd.",
+        "ROSE CASE | rose plastic (Kunshan) Co., Ltd."
+      ],
+      "status": "pending_review"
+    },
+    {
+      "companyId": "CMP-ZH-0020",
+      "labels": [
+        "ViscoTec Shanghai Ltd",
+        "ViscoTec"
+      ],
+      "status": "pending_review"
+    }
+  ]
+}

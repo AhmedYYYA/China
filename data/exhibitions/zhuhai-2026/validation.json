@@ -1,0 +1,81 @@
+{
+  "asOfDate": "2026-12-04",
+  "method": "Executed in-memory checks during M01 acquisition; not application QA or M02 executable schema validation.",
+  "checks": [
+    {
+      "label": "Unique company IDs",
+      "passed": true
+    },
+    {
+      "label": "Unique participation IDs",
+      "passed": true
+    },
+    {
+      "label": "Unique location IDs",
+      "passed": true
+    },
+    {
+      "label": "Unique reference IDs",
+      "passed": true
+    },
+    {
+      "label": "Unique assertion IDs",
+      "passed": true
+    },
+    {
+      "label": "Unique access IDs",
+      "passed": true
+    },
+    {
+      "label": "All participation company/event references resolve",
+      "passed": true
+    },
+    {
+      "label": "All location candidate participation references resolve",
+      "passed": true
+    },
+    {
+      "label": "All assertion source references resolve",
+      "passed": true
+    },
+    {
+      "label": "All linked assertion IDs resolve",
+      "passed": true
+    },
+    {
+      "label": "No fabricated route geometry or verified routing flags",
+      "passed": true
+    },
+    {
+      "label": "All company classifications unassigned",
+      "passed": true
+    },
+    {
+      "label": "Unknown booth data not invented",
+      "passed": true
+    },
+    {
+      "label": "No false coverage denominator",
+      "passed": true
+    },
+    {
+      "label": "All published source data remain staged",
+      "passed": true
+    },
+    {
+      "label": "Approved taxonomy has exactly eleven codes",
+      "passed": true
+    },
+    {
+      "label": "Event dates ordered and access dates within event",
+      "passed": true
+    },
+    {
+      "label": "All package filenames resolve",
+      "passed": true
+    }
+  ],
+  "passed": 18,
+  "failed": 0,
+  "applicationTests": "NOT RUN"
+}

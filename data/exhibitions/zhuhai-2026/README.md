@@ -1,3 +1,12 @@
-# data/exhibitions/zhuhai-2026
+# Zhuhai 2026 — M01 staging package 0.1.0-staging
 
-M01 placeholder only. No verified exhibition dataset is committed. Use lawful public sources, field-level provenance and explicit coverage limits.
+As of 2026-12-04. Owner-approved acquisition only; all records are draft pending review. This is an incomplete, source-linked subset, not the final organiser directory or a runtime-ready dataset.
+
+- 30 organisation entries (28 commercial, 2 institutional); 23 public booth labels across entries, 7 missing labels; no verified route locations.
+- BDLI PDF: 21 pavilion rows including two institutions, four individually listed exhibitors (booth TBA). German Pavilion website: 19 profiles. BDLI narrative says 22 companies. Do not reconcile by inventing a missing company.
+- Additional entries: three announced in a government-hosted press report and two corporate self-announcements. Source evidence is not confirmation of actual attendance.
+- Official organiser FAQ indexed but direct retrieval failed; professional access dates/hours provisional, public hours unavailable. The 7 December opening date does not establish visitor admission.
+- Official original full directory and current rights-cleared site plan not acquired. Third-party claims of 1,125 entries / 27 countries are leads only. No audited total, coverage percent, map geometry, product classifications or route graph. No raw assets redistributed.
+- Field-level source assertions and explicit review queue included; 18 in-memory structural checks passed. M02 schemas and AT tests not executed. Date-only acquisition timestamp used because exact retrieval instants were not captured; schema normalisation is pending M02.
+
+Review manifest.json, quality.json, references.json and validation.json before approval. Do not publish, deploy or use for automated routing.

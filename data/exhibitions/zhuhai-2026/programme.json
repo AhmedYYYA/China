@@ -1,0 +1,24 @@
+{
+  "programme": [
+    {
+      "id": "PGM-ZH-0001",
+      "eventId": "EVT-ZH2026",
+      "title": "Zhuhai Forum",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-08",
+      "startTime": null,
+      "endTime": null,
+      "publicLocation": null,
+      "status": "unverified",
+      "recordStatus": "draft",
+      "revision": 1,
+      "sourceIds": [
+        "REF-003"
+      ],
+      "assertionIds": [
+        "AST-0124"
+      ]
+    }
+  ],
+  "limitations": "No complete public programme or fixed timings verified."
+}

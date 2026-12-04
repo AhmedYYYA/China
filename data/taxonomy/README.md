@@ -1,3 +1,3 @@
-# data/taxonomy
+# L01–L11 taxonomy
 
-L01–L11 approved taxonomy is defined in MASTER_SPEC.md. Machine-readable schemas and data will follow M02.
+The owner-approved bilingual taxonomy is staged in `data/exhibitions/zhuhai-2026/taxonomy.json`. No exhibitor classification assignments have been inferred. M02 executable schema pending.

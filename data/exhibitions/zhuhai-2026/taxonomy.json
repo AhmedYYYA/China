@@ -1,0 +1,71 @@
+{
+  "taxonomy": [
+    {
+      "code": "L01",
+      "labelEn": "Early Warning & Sensors",
+      "labelAr": "الإنذار المبكر والاستشعار",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L02",
+      "labelEn": "Long-Range Air & Missile Defence",
+      "labelAr": "الدفاع الجوي والصاروخي بعيد المدى",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L03",
+      "labelEn": "Medium-Range Air Defence",
+      "labelAr": "الدفاع متوسط المدى",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L04",
+      "labelEn": "Short-Range Air Defence",
+      "labelAr": "الدفاع قصير المدى",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L05",
+      "labelEn": "Very Short-Range Air Defence",
+      "labelAr": "الدفاع قصير المدى جداً",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L06",
+      "labelEn": "Counter-UAS",
+      "labelAr": "مكافحة الطائرات دون طيار",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L07",
+      "labelEn": "Electronic Warfare",
+      "labelAr": "الحرب الإلكترونية",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L08",
+      "labelEn": "Directed Energy Weapons",
+      "labelAr": "أسلحة الطاقة الموجهة",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L09",
+      "labelEn": "C4ISR",
+      "labelAr": "القيادة والسيطرة",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L10",
+      "labelEn": "Passive Defence & Protection",
+      "labelAr": "الدفاع السلبي والحماية",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    },
+    {
+      "code": "L11",
+      "labelEn": "Integration & Interoperability",
+      "labelAr": "التكامل والتشغيل البيني",
+      "source": "Owner-approved D01/D02; internal taxonomy, not an operational assessment"
+    }
+  ],
+  "associations": []
+}

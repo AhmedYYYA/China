@@ -1,0 +1,2394 @@
+{
+  "references": [
+    {
+      "id": "REF-001",
+      "title": "Exhibitor application / event dates",
+      "issuer": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://www.airshow.com.cn/Category_1223/Index.aspx",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Direct retrieval failed; indexed official page shows dates and organiser.",
+      "revision": 1
+    },
+    {
+      "id": "REF-002",
+      "title": "Professional visitor FAQ",
+      "issuer": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://www.airshow.com.cn/Category_1432/Index.aspx",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Direct retrieval failed. Index includes 8–10 Dec professional, 11–13 Dec public, professional admission 09:00–17:00, deadline 4 Dec 24:00 local. Public hours not established.",
+      "revision": 1
+    },
+    {
+      "id": "REF-003",
+      "title": "Airshow announcement",
+      "issuer": "Guangdong Foreign Affairs Office / China Daily",
+      "sourceKind": "S2",
+      "urlOrFilename": "https://en.gdfao.gov.cn/2026-10/14/c_1218980.htm",
+      "publicationDate": "2026-10-14",
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_full",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Government-hosted press report; forecasts rather than audited totals; named commercial participants are announcements, not attendance confirmation.",
+      "revision": 1
+    },
+    {
+      "id": "REF-004",
+      "title": "Airshow China event overview",
+      "issuer": "BDLI",
+      "sourceKind": "S2",
+      "urlOrFilename": "https://www.bdli.de/en/dates/airshow-china",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_full",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Narrative says 22 companies in German Pavilion; linked PDF has 21 pavilion rows, including two institutional entries, and four individual exhibitors. Definitions/count not reconciled.",
+      "revision": 1
+    },
+    {
+      "id": "REF-005",
+      "title": "ZHU26 exhibitor list",
+      "issuer": "BDLI",
+      "sourceKind": "S2",
+      "urlOrFilename": "https://www.bdli.de/sites/default/files/2026-11/ZHU26_Exhibitor%20list_0.pdf",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": "Page 1",
+      "access": "read_pdf_and_visual_check",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "One page; 21 pavilion entries and four individual exhibitors. Four booth numbers marked tba. No reuse of PDF asset authorised.",
+      "revision": 1
+    },
+    {
+      "id": "REF-006",
+      "title": "German exhibitors",
+      "issuer": "German Pavilion / federal trade fair programme",
+      "sourceKind": "S2",
+      "urlOrFilename": "https://airshow-china.german-pavilion.com/en/sites/exhibitors",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_full",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "19 displayed profiles; names may be local entities or group/brand names. Does not establish legal registration or country of incorporation.",
+      "revision": 1
+    },
+    {
+      "id": "REF-007",
+      "title": "German Pavilion public floor-plan listing",
+      "issuer": "German Pavilion",
+      "sourceKind": "S2",
+      "urlOrFilename": "https://airshow-china.german-pavilion.com/en/sites/floorplan",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_text",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Hall 3 and 19 booth labels; same pavilion source family as REF-005/006. No map geometry or route imported.",
+      "revision": 1
+    },
+    {
+      "id": "REF-008",
+      "title": "Airshow China 2026",
+      "issuer": "Kallman Worldwide",
+      "sourceKind": "S2",
+      "urlOrFilename": "https://www.kallman.com/show/airshow-china-2026/",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_full",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Pavilion organiser confirms dates and venue; inconsistent exhibitor numbers and edition wording; do not use as denominator.",
+      "revision": 1
+    },
+    {
+      "id": "REF-009",
+      "title": "Airshow China event announcement",
+      "issuer": "Tecnam",
+      "sourceKind": "S3",
+      "urlOrFilename": "https://tecnam.com/events/air-show-cina-2026/",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_full",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Company-announced participation and booth; not organiser-confirmed.",
+      "revision": 1
+    },
+    {
+      "id": "REF-010",
+      "title": "Airshow China event announcement",
+      "issuer": "Guangzhou DSPPA Audio Co., Ltd.",
+      "sourceKind": "S3",
+      "urlOrFilename": "https://www.dsppatech.com/join-us-in-zhuhai-for-airshow-china-2026.html",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_full",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Company-announced participation and booth; not organiser-confirmed.",
+      "revision": 1
+    },
+    {
+      "id": "REF-011",
+      "title": "Official site-plan listing",
+      "issuer": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://www.airshow.com.cn/Category_1383/Index.aspx",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Direct retrieval failed; map download and revision not established; do not use for navigation.",
+      "revision": 1
+    },
+    {
+      "id": "REF-012",
+      "title": "Official transport information",
+      "issuer": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://zhjt.airshow.com.cn/",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "unreadable_direct_indexed",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Direct page had no readable content; link only.",
+      "revision": 1
+    },
+    {
+      "id": "REF-013",
+      "title": "Third-party directory lead",
+      "issuer": "Dixiaokong",
+      "sourceKind": "S4",
+      "urlOrFilename": "https://dixiaokong.cn/airshow-2026",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Claims 1,125 listed exhibitors and 27 countries; original organiser list not independently recovered. Not an audited denominator; not imported.",
+      "revision": 1
+    },
+    {
+      "id": "REF-014",
+      "title": "Third-party directory and plan lead",
+      "issuer": "Zhuhai Bendibao",
+      "sourceKind": "S4",
+      "urlOrFilename": "https://zh.bendibao.com/xiuxian/20261130/107520.shtm",
+      "publicationDate": "2026-11-30",
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Claims map/directory cutoff 27 November; primary files not independently retrieved. No geometry imported.",
+      "revision": 1
+    },
+    {
+      "id": "REF-015",
+      "title": "Third-party directory lead",
+      "issuer": "Xuefeiji",
+      "sourceKind": "S4",
+      "urlOrFilename": "https://www.xuefeiji.org/cms/show-853.html",
+      "publicationDate": "2026-11-29",
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Secondary transcription lead; not reconciled against original organiser directory.",
+      "revision": 1
+    },
+    {
+      "id": "REF-016",
+      "title": "Historical official map lead",
+      "issuer": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://www.airshow.com.cn/UploadFiles/SingleNode/Airshow%20China%202026%20Site%20Plan.pdf",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Search index reports 15 August 2025 revision; historical, not accepted for 2026 routing. PDF not retrieved or analysed.",
+      "revision": 1
+    },
+    {
+      "id": "REF-017",
+      "title": "Individual professional credentials",
+      "issuer": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://www.airshow.com.cn/Category_1429/Index_1.aspx",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_excerpt",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Direct retrieval failed; indexed corroboration of credential admission window, not complete visitor hours.",
+      "revision": 1
+    }
+  ],
+  "assertions": [
+    {
+      "id": "AST-0001",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "nameEn",
+      "value": "China International Aviation & Aerospace Exhibition",
+      "sourceIds": [
+        "REF-003",
+        "REF-001"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Government-hosted report and organiser index.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0002",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "nameZh",
+      "value": "中国国际航空航天博览会",
+      "sourceIds": [
+        "REF-002",
+        "REF-011"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed organiser Chinese title; translated Arabic label is editorial.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0003",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "edition",
+      "value": 16,
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Government-hosted report states 16th edition.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0004",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "country",
+      "value": "China",
+      "sourceIds": [
+        "REF-003",
+        "REF-004"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Event location.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0005",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "city",
+      "value": "Zhuhai",
+      "sourceIds": [
+        "REF-003",
+        "REF-004"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Event location.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0006",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "venue",
+      "value": "Zhuhai International Airshow Center",
+      "sourceIds": [
+        "REF-004",
+        "REF-008"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Independent event partners.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0007",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "organiser",
+      "value": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceIds": [
+        "REF-001"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official indexed result; direct retrieval unavailable.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0008",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "officialUrl",
+      "value": "https://www.airshow.com.cn/",
+      "sourceIds": [
+        "REF-001",
+        "REF-008"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official URL and pavilion link.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0009",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "timeZone",
+      "value": "Asia/Shanghai",
+      "sourceIds": [
+        "REF-003",
+        "REF-004"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Local timezone derived from location.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0010",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "startDate",
+      "value": "2026-12-07",
+      "sourceIds": [
+        "REF-003",
+        "REF-004",
+        "REF-001"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Current event dates.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0011",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "endDate",
+      "value": "2026-12-13",
+      "sourceIds": [
+        "REF-003",
+        "REF-004",
+        "REF-001"
+      ],
+      "status": "corroborated",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Current event dates.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0012",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "expectedExhibitors",
+      "value": {
+        "operator": ">",
+        "value": 1100,
+        "status": "forecast"
+      },
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Verified as a forecast, not audited count.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0013",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "expectedCountriesRegions",
+      "value": 50,
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Verified as a forecast, not audited count.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0014",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-08",
+      "fieldPath": "date",
+      "value": "2026-12-08",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official indexed FAQ; direct original unavailable; admission type must be checked before scheduling.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0015",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-08",
+      "fieldPath": "visitorType",
+      "value": "professional",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0016",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-08",
+      "fieldPath": "startTime",
+      "value": "09:00",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published credential admission window; not separately verified general opening hours.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0017",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-08",
+      "fieldPath": "endTime",
+      "value": "17:00",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published credential admission window; not separately verified general opening hours.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0018",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-09",
+      "fieldPath": "date",
+      "value": "2026-12-09",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official indexed FAQ; direct original unavailable; admission type must be checked before scheduling.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0019",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-09",
+      "fieldPath": "visitorType",
+      "value": "professional",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0020",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-09",
+      "fieldPath": "startTime",
+      "value": "09:00",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published credential admission window; not separately verified general opening hours.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0021",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-09",
+      "fieldPath": "endTime",
+      "value": "17:00",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published credential admission window; not separately verified general opening hours.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0022",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-10",
+      "fieldPath": "date",
+      "value": "2026-12-10",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official indexed FAQ; direct original unavailable; admission type must be checked before scheduling.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0023",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-10",
+      "fieldPath": "visitorType",
+      "value": "professional",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0024",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-10",
+      "fieldPath": "startTime",
+      "value": "09:00",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published credential admission window; not separately verified general opening hours.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0025",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-10",
+      "fieldPath": "endTime",
+      "value": "17:00",
+      "sourceIds": [
+        "REF-002",
+        "REF-017"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published credential admission window; not separately verified general opening hours.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0026",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-11",
+      "fieldPath": "date",
+      "value": "2026-12-11",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official indexed FAQ; direct original unavailable; admission type must be checked before scheduling.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0027",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-11",
+      "fieldPath": "visitorType",
+      "value": "public",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0028",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-12",
+      "fieldPath": "date",
+      "value": "2026-12-12",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official indexed FAQ; direct original unavailable; admission type must be checked before scheduling.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0029",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-12",
+      "fieldPath": "visitorType",
+      "value": "public",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0030",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-13",
+      "fieldPath": "date",
+      "value": "2026-12-13",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Official indexed FAQ; direct original unavailable; admission type must be checked before scheduling.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0031",
+      "subjectType": "AccessWindow",
+      "subjectId": "ACC-2026-12-13",
+      "fieldPath": "visitorType",
+      "value": "public",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0032",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "professionalRegistration.deadlineLocal",
+      "value": "2026-12-05T00:00:00+08:00",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ; UAE deadline is timezone conversion.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0033",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "professionalRegistration.deadlineUAE",
+      "value": "2026-12-04T20:00:00+04:00",
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ; UAE deadline is timezone conversion.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0034",
+      "subjectType": "Exhibition",
+      "subjectId": "EVT-ZH2026",
+      "fieldPath": "professionalRegistration.minimumAge",
+      "value": 18,
+      "sourceIds": [
+        "REF-002"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Indexed FAQ; UAE deadline is timezone conversion.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0035",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0001",
+      "fieldPath": "nameEn",
+      "value": "AEE Aircraft Electronic Engineering GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0036",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0001",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0037",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0001",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-16",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0038",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0002",
+      "fieldPath": "nameEn",
+      "value": "AutoGyro GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0039",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0002",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0040",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0002",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-14",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0041",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0003",
+      "fieldPath": "nameEn",
+      "value": "BDLI German Aerospace Industries Association",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0042",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0003",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0043",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0003",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0044",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0004",
+      "fieldPath": "nameEn",
+      "value": "Bollhoff (China) Fastenings Co., Ltd.",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Source name variants retained; legal identity needs review.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0045",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0004",
+      "fieldPath": "aliases",
+      "value": [
+        "Bollhoff Fastenings Co., Ltd"
+      ],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Alternative source labels; not a legal merger.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0046",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0004",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0047",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0004",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-11",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0048",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0005",
+      "fieldPath": "nameEn",
+      "value": "Bossard Aerospace Germany GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0049",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0005",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0050",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0005",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-9",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0051",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0006",
+      "fieldPath": "nameEn",
+      "value": "Broetje-Automation GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Source name variants retained; legal identity needs review.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0052",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0006",
+      "fieldPath": "aliases",
+      "value": [
+        "Broetje-Automation Group"
+      ],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Alternative source labels; not a legal merger.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0053",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0006",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0054",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0006",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-19",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0055",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0007",
+      "fieldPath": "nameEn",
+      "value": "Edgar Hausmann GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0056",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0007",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0057",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0007",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-18",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0058",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0008",
+      "fieldPath": "nameEn",
+      "value": "E Fluid Technology Co., Ltd.",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0059",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0008",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0060",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0008",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-6",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0061",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0009",
+      "fieldPath": "nameEn",
+      "value": "Federal Ministry of Economy and Energy (BMWE)",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Source name variants retained; legal identity needs review.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0062",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0009",
+      "fieldPath": "aliases",
+      "value": [
+        "Federal Ministry for Economic Affairs and Climate Action (BMWE)"
+      ],
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Alternative source labels; not a legal merger.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0063",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0009",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0064",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0009",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0065",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0010",
+      "fieldPath": "nameEn",
+      "value": "GEDORE Tool Trading (Shanghai) Co., Ltd.",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Source name variants retained; legal identity needs review.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0066",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0010",
+      "fieldPath": "aliases",
+      "value": [
+        "GEDORE Tool Trading Co., Ltd"
+      ],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Alternative source labels; not a legal merger.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0067",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0010",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0068",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0010",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-13",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0069",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0011",
+      "fieldPath": "nameEn",
+      "value": "HQW Precision GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0070",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0011",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0071",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0011",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-10",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0072",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0012",
+      "fieldPath": "nameEn",
+      "value": "IHSE GmbH Asia Pacific Pte Ltd",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0073",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0012",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0074",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0012",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-2",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0075",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0013",
+      "fieldPath": "nameEn",
+      "value": "KNIPEX Tools (Shanghai) Co., Ltd.",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0076",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0013",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0077",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0013",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-5",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0078",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0014",
+      "fieldPath": "nameEn",
+      "value": "Mankiewicz Gebr. & Co. (GmbH & Co. KG)",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0079",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0014",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0080",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0014",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-7",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0081",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0015",
+      "fieldPath": "nameEn",
+      "value": "Metalux Metallveredelung GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0082",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0015",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0083",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0015",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-8",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0084",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0016",
+      "fieldPath": "nameEn",
+      "value": "rose plastic (Kunshan) Co., Ltd.",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Source name variants retained; legal identity needs review.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0085",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0016",
+      "fieldPath": "aliases",
+      "value": [
+        "ROSE CASE | rose plastic (Kunshan) Co., Ltd."
+      ],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Alternative source labels; not a legal merger.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0086",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0016",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0087",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0016",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-4",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0088",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0017",
+      "fieldPath": "nameEn",
+      "value": "TechSAT GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0089",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0017",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0090",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0017",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-12",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0091",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0018",
+      "fieldPath": "nameEn",
+      "value": "Teno GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0092",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0018",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0093",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0018",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-3",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0094",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0019",
+      "fieldPath": "nameEn",
+      "value": "Transfact GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0095",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0019",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0096",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0019",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-15",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0097",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0020",
+      "fieldPath": "nameEn",
+      "value": "ViscoTec Shanghai Ltd",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Source name variants retained; legal identity needs review.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0098",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0020",
+      "fieldPath": "aliases",
+      "value": [
+        "ViscoTec"
+      ],
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Alternative source labels; not a legal merger.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0099",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0020",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0100",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0020",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-1",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0101",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0021",
+      "fieldPath": "nameEn",
+      "value": "Volz Servos GmbH",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0102",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0021",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0103",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0021",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-17",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0104",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0022",
+      "fieldPath": "nameEn",
+      "value": "Airbus SE",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0105",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0022",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0106",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0023",
+      "fieldPath": "nameEn",
+      "value": "Liebherr-Aerospace & Transportation SAS",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0107",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0023",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0108",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0024",
+      "fieldPath": "nameEn",
+      "value": "Lufthansa Technik AG",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0109",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0024",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0110",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0025",
+      "fieldPath": "nameEn",
+      "value": "MTU Aero Engines AG",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0111",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0025",
+      "fieldPath": "participationEvidence",
+      "value": "listed_pavilion",
+      "sourceIds": [
+        "REF-005"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0112",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0026",
+      "fieldPath": "nameEn",
+      "value": "Boeing",
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0113",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0026",
+      "fieldPath": "participationEvidence",
+      "value": "announced_government_report",
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0114",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0027",
+      "fieldPath": "nameEn",
+      "value": "GE Aerospace",
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0115",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0027",
+      "fieldPath": "participationEvidence",
+      "value": "announced_government_report",
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0116",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0028",
+      "fieldPath": "nameEn",
+      "value": "Rolls-Royce",
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0117",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0028",
+      "fieldPath": "participationEvidence",
+      "value": "announced_government_report",
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0118",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0029",
+      "fieldPath": "nameEn",
+      "value": "Tecnam",
+      "sourceIds": [
+        "REF-009"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0119",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0029",
+      "fieldPath": "participationEvidence",
+      "value": "announced_company",
+      "sourceIds": [
+        "REF-009"
+      ],
+      "status": "company_statement",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0120",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0029",
+      "fieldPath": "reportedBoothLabel",
+      "value": "Hall 5, Booth 26",
+      "sourceIds": [
+        "REF-009"
+      ],
+      "status": "company_statement",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0121",
+      "subjectType": "Company",
+      "subjectId": "CMP-ZH-0030",
+      "fieldPath": "nameEn",
+      "value": "Guangzhou DSPPA Audio Co., Ltd.",
+      "sourceIds": [
+        "REF-010"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Listed display name; legal registry not checked.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0122",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0030",
+      "fieldPath": "participationEvidence",
+      "value": "announced_company",
+      "sourceIds": [
+        "REF-010"
+      ],
+      "status": "company_statement",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Evidence of announced/listed participation only; actual attendance not yet observed.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0123",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0030",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H11E16",
+      "sourceIds": [
+        "REF-010"
+      ],
+      "status": "company_statement",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Published public booth label only; no verified route, geometry or organiser master assignment.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0124",
+      "subjectType": "ProgrammeItem",
+      "subjectId": "PGM-ZH-0001",
+      "fieldPath": "dateRange",
+      "value": [
+        "2026-12-06",
+        "2026-12-08"
+      ],
+      "sourceIds": [
+        "REF-003"
+      ],
+      "status": "verified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Government-hosted press report announces dates; detailed agenda and access unavailable.",
+      "supersedesId": null,
+      "revision": 1
+    }
+  ]
+}

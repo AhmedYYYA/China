@@ -1,0 +1,379 @@
+{
+  "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
+  "codeBlobs": [
+    "1ba7ce3b759b3832bbc6ea0f691ac43df837c4f2",
+    "2fecb154405266febfede3d458dad4ba6ec1b89b",
+    "e25497ebda0e3a5a34d1457cac62557a810600f1"
+  ],
+  "execution": "Actual V8 extracted suite execution on migrated staged fixture, memory storage, no native IndexedDB",
+  "suites": {
+    "M04": [
+      {
+        "name": "Real M01 seed validated and staged",
+        "passed": true
+      },
+      {
+        "name": "Initial state contains one private setting and no fabricated records",
+        "passed": true
+      },
+      {
+        "name": "Seed reload is idempotent and preserves settings",
+        "passed": true
+      },
+      {
+        "name": "Public snapshot unchanged by private preference",
+        "passed": true
+      },
+      {
+        "name": "Invalid setting rejected without write",
+        "passed": true
+      },
+      {
+        "name": "Stale concurrent writer rejected",
+        "passed": true
+      },
+      {
+        "name": "Reload permits reviewed retry",
+        "passed": true
+      },
+      {
+        "name": "Malformed seed is rejected before writes",
+        "passed": true
+      },
+      {
+        "name": "Corrupt stored snapshot is not overwritten",
+        "passed": true
+      },
+      {
+        "name": "Storage absence explicitly selects memory fallback",
+        "passed": true
+      },
+      {
+        "name": "Storage patch invalid scope rejected",
+        "passed": true
+      },
+      {
+        "name": "Public update requires approval",
+        "passed": true
+      },
+      {
+        "name": "Reviewed unchanged public update retains private state and backup",
+        "passed": true
+      },
+      {
+        "name": "Public conflicting record change blocked",
+        "passed": true
+      },
+      {
+        "name": "Public rollback retains private records",
+        "passed": true
+      },
+      {
+        "name": "Private export roundtrip and confirmation",
+        "passed": true
+      },
+      {
+        "name": "Malformed private backup rejected",
+        "passed": true
+      },
+      {
+        "name": "Private import cannot accept public data",
+        "passed": true
+      },
+      {
+        "name": "Public export excludes private settings",
+        "passed": true
+      },
+      {
+        "name": "Directory projection preserves all original names, countries and pages",
+        "passed": true
+      },
+      {
+        "name": "Directory search and filter",
+        "passed": true
+      },
+      {
+        "name": "Returned snapshot mutation cannot alter persistent state",
+        "passed": true
+      },
+      {
+        "name": "Failed write does not report success or change controller state",
+        "passed": true
+      },
+      {
+        "name": "Concurrent empty-store boot safely adopts winning initialization",
+        "passed": true
+      },
+      {
+        "name": "Invalid zero revision nonempty snapshot is preserved",
+        "passed": true
+      },
+      {
+        "name": "Missing settings in stored workspace blocks boot without overwrite",
+        "passed": true
+      },
+      {
+        "name": "Private backup preview rejects missing settings before confirmation",
+        "passed": true
+      },
+      {
+        "name": "Undefined and nonplain storage patches rejected",
+        "passed": true
+      },
+      {
+        "name": "Revision overflow rejected before write",
+        "passed": true
+      },
+      {
+        "name": "Committed write does not depend on a subsequent read",
+        "passed": true
+      },
+      {
+        "name": "Private reset requires approval and exact matching current backup",
+        "passed": true
+      },
+      {
+        "name": "Scoped reset and restore preserve public data and rollback",
+        "passed": true
+      },
+      {
+        "name": "Reset rejects stale concurrent revision",
+        "passed": true
+      }
+    ],
+    "M06": [
+      {
+        "name": "Prior private package remains valid",
+        "passed": true
+      },
+      {
+        "name": "Selected day persists",
+        "passed": true
+      },
+      {
+        "name": "Date outside event rejected",
+        "passed": true
+      },
+      {
+        "name": "General appointment saved without source association",
+        "passed": true
+      },
+      {
+        "name": "Overlap rejected without write",
+        "passed": true
+      },
+      {
+        "name": "Adjacent appointment accepted",
+        "passed": true
+      },
+      {
+        "name": "Invalid time and duration rejected",
+        "passed": true
+      },
+      {
+        "name": "Midnight overflow rejected",
+        "passed": true
+      },
+      {
+        "name": "Appointment edit and revision",
+        "passed": true
+      },
+      {
+        "name": "Complete appointment and prevent edit",
+        "passed": true
+      },
+      {
+        "name": "Cancel and reopen appointment",
+        "passed": true
+      },
+      {
+        "name": "Reopen conflict rejected",
+        "passed": true
+      },
+      {
+        "name": "Checklist creates one day plan",
+        "passed": true
+      },
+      {
+        "name": "Duplicate task ID rejected",
+        "passed": true
+      },
+      {
+        "name": "Task completion persists and can reopen",
+        "passed": true
+      },
+      {
+        "name": "Structured draft saved",
+        "passed": true
+      },
+      {
+        "name": "Draft restored after controller reopen",
+        "passed": true
+      },
+      {
+        "name": "Draft edited and completed",
+        "passed": true
+      },
+      {
+        "name": "Empty completed note and completed-note edit rejected",
+        "passed": true
+      },
+      {
+        "name": "Private revision history and integrity",
+        "passed": true
+      },
+      {
+        "name": "Private backup round trip retains tasks and notes",
+        "passed": true
+      },
+      {
+        "name": "Source package unchanged",
+        "passed": true
+      },
+      {
+        "name": "Stale writer cannot overwrite private workspace",
+        "passed": true
+      },
+      {
+        "name": "Imported overlapping pending appointments rejected before preview and restore",
+        "passed": true
+      },
+      {
+        "name": "Imported appointment outside event rejected",
+        "passed": true
+      },
+      {
+        "name": "Duplicate event day rejected",
+        "passed": true
+      },
+      {
+        "name": "Imported day plan outside event rejected",
+        "passed": true
+      },
+      {
+        "name": "Imported active date outside event rejected",
+        "passed": true
+      },
+      {
+        "name": "Imported blank checklist item rejected",
+        "passed": true
+      },
+      {
+        "name": "Imported completed standalone note needs content",
+        "passed": true
+      },
+      {
+        "name": "All invalid imports preserve committed storage",
+        "passed": true
+      }
+    ],
+    "M07": [
+      {
+        "name": "Create reusable general question",
+        "passed": true
+      },
+      {
+        "name": "Blank and duplicate questions rejected",
+        "passed": true
+      },
+      {
+        "name": "Save two independent answers",
+        "passed": true
+      },
+      {
+        "name": "Invalid source or answer state rejected",
+        "passed": true
+      },
+      {
+        "name": "Answer editing does not promote verification",
+        "passed": true
+      },
+      {
+        "name": "Inactive question rejects new answer",
+        "passed": true
+      },
+      {
+        "name": "Saved draft accepts linked reference metadata",
+        "passed": true
+      },
+      {
+        "name": "Duplicate source link and unknown note rejected",
+        "passed": true
+      },
+      {
+        "name": "Answer linked bidirectionally to draft",
+        "passed": true
+      },
+      {
+        "name": "Completed note rejects new links",
+        "passed": true
+      },
+      {
+        "name": "Create general gap and due date",
+        "passed": true
+      },
+      {
+        "name": "Invalid due date rejected",
+        "passed": true
+      },
+      {
+        "name": "Gap status sequence and closure reason",
+        "passed": true
+      },
+      {
+        "name": "Follow-up linked and closed",
+        "passed": true
+      },
+      {
+        "name": "Invalid gap link rejected",
+        "passed": true
+      },
+      {
+        "name": "Five local administrative report types generated",
+        "passed": true
+      },
+      {
+        "name": "Report source and uncertainty retained",
+        "passed": true
+      },
+      {
+        "name": "Report edits preserve identity and source register",
+        "passed": true
+      },
+      {
+        "name": "Explicit approval and locked approved report",
+        "passed": true
+      },
+      {
+        "name": "Arabic report and daily date validation",
+        "passed": true
+      },
+      {
+        "name": "Local export contains selected report only",
+        "passed": true
+      },
+      {
+        "name": "Backup round trip preserves knowledge history",
+        "passed": true
+      },
+      {
+        "name": "Public source package unchanged",
+        "passed": true
+      },
+      {
+        "name": "No binary assets or public promotions",
+        "passed": true
+      }
+    ],
+    "exports": [
+      {
+        "name": "CSV escapes quotes and neutralises spreadsheet prefixes including leading whitespace",
+        "passed": true
+      },
+      {
+        "name": "Metadata export is a strict allowlist and does not contain free text or source IDs",
+        "passed": true
+      }
+    ]
+  }
+}

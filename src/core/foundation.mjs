@@ -2,7 +2,7 @@
 import {makeContract,validatePackage,parsePackage,previewPublicUpdate,applyPublicUpdate} from "../../schemas/m02-contract.mjs";
 import {COPY} from "../services/storage.mjs";
 import {applyAdministrativeCommand,applyKnowledgeCommand} from "../modules/administrative.mjs";
-const FOUNDATION_VERSION="0.1.1-foundation";
+const FOUNDATION_VERSION="0.1.2-foundation";
 function requirePackage(p,type,context=null){
  if(!p||p.packageType!==type)throw Error("incorrect package scope");
  const v=validatePackage(p,context);if(!v.ok)throw Error(v.errors.slice(0,8).join("; "));
@@ -40,9 +40,10 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
   requirePackage(seed,"public");
   const raw=await store.read();inspectSnapshot(raw);
   if(raw.revision===0){const pub=COPY(seed),workspace=newWorkspace(pub,clock());try{await store.commit(0,{publicPackage:pub,privateWorkspace:workspace});}catch(e){if(e.code!=="REVISION_CONFLICT")throw e;const winner=inspectSnapshot(await store.read());if(winner.revision===0||winner.publicPackage.eventId!==pub.eventId)throw e;}}
-  return reload();
+  const loaded=await reload();if(loaded.publicPackage.eventId!==seed.eventId){state=null;throw Error("stored event differs from embedded event; preserve storage and use the matching edition");}return loaded;
  }
- async function write(patch){const s=active();inspectSnapshot({...s,...patch,revision:s.revision+1});await store.commit(s.revision,patch);return reload();}
+ async function write(patch){const s=active(),next=inspectSnapshot({...s,...COPY(patch),revision:s.revision+1});const revision=await store.commit(s.revision,patch);if(revision!==next.revision)throw Error("unexpected committed revision; reload storage before retrying");state=next;return COPY(state);}
+
  return {kind:store.kind,boot,reload,snapshot:()=>COPY(active()),
   async setPreference(key,value){
    const allowed={language:["ar","en"],theme:["light","dark","system"],digits:["western","arabic"],calendar:["gregory","hijri"],context:["prepare","explore","consolidate"]};
@@ -73,6 +74,8 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
    if(p.records.settings.length!==1)throw Error("exactly one settings record required");
    return write({privateWorkspace:p});
   },
+  verifyResetBackup(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(JSON.stringify(p)!==JSON.stringify(s.privateWorkspace))throw Error("reset requires an exact current private JSON backup; export again");return true;},
+  async resetPrivate(text,approved=false){if(approved!==true)throw Error("reset requires explicit approval");const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(JSON.stringify(p)!==JSON.stringify(s.privateWorkspace))throw Error("reset requires an exact current private JSON backup; export again");return write({privateWorkspace:newWorkspace(s.publicPackage,clock())});},
   async rollbackPublic(approved=false){
    if(!approved)throw Error("rollback requires explicit approval");
    const s=active();if(!s.publicBackup)throw Error("no previous public snapshot");

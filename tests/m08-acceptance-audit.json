@@ -1,6 +1,6 @@
 {
-  "testedBase": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
-  "candidate": "0.4.1-knowledge",
+  "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
+  "candidate": "0.4.2-knowledge",
   "date": "2026-12-04",
   "dataset": "0.5.0-staging",
   "statuses": {
@@ -99,7 +99,9 @@
       "evidence": "M06/M07",
       "gap": "Saved local drafts and three mode labels; differentiated forms, linked context, attachment and native reopen acceptance open.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Reference-only saved notes now complete without fabricated summary/observation; linked metadata retained. Differentiated forms, binary attachments and native reopen remain open."
     },
     {
       "requirement": "FR-010",
@@ -109,7 +111,9 @@
       "evidence": "M07",
       "gap": "Reference metadata links only; binary evidence, reuse and byte restoration not implemented.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Reference-only completion verified; actual binary evidence, reuse and byte restoration remain open."
     },
     {
       "requirement": "FR-011",
@@ -149,7 +153,9 @@
       "evidence": "M07/candidate",
       "gap": "Five editable administrative templates with source metadata; three templates, redaction and real print/PDF acceptance outstanding.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Private formula-neutralised CSV and metadata-only JSON export added; five templates remain; three templates, selective redaction and real print/PDF acceptance open. Metadata-only is not an anonymisation guarantee."
     },
     {
       "requirement": "FR-015",
@@ -179,7 +185,9 @@
       "evidence": "candidate build",
       "gap": "Offline structures present; file and isolated HTTPS browser navigation blocked; native offline workflow not tested.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Committed transaction no longer depends on a second storage read; prior native browser blocker remains, no fresh native offline acceptance."
     },
     {
       "requirement": "FR-018",
@@ -189,7 +197,9 @@
       "evidence": "M02/M04/M07",
       "gap": "JSON backup and restore tested in memory; binary restoration, legacy migration, scoped reset and native recovery not accepted.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Scoped reset requires exact current exported private JSON and explicit confirmation; stale backup/revision rejected; public and rollback state preserved; simulated reset and restore passed. Binary restoration, legacy mapping and native recovery open."
     },
     {
       "requirement": "FR-019",
@@ -259,7 +269,9 @@
       "evidence": "M02/M04/M05",
       "gap": "Memory tests preserve private workspace on public update and rollback; native transaction acceptance not established.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Reset and restore preserve public data and prior rollback package in memory tests; native transactions remain unverified."
     },
     {
       "requirement": "FR-026",
@@ -269,7 +281,9 @@
       "evidence": "M02/M04/M07/candidate",
       "gap": "CSP and escaping checks, local export and scope isolation; real network logs, CSV and security audit outstanding.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Private report CSV formula prefixes neutralised; metadata-only export excludes free text/title/IDs, restricts report type, retains timestamp/revision; real network, general CSV exports and security audit open."
     },
     {
       "requirement": "FR-027",
@@ -319,7 +333,9 @@
       "evidence": "M04/M06/M07",
       "gap": "Memory fallback and revision checks tested; unsaved forms session-only; native quota and interrupted-save recovery not demonstrated.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Commit result distinguished from subsequent reads; failed operations visibly flagged; before-unload warning and dirty reload confirmation added. Unsaved forms still session-only; actual native quota/eviction/interrupted-save acceptance open."
     },
     {
       "requirement": "FR-032",
@@ -329,7 +345,9 @@
       "evidence": "M02/M04/M06/M07/candidate build",
       "gap": "Shared pure functions, copying and deterministic in-memory builds; full architectural and real filesystem/legacy migration acceptance incomplete.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+      "phase2Update": "Validated committed candidate and revision result; deterministic builds tested; architecture and legacy migration acceptance still open."
     },
     {
       "requirement": "FR-033",
@@ -359,9 +377,19 @@
     "M05": "tests/m08-candidate-results.json:suites.M05",
     "M06": "tests/m08-controller-results.json:suites.M06; tests/m08-candidate-results.json:suites.M06UI",
     "M07": "tests/m08-controller-results.json:suites.M07; tests/m08-candidate-results.json:suites.M07UI",
-    "candidate": "tests/m08-candidate-results.json:suites.candidateBuild"
+    "candidate": "tests/m08-candidate-results.json:suites.candidateBuild",
+    "phase2": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json"
   },
   "release": "NO-GO",
   "browser": "NOT RUN: administrator navigation policy",
-  "ownerGate": "PENDING"
+  "ownerGate": "PENDING",
+  "previousTestedBase": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
+  "phase": "M08 Phase 2",
+  "phase2Checks": {
+    "foundation": 33,
+    "finalTargeted": 116,
+    "total": 149,
+    "failed": 0,
+    "scope": "V8 extracted component suites; memory storage, simulated document, in-memory builds; foundation suite precedes final note/export refinement; no full AT closure."
+  }
 }

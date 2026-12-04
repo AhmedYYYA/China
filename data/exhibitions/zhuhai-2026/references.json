@@ -340,6 +340,22 @@
       "pdfMetadataModification": "2026-11-30T23:11:27+08:00",
       "limitations": "Direct organiser URL could not be retrieved; uploaded file reviewed locally. File metadata is not publication or revision authentication. Page 10 prints a drawing date of 2026-11-19 and local event dates 7–10 December. Original directory not included. No raw assets redistributed.",
       "revision": 1
+    },
+    {
+      "id": "REF-025",
+      "title": "Airshow China 2026 Exhibitors List5.pdf",
+      "issuer": "User-supplied exhibition directory; original publication authenticity not independently verified",
+      "sourceKind": "S5",
+      "urlOrFilename": "Airshow China 2026 Exhibitors List5.pdf",
+      "retrievedDate": "2026-12-04",
+      "publicationDate": null,
+      "revisionLabel": "REVISED AS OF NOV. 27, 2026",
+      "pageOrSection": "Pages 1–26; revision printed on page 26",
+      "sha256": "2633ec213b4bc6e3ebb70303f2f5780718b2d8458758573812b751dc31ec6fe1",
+      "access": "user_supplied_pdf_table_and_text_extraction",
+      "usageRights": "not_established_no_raw_asset_redistribution",
+      "limitations": "1097 source rows, not unique legal entity audit or confirmation of attendance. Country/region is source designation. No independent organiser original download or superseding revision check.",
+      "revision": 1
     }
   ],
   "assertions": [
@@ -3520,6 +3536,70 @@
       "checkedBy": "AI visual and PDF text review; owner review pending",
       "pageOrSection": "Page 10",
       "rationale": "Printed drawing date specific to page 10; not a revision for other pages.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0181",
+      "subjectType": "Evidence",
+      "subjectId": "DIR-SOURCE-001",
+      "fieldPath": "printedRevisionDate",
+      "value": "2026-11-27",
+      "sourceIds": [
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "PDF table and independent text extraction; owner review pending",
+      "rationale": "Document-derived data; count difference is arithmetic, not proof of missing entities.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0182",
+      "subjectType": "Evidence",
+      "subjectId": "DIR-SOURCE-001",
+      "fieldPath": "sourcePageCount",
+      "value": 26,
+      "sourceIds": [
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "PDF table and independent text extraction; owner review pending",
+      "rationale": "Document-derived data; count difference is arithmetic, not proof of missing entities.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0183",
+      "subjectType": "Evidence",
+      "subjectId": "DIR-SOURCE-001",
+      "fieldPath": "extractedRowCount",
+      "value": 1097,
+      "sourceIds": [
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "PDF table and independent text extraction; owner review pending",
+      "rationale": "Document-derived data; count difference is arithmetic, not proof of missing entities.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0184",
+      "subjectType": "Evidence",
+      "subjectId": "DIR-SOURCE-001",
+      "fieldPath": "secondaryClaimDifference",
+      "value": 28,
+      "sourceIds": [
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "PDF table and independent text extraction; owner review pending",
+      "rationale": "Document-derived data; count difference is arithmetic, not proof of missing entities.",
       "supersedesId": null,
       "revision": 1
     }

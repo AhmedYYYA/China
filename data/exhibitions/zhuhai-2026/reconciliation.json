@@ -398,5 +398,8 @@
   "note": "A full official directory or rights-cleared copy is required for row-level ingestion. No external source files were downloaded or republished.",
   "userCompositeReceived": true,
   "readableUserPdfReceived": true,
-  "pdfReviewFile": "pdf-review.json"
+  "pdfReviewFile": "pdf-review.json",
+  "userDirectoryPdfReceived": true,
+  "directorySourceRows": 1097,
+  "directoryReconciliationFile": "directory-reconciliation.json"
 }

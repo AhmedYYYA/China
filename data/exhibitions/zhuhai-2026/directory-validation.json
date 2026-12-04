@@ -1,0 +1,185 @@
+{
+  "asOfDate": "2026-12-04",
+  "method": "Per-page normalized field digest compared against independent local Poppler raw-text and PyMuPDF table extraction. Not application tests.",
+  "checks": [
+    {
+      "label": "Page 1 independent extraction digest",
+      "passed": true,
+      "digest": "325c2ac7",
+      "rows": 38
+    },
+    {
+      "label": "Page 2 independent extraction digest",
+      "passed": true,
+      "digest": "75e0d9a3",
+      "rows": 46
+    },
+    {
+      "label": "Page 3 independent extraction digest",
+      "passed": true,
+      "digest": "86f8a4da",
+      "rows": 46
+    },
+    {
+      "label": "Page 4 independent extraction digest",
+      "passed": true,
+      "digest": "614eeb13",
+      "rows": 48
+    },
+    {
+      "label": "Page 5 independent extraction digest",
+      "passed": true,
+      "digest": "0f9429dc",
+      "rows": 45
+    },
+    {
+      "label": "Page 6 independent extraction digest",
+      "passed": true,
+      "digest": "388ca79f",
+      "rows": 26
+    },
+    {
+      "label": "Page 7 independent extraction digest",
+      "passed": true,
+      "digest": "4d5bd53c",
+      "rows": 37
+    },
+    {
+      "label": "Page 8 independent extraction digest",
+      "passed": true,
+      "digest": "b6055347",
+      "rows": 43
+    },
+    {
+      "label": "Page 9 independent extraction digest",
+      "passed": true,
+      "digest": "d84cf941",
+      "rows": 47
+    },
+    {
+      "label": "Page 10 independent extraction digest",
+      "passed": true,
+      "digest": "f728dccb",
+      "rows": 42
+    },
+    {
+      "label": "Page 11 independent extraction digest",
+      "passed": true,
+      "digest": "26eefb29",
+      "rows": 50
+    },
+    {
+      "label": "Page 12 independent extraction digest",
+      "passed": true,
+      "digest": "b5ce44dd",
+      "rows": 45
+    },
+    {
+      "label": "Page 13 independent extraction digest",
+      "passed": true,
+      "digest": "d558107b",
+      "rows": 47
+    },
+    {
+      "label": "Page 14 independent extraction digest",
+      "passed": true,
+      "digest": "8d632c12",
+      "rows": 48
+    },
+    {
+      "label": "Page 15 independent extraction digest",
+      "passed": true,
+      "digest": "25f61319",
+      "rows": 47
+    },
+    {
+      "label": "Page 16 independent extraction digest",
+      "passed": true,
+      "digest": "141b8cbb",
+      "rows": 40
+    },
+    {
+      "label": "Page 17 independent extraction digest",
+      "passed": true,
+      "digest": "da734467",
+      "rows": 45
+    },
+    {
+      "label": "Page 18 independent extraction digest",
+      "passed": true,
+      "digest": "c6c2d78b",
+      "rows": 46
+    },
+    {
+      "label": "Page 19 independent extraction digest",
+      "passed": true,
+      "digest": "798cee05",
+      "rows": 44
+    },
+    {
+      "label": "Page 20 independent extraction digest",
+      "passed": true,
+      "digest": "9ae4e281",
+      "rows": 39
+    },
+    {
+      "label": "Page 21 independent extraction digest",
+      "passed": true,
+      "digest": "c0386865",
+      "rows": 44
+    },
+    {
+      "label": "Page 22 independent extraction digest",
+      "passed": true,
+      "digest": "c5962c46",
+      "rows": 49
+    },
+    {
+      "label": "Page 23 independent extraction digest",
+      "passed": true,
+      "digest": "fa300ef2",
+      "rows": 48
+    },
+    {
+      "label": "Page 24 independent extraction digest",
+      "passed": true,
+      "digest": "a88fc5bd",
+      "rows": 43
+    },
+    {
+      "label": "Page 25 independent extraction digest",
+      "passed": true,
+      "digest": "7c32a51f",
+      "rows": 41
+    },
+    {
+      "label": "Page 26 independent extraction digest",
+      "passed": true,
+      "digest": "6f9c2e85",
+      "rows": 3
+    },
+    {
+      "label": "Total row count 1097",
+      "passed": true
+    },
+    {
+      "label": "Unique source row IDs",
+      "passed": true
+    },
+    {
+      "label": "All source fields present",
+      "passed": true
+    },
+    {
+      "label": "Both disputed labels match directory",
+      "passed": true
+    },
+    {
+      "label": "No rows promoted or classified",
+      "passed": true
+    }
+  ],
+  "passed": 31,
+  "failed": 0,
+  "applicationTests": "NOT RUN"
+}

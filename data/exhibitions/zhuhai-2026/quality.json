@@ -11,8 +11,8 @@
   "unlocated": 0,
   "verifiedRoutingLocations": 0,
   "classificationAssociations": 0,
-  "sourceRecords": 24,
-  "fieldAssertions": 180,
+  "sourceRecords": 25,
+  "fieldAssertions": 184,
   "identityReviewCandidates": 6,
   "officialDirectoryTotal": null,
   "directoryCoveragePercent": null,
@@ -29,5 +29,14 @@
   "pdfCrossCheckRecords": 27,
   "pdfPreferredConflictCandidates": 2,
   "pdfNewLocationCandidates": 7,
-  "readableFloorPlanPdfReceived": true
+  "readableFloorPlanPdfReceived": true,
+  "userDirectoryPdfReceived": true,
+  "directorySourceRows": 1097,
+  "directorySourceRevision": "2026-11-27",
+  "directorySourceCountDifference": 28,
+  "directorySourceCoveragePercent": 100,
+  "directorySourceMultipleLocationRows": 85,
+  "directorySourcePublishedLocationEntries": 1223,
+  "directorySourceNormalisedDuplicateNames": 0,
+  "directoryCrosswalkMatches": 28
 }

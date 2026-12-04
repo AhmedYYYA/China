@@ -1,0 +1,500 @@
+{
+  "sourceId": "REF-025",
+  "summary": {
+    "sourceRows": 1097,
+    "sourcePages": 26,
+    "revisionDate": "2026-11-27",
+    "priorSecondaryReportedRows": 1125,
+    "difference": 28,
+    "countryRegionLabels": 27,
+    "individualCountryRegionLabels": 25,
+    "countryRegionCounts": {
+      "CHINA": 945,
+      "GERMANY": 26,
+      "RUSSIA": 20,
+      "FRANCE": 30,
+      "USA": 27,
+      "CHINA/GERMANY": 1,
+      "ITALY": 8,
+      "SPAIN": 1,
+      "CANADA": 7,
+      "UNITED KINGDOM": 4,
+      "IRELAND": 3,
+      "UAE": 2,
+      "GERMANY/ITALY": 1,
+      "BRAZIL": 1,
+      "JAPAN": 1,
+      "COLOMBIA": 1,
+      "SAUDI ARABIA": 7,
+      "SINGAPORE": 2,
+      "TURKEY": 1,
+      "KOREA": 1,
+      "MEXICO": 1,
+      "FINLAND": 1,
+      "SWEDEN": 2,
+      "SWITZERLAND": 1,
+      "BELGIUM": 1,
+      "AUSTRIA": 1,
+      "DENMARK": 1
+    },
+    "multipleLocationRows": 85,
+    "publishedLocationEntries": 1223,
+    "exactNormalisedDuplicateNames": 0,
+    "existingCompanyRecords": 30,
+    "existingRecordCrosswalks": 28,
+    "unlistedInstitutionRecords": 2,
+    "distinctLegalIdentityReview": 2,
+    "matchingPriorLocations": 28
+  },
+  "crosswalk": [
+    {
+      "companyId": "CMP-ZH-0001",
+      "participationId": "PTC-ZH-0001",
+      "priorLocation": "H3N16-16",
+      "sourceRowId": "DIR-ZH-0010",
+      "sourcePage": 1,
+      "directoryName": "AEE Aircraft Electronic Engineering GmbH",
+      "directoryLocations": [
+        "H3N16-16"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0002",
+      "participationId": "PTC-ZH-0002",
+      "priorLocation": "H3N16-14",
+      "sourceRowId": "DIR-ZH-0049",
+      "sourcePage": 2,
+      "directoryName": "AutoGyro GmbH",
+      "directoryLocations": [
+        "H3N16-14"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0003",
+      "participationId": "PTC-ZH-0003",
+      "priorLocation": "H3N16",
+      "sourceRowId": null,
+      "sourcePage": null,
+      "directoryName": null,
+      "directoryLocations": [],
+      "directoryCountry": null,
+      "identityStatus": "not_separately_listed",
+      "locationAgreement": "not_applicable",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0004",
+      "participationId": "PTC-ZH-0004",
+      "priorLocation": "H3N16-11",
+      "sourceRowId": "DIR-ZH-0150",
+      "sourcePage": 4,
+      "directoryName": "Böllhoff (China) Fastenings Co., Ltd.",
+      "directoryLocations": [
+        "H3N16-11"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0005",
+      "participationId": "PTC-ZH-0005",
+      "priorLocation": "H3N16-9",
+      "sourceRowId": "DIR-ZH-0151",
+      "sourcePage": 4,
+      "directoryName": "BOSSARD AEROSPACE GERMANY GMBH",
+      "directoryLocations": [
+        "H3N16-9"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0006",
+      "participationId": "PTC-ZH-0006",
+      "priorLocation": "H3N16-19",
+      "sourceRowId": "DIR-ZH-0153",
+      "sourcePage": 4,
+      "directoryName": "Broetje-Automation GmbH",
+      "directoryLocations": [
+        "H3N16-19"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0007",
+      "participationId": "PTC-ZH-0007",
+      "priorLocation": "H3N16-18",
+      "sourceRowId": "DIR-ZH-0337",
+      "sourcePage": 9,
+      "directoryName": "Edgar Hausmann GmbH",
+      "directoryLocations": [
+        "H3N16-18"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0008",
+      "participationId": "PTC-ZH-0008",
+      "priorLocation": "H3N16-6",
+      "sourceRowId": "DIR-ZH-0339",
+      "sourcePage": 9,
+      "directoryName": "E Fluid Technology Co., Ltd.",
+      "directoryLocations": [
+        "H3N16-6"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0009",
+      "participationId": "PTC-ZH-0009",
+      "priorLocation": "H3N16",
+      "sourceRowId": null,
+      "sourcePage": null,
+      "directoryName": null,
+      "directoryLocations": [],
+      "directoryCountry": null,
+      "identityStatus": "not_separately_listed",
+      "locationAgreement": "not_applicable",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0010",
+      "participationId": "PTC-ZH-0010",
+      "priorLocation": "H3N16-13",
+      "sourceRowId": "DIR-ZH-0372",
+      "sourcePage": 9,
+      "directoryName": "GEDORE Tool Trading (Shanghai) Co. Ltd.",
+      "directoryLocations": [
+        "H3N16-13"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0011",
+      "participationId": "PTC-ZH-0011",
+      "priorLocation": "H3N16-10",
+      "sourceRowId": "DIR-ZH-0477",
+      "sourcePage": 12,
+      "directoryName": "HQW Precision GmbH",
+      "directoryLocations": [
+        "H3N16-10"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0012",
+      "participationId": "PTC-ZH-0012",
+      "priorLocation": "H3N16-2",
+      "sourceRowId": "DIR-ZH-0503",
+      "sourcePage": 12,
+      "directoryName": "IHSE GmbH Asia Pacific Pte. Ltd.",
+      "directoryLocations": [
+        "H3N16-2"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0013",
+      "participationId": "PTC-ZH-0013",
+      "priorLocation": "H3N16-5",
+      "sourceRowId": "DIR-ZH-0577",
+      "sourcePage": 14,
+      "directoryName": "KNIPEX Tools (Shanghai) Co., Ltd.",
+      "directoryLocations": [
+        "H3N16-5"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0014",
+      "participationId": "PTC-ZH-0014",
+      "priorLocation": "H3N16-7",
+      "sourceRowId": "DIR-ZH-0617",
+      "sourcePage": 15,
+      "directoryName": "Mankiewicz Gebr. & Co. (GmbH & Co. KG)",
+      "directoryLocations": [
+        "H3N16-7"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0015",
+      "participationId": "PTC-ZH-0015",
+      "priorLocation": "H3N16-8",
+      "sourceRowId": "DIR-ZH-0622",
+      "sourcePage": 15,
+      "directoryName": "Metalux Metallveredelung GmbH",
+      "directoryLocations": [
+        "H3N16-8"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0016",
+      "participationId": "PTC-ZH-0016",
+      "priorLocation": "H3N16-3",
+      "sourceRowId": "DIR-ZH-0713",
+      "sourcePage": 17,
+      "directoryName": "rose plastic (kunshan) Co. Ltd.",
+      "directoryLocations": [
+        "H3N16-3"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0017",
+      "participationId": "PTC-ZH-0017",
+      "priorLocation": "H3N16-12",
+      "sourceRowId": "DIR-ZH-0893",
+      "sourcePage": 21,
+      "directoryName": "TechSAT GmbH",
+      "directoryLocations": [
+        "H3N16-12"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0018",
+      "participationId": "PTC-ZH-0018",
+      "priorLocation": "H3N16-4",
+      "sourceRowId": "DIR-ZH-0897",
+      "sourcePage": 21,
+      "directoryName": "Teno GmbH",
+      "directoryLocations": [
+        "H3N16-4"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0019",
+      "participationId": "PTC-ZH-0019",
+      "priorLocation": "H3N16-15",
+      "sourceRowId": "DIR-ZH-0940",
+      "sourcePage": 22,
+      "directoryName": "Transfact GmbH",
+      "directoryLocations": [
+        "H3N16-15"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0020",
+      "participationId": "PTC-ZH-0020",
+      "priorLocation": "H3N16-1",
+      "sourceRowId": "DIR-ZH-0957",
+      "sourcePage": 22,
+      "directoryName": "ViscoTec Shanghai Limited",
+      "directoryLocations": [
+        "H3N16-1"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0021",
+      "participationId": "PTC-ZH-0021",
+      "priorLocation": "H3N16-17",
+      "sourceRowId": "DIR-ZH-0959",
+      "sourcePage": 22,
+      "directoryName": "Volz Servos GmbH",
+      "directoryLocations": [
+        "H3N16-17"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0022",
+      "participationId": "PTC-ZH-0022",
+      "priorLocation": "H4S1",
+      "sourceRowId": "DIR-ZH-0020",
+      "sourcePage": 1,
+      "directoryName": "Airbus SAS",
+      "directoryLocations": [
+        "H4S1",
+        "VIP-A9",
+        "STATIC DISPLAY (JINWAN)"
+      ],
+      "directoryCountry": "FRANCE",
+      "identityStatus": "distinct_legal_name_review",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0023",
+      "participationId": "PTC-ZH-0023",
+      "priorLocation": "H8N12",
+      "sourceRowId": "DIR-ZH-0598",
+      "sourcePage": 14,
+      "directoryName": "Liebherr-Aerospace & Transportation SAS",
+      "directoryLocations": [
+        "H8N12"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0024",
+      "participationId": "PTC-ZH-0024",
+      "priorLocation": "H3N17",
+      "sourceRowId": "DIR-ZH-0609",
+      "sourcePage": 15,
+      "directoryName": "Lufthansa Technik AG",
+      "directoryLocations": [
+        "H3N17"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0025",
+      "participationId": "PTC-ZH-0025",
+      "priorLocation": "H3N10-3",
+      "sourceRowId": "DIR-ZH-0633",
+      "sourcePage": 15,
+      "directoryName": "MTU Maintenance Zhuhai Co., Ltd.",
+      "directoryLocations": [
+        "H3N10-3"
+      ],
+      "directoryCountry": "GERMANY",
+      "identityStatus": "distinct_legal_name_review",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0026",
+      "participationId": "PTC-ZH-0026",
+      "priorLocation": "H5S1",
+      "sourceRowId": "DIR-ZH-0902",
+      "sourcePage": 21,
+      "directoryName": "The Boeing Company",
+      "directoryLocations": [
+        "H5S1"
+      ],
+      "directoryCountry": "USA",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0027",
+      "participationId": "PTC-ZH-0027",
+      "priorLocation": "H3N27",
+      "sourceRowId": "DIR-ZH-0371",
+      "sourcePage": 9,
+      "directoryName": "GE Aerospace",
+      "directoryLocations": [
+        "H3N27"
+      ],
+      "directoryCountry": "USA",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0028",
+      "participationId": "PTC-ZH-0028",
+      "priorLocation": "H3N25",
+      "sourceRowId": "DIR-ZH-0710",
+      "sourcePage": 17,
+      "directoryName": "Rolls-Royce",
+      "directoryLocations": [
+        "H3N25"
+      ],
+      "directoryCountry": "UNITED KINGDOM",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0029",
+      "participationId": "PTC-ZH-0029",
+      "priorLocation": "H5B26",
+      "sourceRowId": "DIR-ZH-0894",
+      "sourcePage": 21,
+      "directoryName": "Tecnam Aircraft",
+      "directoryLocations": [
+        "H5B26"
+      ],
+      "directoryCountry": "ITALY",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    },
+    {
+      "companyId": "CMP-ZH-0030",
+      "participationId": "PTC-ZH-0030",
+      "priorLocation": "H11E16",
+      "sourceRowId": "DIR-ZH-0412",
+      "sourcePage": 10,
+      "directoryName": "Guangzhou DSPPA Audio Co., Ltd.",
+      "directoryLocations": [
+        "H11E16"
+      ],
+      "directoryCountry": "CHINA",
+      "identityStatus": "candidate_match",
+      "locationAgreement": "matches",
+      "ownerReview": "pending"
+    }
+  ],
+  "limitations": "Source rows preserved; canonical identity review and full map-by-map reconciliation remain pending. No geometry or classification assignments. 28-count difference unresolved at individual-row level."
+}

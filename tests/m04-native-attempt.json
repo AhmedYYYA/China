@@ -1,0 +1,17 @@
+{
+  "status": "BLOCKED_BEFORE_EXECUTION",
+  "adapterBlob": "204a20b0efa352760a87dc5ed0377dbe9de052a8",
+  "attempts": [
+    {
+      "context": "file:// local fixture",
+      "result": "ERR_BLOCKED_BY_ADMINISTRATOR"
+    },
+    {
+      "context": "http://127.0.0.1 loopback fixture",
+      "result": "ERR_BLOCKED_BY_ADMINISTRATOR"
+    }
+  ],
+  "nativeChecksExecuted": 0,
+  "fullApplicationBrowserTests": "NOT RUN",
+  "physicalDeviceTests": "NOT RUN"
+}

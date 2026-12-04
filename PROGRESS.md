@@ -10,8 +10,9 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | M00 | Documentation baseline approved | G01 approved; verify repository commit and branches |
 | M01 | Conditionally accepted by owner | 1,097 source rows and 1,223 locations; unresolved identity, visual, source and access verification retained |
 | M02 | Conditionally accepted by owner | 44 contracts; 51 tests passed; integration requirements remain open |
-| M03 | Interactive design preview prepared; G03 review pending | 24 simulated-document/static tests passed; browser and owner review outstanding |
-| M04–M07 | Not started | Wait for data/design gates; implement shared source |
+| M03 | Conditionally accepted by owner | 37 component checks; actual browser/device and detailed design work remain |
+| M04 | Foundation implementation prepared; owner review pending | 33 component/build checks passed; native browser/offline acceptance outstanding |
+| M05–M07 | Not started | Integrate workspaces after foundation review |
 | M08 | Not run | All AT rows not run; actual device evidence mandatory |
 | M09 | Not authorised | Explicit repository and release permissions separate |
 
@@ -27,7 +28,7 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | B07 | Asset permissions and storage/package sizes unknown | Distribution constraints | Rights review and storage measurements |
 | B08 | Short lead time before reported exhibition | Full feature release may not be feasible | Prioritise verified preview without false completion claim |
 
-G01 approved. M01 conditionally accepted. M02 conditionally accepted by owner; G03 design approval pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
+G01 approved. M01 conditionally accepted. M02 conditionally accepted by owner; M03 conditionally accepted; M04 engineering review pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
 
 ## M01 acquisition update — 2026-12-04
 Draft package 0.1.0-staging staged on develop. 30 organisations, 23 source-reported booth assignments, 17 references, 124 assertions; 18 in-memory checks passed. Full directory, current map, public hours, source rights and G02 review outstanding. No claim of full M01 completion. No application development, deployment or test execution.
@@ -59,3 +60,6 @@ Owner conditionally accepted M02 with all documented integration requirements ca
 
 ## M03 refinement — 0.1.1-design · 4 December 2026
 Continuation interpreted as further M03 review, not G03 approval or permission for M04. Refined responsive spacing, mobile navigation target size, field labels, search announcement, skip link, splash focus idempotence, print contrast, date persistence and guarded preview-only backup validation/restoration. Corrupt stored local data is preserved pending explicit restore/reset. No source payload changed. 37/37 executed simulated-document/static checks passed. A reconstructed English dashboard layout fixture was rendered in Chromium at four viewport sizes; all fit without horizontal overflow and navigation targets were at least 44px. Full repository HTML browser/device, Arabic visual, accessibility and usability acceptance remain pending. No deployment, no new map/routing, no M04 authorisation.
+
+## M04 — Application foundation · 0.1.0-foundation · 4 December 2026
+Owner conditionally accepted M03, retaining the unresolved design/testing items, and explicitly authorised M04 on develop only. Implemented dependency-free ES module foundation against M02 contracts: native IndexedDB version 1 adapter (four snapshot stores; optimistic revision checks and atomic transactions), explicit memory fallback, validated staging boot, separate private settings, JSON package import/export/preview/confirmation, public backup/rollback, administrative source directory projection, and shared portable/web build generator. Both editions generated in memory from unchanged M01 data; portable runtime embeds CSS/JS/data and has no service worker/network calls; web build has local manifest and versioned same-origin shell cache. 23 foundation/memory and 10 pure build/syntax checks passed. Native IndexedDB test attempt used a byte-identical copy of storage module (Git blob 204a20b0efa352760a87dc5ed0377dbe9de052a8); Chromium administrator policy blocked both file and loopback navigation before tests ran. Native persistence, full browser boot, service worker install/offline reload, physical devices and actual Node filesystem build remain NOT RUN. M04 foundation console is separate from M03 prototype; complete six-workspace integration remains later work. Asset binaries, indexed collection-level storage/search and real legacy migration remain outstanding; snapshot storage is an initial engineering choice subject to scale tests. No dependencies installed, no deployment, no changes to source dataset, main or prototype. M04 owner review pending.

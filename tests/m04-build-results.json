@@ -1,0 +1,50 @@
+{
+  "version": "0.1.0-foundation",
+  "execution": "Actual pure build function execution with staged dataset in V8; generated code syntax checked. Filesystem build runner, full browser boot, cache installation and offline reload not executed.",
+  "checks": [
+    {
+      "name": "Both editions generated",
+      "passed": true
+    },
+    {
+      "name": "Same application bundle in both editions",
+      "passed": true
+    },
+    {
+      "name": "Portable uses only embedded CSS, data and JavaScript",
+      "passed": true
+    },
+    {
+      "name": "Portable runtime lacks service worker and network calls",
+      "passed": true
+    },
+    {
+      "name": "Generated application script parses",
+      "passed": true
+    },
+    {
+      "name": "Generated web service worker and registration parse",
+      "passed": true
+    },
+    {
+      "name": "Both embedded seeds conserve all source records",
+      "passed": true
+    },
+    {
+      "name": "Web cache restricts requests to explicit build asset list",
+      "passed": true
+    },
+    {
+      "name": "Web manifest resolves local start and scope",
+      "passed": true
+    },
+    {
+      "name": "No external map or image assets bundled",
+      "passed": true
+    }
+  ],
+  "passed": 10,
+  "failed": 0,
+  "portableCharacters": 1088594,
+  "webFiles": 7
+}

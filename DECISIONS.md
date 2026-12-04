@@ -34,3 +34,6 @@ Owner conditionally accepted M01 with documented unresolved discrepancies and au
 
 ## M03 authorisation — 4 December 2026
 Owner conditionally accepted M02 with outstanding integration work preserved and authorised a professional high-fidelity responsive prototype, using actual available data where appropriate, on develop only; no deployment. Proposed visual composition, single-file design preview and prototype-only local persistence are submitted for G03 review, not changes to D01–D09 or the final technical stack.
+
+## M04 authorisation — 4 December 2026
+Owner conditionally accepted M03 and authorised application foundation on develop only, no deployment. Existing D01–D09 remain binding. Dependency-free modular ECMAScript and snapshot IndexedDB storage are provisional implementation choices, not a ratification or removal of proposed React/TypeScript/Vite stack, full indexed entity storage, or final UX. Browser, dependency and scale acceptance remain open.

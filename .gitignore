@@ -17,3 +17,9 @@ workspace/
 backups/
 local-data/
 *.local.json
+
+# Local M04 engineering artifacts; never commit generated builds or private exports
+dist-m04/
+m04-browser-review/
+tvp-private-backup*.json
+tvp-staging-data*.json

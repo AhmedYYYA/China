@@ -1,0 +1,20 @@
+import {readFileSync} from 'node:fs';
+import {migrateM01} from '../schemas/m02-contract.mjs';
+import {M04_INPUTS,renderBuilds} from '../src/core/build.mjs';
+const input=Object.fromEntries(M04_INPUTS.map(k=>[k,JSON.parse(readFileSync(new URL('../data/exhibitions/zhuhai-2026/'+k,import.meta.url),'utf8'))]));
+const modules=['schemas/m02-contract.mjs','src/services/storage.mjs','src/core/foundation.mjs','src/components/foundation-ui.mjs'].map(p=>readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+const style=readFileSync(new URL('../src/styles/foundation.css',import.meta.url),'utf8');
+const seed=migrateM01(input),out=renderBuilds(seed,modules,style,'test-m04');
+const checks=[];function check(name,fn){try{if(!fn())throw Error("false");checks.push({name,passed:true});}catch(e){checks.push({name,passed:false,error:e.message});}}
+check("Both editions generated",()=>Object.keys(out).length===8);
+check("Same application bundle in both editions",()=>out["portable.html"].includes("<script>"+out["web/app.js"]+"</script>"));
+check("Portable uses only embedded CSS, data and JavaScript",()=>!/<(?:script|link|img)[^>]+(?:src|href)=/i.test(out["portable.html"])&&out["portable.html"].includes("connect-src 'none'"));
+check("Portable runtime lacks service worker and network calls",()=>!/\bserviceWorker\b|\b(?:fetch|XMLHttpRequest|WebSocket|eval)\s*\(/.test(out["web/app.js"]));
+check("Generated application script parses",()=>{new Function(out["web/app.js"]);return true;});
+check("Generated web service worker and registration parse",()=>{new Function(out["web/sw.js"]);new Function(out["web/web-offline.js"]);return true;});
+check("Both embedded seeds conserve all source records",()=>["portable.html","web/index.html"].every(n=>{const p=JSON.parse(out[n].match(/<script type="application\/json" id="seed">([\s\S]*?)<\/script>/)[1]);return p.records.sourceRows.length===1097&&p.records.sourceLocations.length===1223&&!p.manifest.routingApproved;}));
+check("Web cache restricts requests to explicit build asset list",()=>out["web/sw.js"].includes('if(!match)return')&&out["web/sw.js"].includes('u.origin!==scope.origin')&&!out["web/sw.js"].includes("privateWorkspaces"));
+check("Web manifest resolves local start and scope",()=>{const p=JSON.parse(out["web/manifest.webmanifest"]);return p.start_url==="./index.html"&&p.scope==="./";});
+check("No external map or image assets bundled",()=>!/<img\b/i.test(out["portable.html"])&&seed.records.maps.length===0);
+for(const t of checks)console.log((t.passed?"PASS ":"FAIL ")+t.name+(t.error?" "+t.error:""));
+if(checks.some(t=>!t.passed))process.exitCode=1;

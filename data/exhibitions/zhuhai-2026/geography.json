@@ -7,15 +7,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0037"
+        "AST-0037",
+        "AST-0150"
       ]
     },
     {
@@ -25,15 +27,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0040"
+        "AST-0040",
+        "AST-0151"
       ]
     },
     {
@@ -59,15 +63,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0047"
+        "AST-0047",
+        "AST-0152"
       ]
     },
     {
@@ -77,15 +83,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0050"
+        "AST-0050",
+        "AST-0153"
       ]
     },
     {
@@ -113,15 +121,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0057"
+        "AST-0057",
+        "AST-0154"
       ]
     },
     {
@@ -131,15 +141,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0060"
+        "AST-0060",
+        "AST-0155"
       ]
     },
     {
@@ -165,15 +177,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0068"
+        "AST-0068",
+        "AST-0156"
       ]
     },
     {
@@ -183,15 +197,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0071"
+        "AST-0071",
+        "AST-0157"
       ]
     },
     {
@@ -201,15 +217,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0074"
+        "AST-0074",
+        "AST-0158"
       ]
     },
     {
@@ -219,15 +237,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0077"
+        "AST-0077",
+        "AST-0159"
       ]
     },
     {
@@ -237,15 +257,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0080"
+        "AST-0080",
+        "AST-0160"
       ]
     },
     {
@@ -255,35 +277,39 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
-      "geometry": null,
-      "verifiedForRouting": false,
-      "recordStatus": "draft",
-      "revision": 1,
-      "assertionIds": [
-        "AST-0083"
-      ]
-    },
-    {
-      "id": "LOC-ZH-0016",
-      "participationId": "PTC-ZH-0016",
-      "reportedLabel": null,
-      "sourceIds": [
-        "REF-005",
-        "REF-006",
-        "REF-007"
-      ],
-      "status": "conflicting",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
       "revision": 2,
       "assertionIds": [
+        "AST-0083",
+        "AST-0161"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0016",
+      "participationId": "PTC-ZH-0016",
+      "reportedLabel": "H3N16-3",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007",
+        "REF-024"
+      ],
+      "status": "preferred_pdf_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 3,
+      "assertionIds": [
         "AST-0087",
         "AST-0136",
-        "AST-0137"
+        "AST-0137",
+        "AST-0162"
       ],
       "reportedAlternatives": [
         {
@@ -313,35 +339,39 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
-      "geometry": null,
-      "verifiedForRouting": false,
-      "recordStatus": "draft",
-      "revision": 1,
-      "assertionIds": [
-        "AST-0090"
-      ]
-    },
-    {
-      "id": "LOC-ZH-0018",
-      "participationId": "PTC-ZH-0018",
-      "reportedLabel": null,
-      "sourceIds": [
-        "REF-005",
-        "REF-006",
-        "REF-007"
-      ],
-      "status": "conflicting",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
       "revision": 2,
       "assertionIds": [
+        "AST-0090",
+        "AST-0163"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0018",
+      "participationId": "PTC-ZH-0018",
+      "reportedLabel": "H3N16-4",
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007",
+        "REF-024"
+      ],
+      "status": "preferred_pdf_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 3,
+      "assertionIds": [
         "AST-0093",
         "AST-0139",
-        "AST-0140"
+        "AST-0140",
+        "AST-0164"
       ],
       "reportedAlternatives": [
         {
@@ -371,15 +401,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0096"
+        "AST-0096",
+        "AST-0165"
       ]
     },
     {
@@ -389,15 +421,17 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0100"
+        "AST-0100",
+        "AST-0166"
       ]
     },
     {
@@ -407,31 +441,44 @@
       "sourceIds": [
         "REF-005",
         "REF-006",
-        "REF-007"
+        "REF-007",
+        "REF-024"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0103"
+        "AST-0103",
+        "AST-0167"
       ]
     },
     {
       "id": "LOC-ZH-0029",
       "participationId": "PTC-ZH-0029",
-      "reportedLabel": "Hall 5, Booth 26",
+      "reportedLabel": "H5B26",
       "sourceIds": [
-        "REF-009"
+        "REF-009",
+        "REF-024"
       ],
-      "status": "company_statement",
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0120"
+        "AST-0120",
+        "AST-0175"
+      ],
+      "reportedAlternatives": [
+        {
+          "label": "Hall 5, Booth 26",
+          "sourceIds": [
+            "REF-009"
+          ],
+          "assertionId": "AST-0120"
+        }
       ]
     },
     {
@@ -439,15 +486,129 @@
       "participationId": "PTC-ZH-0030",
       "reportedLabel": "H11E16",
       "sourceIds": [
-        "REF-010"
+        "REF-010",
+        "REF-024"
       ],
-      "status": "company_statement",
+      "status": "pdf_observed_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 2,
+      "assertionIds": [
+        "AST-0123",
+        "AST-0176"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0022",
+      "participationId": "PTC-ZH-0022",
+      "reportedLabel": "H4S1",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "pdf_observed_pending_review",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0123"
+        "AST-0168"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0023",
+      "participationId": "PTC-ZH-0023",
+      "reportedLabel": "H8N12",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "pdf_observed_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0169"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0024",
+      "participationId": "PTC-ZH-0024",
+      "reportedLabel": "H3N17",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "pdf_observed_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0170"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0025",
+      "participationId": "PTC-ZH-0025",
+      "reportedLabel": "H3N10-3",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "pdf_observed_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0171"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0026",
+      "participationId": "PTC-ZH-0026",
+      "reportedLabel": "H5S1",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "pdf_observed_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0172"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0027",
+      "participationId": "PTC-ZH-0027",
+      "reportedLabel": "H3N27",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "pdf_observed_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0173"
+      ]
+    },
+    {
+      "id": "LOC-ZH-0028",
+      "participationId": "PTC-ZH-0028",
+      "reportedLabel": "H3N25",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "pdf_observed_pending_review",
+      "geometry": null,
+      "verifiedForRouting": false,
+      "recordStatus": "draft",
+      "revision": 1,
+      "assertionIds": [
+        "AST-0174"
       ]
     }
   ],
@@ -459,7 +620,7 @@
   "visitorEdges": [],
   "mapAssets": [],
   "verifiedForRouting": false,
-  "reason": "User-supplied December-dated composite received; exact original revision and detailed booth data remain unverified. Prior booth conflicts unresolved. No routing or geometry accepted.",
+  "reason": "Readable user-supplied December floor-plan PDF available; preferred booth candidates awaiting review; official revision, access and redistribution rights unresolved. No routing accepted.",
   "mapAcquisitionLeads": [
     {
       "id": "MAP-LEAD-001",
@@ -505,6 +666,24 @@
         "AST-0149"
       ],
       "notes": "No booth-level verification or route geometry. Original high-resolution plans required."
+    },
+    {
+      "id": "MAP-LEAD-006",
+      "sourceId": "REF-024",
+      "status": "readable_user_supplied_pdf",
+      "currentRevision": null,
+      "printedEventDates": [
+        "2026-12-07",
+        "2026-12-13"
+      ],
+      "accepted": false,
+      "notes": "Readable 10-page plan set; original URL inaccessible, rights and authoritative revision remain open. No map geometry, routes or chalet access data accepted.",
+      "assertionIds": [
+        "AST-0177",
+        "AST-0178",
+        "AST-0179",
+        "AST-0180"
+      ]
     }
   ]
 }

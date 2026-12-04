@@ -1,45 +1,57 @@
 {
   "asOfDate": "2026-12-04",
-  "method": "M01 composite attachment metadata checks only; previous phase validation remains in Git history. No application tests.",
+  "method": "Targeted PDF cross-check metadata and structural checks. Not application tests or official source authentication.",
   "checks": [
     {
-      "label": "User source reference unique",
+      "label": "Unique reference IDs",
       "passed": true
     },
     {
-      "label": "All new assertions linked to source",
+      "label": "Unique assertion IDs",
       "passed": true
     },
     {
-      "label": "Ten unique panel records",
+      "label": "All assertion references resolve",
       "passed": true
     },
     {
-      "label": "No panel geometry or routing accepted",
+      "label": "Prior source assertions preserved",
       "passed": true
     },
     {
-      "label": "No raw asset redistributed",
+      "label": "All location links resolve",
       "passed": true
     },
     {
-      "label": "No previous map accepted",
+      "label": "All reviewed records linked",
       "passed": true
     },
     {
-      "label": "Existing booth conflicts retained",
+      "label": "Two conflicting records retain historical alternatives",
       "passed": true
     },
     {
-      "label": "Original directory and current original floor plan still pending",
+      "label": "No records promoted",
       "passed": true
     },
     {
-      "label": "Versions consistent",
+      "label": "No geometry or routing approved",
+      "passed": true
+    },
+    {
+      "label": "No raw PDF redistributed",
+      "passed": true
+    },
+    {
+      "label": "Complete directory not claimed",
+      "passed": true
+    },
+    {
+      "label": "Version consistent",
       "passed": true
     }
   ],
-  "passed": 9,
+  "passed": 12,
   "failed": 0,
   "applicationTests": "NOT RUN"
 }

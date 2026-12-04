@@ -37,3 +37,6 @@ Version 0.2.0-staging: 1125 secondary listing count arithmetically reconciled, n
 
 ## M01 composite map review — 2026-12-04
 User-supplied low-resolution December-dated plan received: ten panel headings inventoried, 9 targeted metadata checks passed. Dataset 0.2.1-staging; original directory and current high-resolution authenticated floor plans remain outstanding. No geometry, booth changes, raw asset redistribution or deployment.
+
+## PDF review — 0.3.0-staging
+Owner supplied readable 10-page PDF (SHA-256 38c5458d66384d2314d14a4eeef5450e767d15fff8cec327cfddc4df4e4bb3b9). 27 existing commercial entries visually cross-checked: 17 matching labels, 2 preferred conflict candidates, 7 newly recorded booth candidates, 1 normalised label. 12 structural checks passed. Previous assertions retained; all data remain draft. Page 10 prints 7–10 December 2026 and drawing date 19 November 2026. No independent revision authentication, complete directory, routing approval or raw asset redistribution. No deployment.

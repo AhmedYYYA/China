@@ -18,3 +18,6 @@ Review manifest.json, quality.json, references.json and validation.json before a
 ## User-provided composite — 0.2.1-staging
 
 Received IMG_6225.webp (217 × 1536 pixels). Ten high-level plan headings are legible and repeat the December event dates. Original map revision, individual booth assignments, original directory and asset rights remain unverified. See floorplan-review.json. No raw image or geometry committed. 9 targeted metadata checks passed; no application tests.
+
+## PDF review — 0.3.0-staging
+Owner supplied readable 10-page PDF (SHA-256 38c5458d66384d2314d14a4eeef5450e767d15fff8cec327cfddc4df4e4bb3b9). 27 existing commercial entries visually cross-checked: 17 matching labels, 2 preferred conflict candidates, 7 newly recorded booth candidates, 1 normalised label. 12 structural checks passed. Previous assertions retained; all data remain draft. Page 10 prints 7–10 December 2026 and drawing date 19 November 2026. No independent revision authentication, complete directory, routing approval or raw asset redistribution. No deployment.

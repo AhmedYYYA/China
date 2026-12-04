@@ -22,3 +22,6 @@ Map listing direct access failed; two organiser PDF references were found, but s
 ## User-supplied composite review — 2026-12-04
 
 Inspected the actual uploaded image; ten panel headings identifiable. Headers display 7–13 December 2026, consistent with the event date record and distinct from the historical November-dated plan. Printed event dates do not authenticate map revision. At 217 pixels wide most individual company and booth labels cannot be reliably read. No prior location conflict resolved, no new booth records imported, no image redistributed. Request individual original high-resolution map panels and original exhibitor directory. The original WeChat source remains independently inaccessible. M01 acceptance is pending.
+
+## PDF review — 0.3.0-staging
+Owner supplied readable 10-page PDF (SHA-256 38c5458d66384d2314d14a4eeef5450e767d15fff8cec327cfddc4df4e4bb3b9). 27 existing commercial entries visually cross-checked: 17 matching labels, 2 preferred conflict candidates, 7 newly recorded booth candidates, 1 normalised label. 12 structural checks passed. Previous assertions retained; all data remain draft. Page 10 prints 7–10 December 2026 and drawing date 19 November 2026. No independent revision authentication, complete directory, routing approval or raw asset redistribution. No deployment.

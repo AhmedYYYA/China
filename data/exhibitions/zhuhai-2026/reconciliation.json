@@ -367,6 +367,24 @@
         "AST-0149"
       ],
       "notes": "No booth-level verification or route geometry. Original high-resolution plans required."
+    },
+    {
+      "id": "MAP-LEAD-006",
+      "sourceId": "REF-024",
+      "status": "readable_user_supplied_pdf",
+      "currentRevision": null,
+      "printedEventDates": [
+        "2026-12-07",
+        "2026-12-13"
+      ],
+      "accepted": false,
+      "notes": "Readable 10-page plan set; original URL inaccessible, rights and authoritative revision remain open. No map geometry, routes or chalet access data accepted.",
+      "assertionIds": [
+        "AST-0177",
+        "AST-0178",
+        "AST-0179",
+        "AST-0180"
+      ]
     }
   ],
   "originalDirectoryAcquired": false,
@@ -378,5 +396,7 @@
     "Enable automated visitor routes"
   ],
   "note": "A full official directory or rights-cleared copy is required for row-level ingestion. No external source files were downloaded or republished.",
-  "userCompositeReceived": true
+  "userCompositeReceived": true,
+  "readableUserPdfReceived": true,
+  "pdfReviewFile": "pdf-review.json"
 }

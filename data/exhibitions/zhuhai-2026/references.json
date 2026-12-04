@@ -322,6 +322,24 @@
       "limitations": "217 × 1536 pixels; legible high-level headings and repeated printed December 2026 event dates; booth text mostly unreadable, no authenticated revision, original dimensions, map scale, public access or redistribution rights. Original WeChat connection asserted by conversation context, not independently authenticated.",
       "sha256": "04c28938ed7199f3ce2af7533ecc06cc5d7e56632bd7b8ebd3ac7bb91fbfa5ac",
       "revision": 1
+    },
+    {
+      "id": "REF-024",
+      "title": "Airshow China 2026 Floor Plan3.pdf",
+      "issuer": "Zhuhai Airshow Group branding printed; original URL supplied by owner",
+      "sourceKind": "S5",
+      "urlOrFilename": "Airshow China 2026 Floor Plan3.pdf",
+      "originalUrl": "https://www.airshow.com.cn/UploadFiles/SingleNode/Airshow%20China%202026%20Floor%20Plan3.pdf",
+      "retrievedDate": "2026-12-04",
+      "publicationDate": null,
+      "access": "user_supplied_pdf_text_and_visual_review",
+      "usageRights": "not_established_metadata_only",
+      "pageOrSection": "10 pages",
+      "sha256": "38c5458d66384d2314d14a4eeef5450e767d15fff8cec327cfddc4df4e4bb3b9",
+      "byteLength": 19363599,
+      "pdfMetadataModification": "2026-11-30T23:11:27+08:00",
+      "limitations": "Direct organiser URL could not be retrieved; uploaded file reviewed locally. File metadata is not publication or revision authentication. Page 10 prints a drawing date of 2026-11-19 and local event dates 7–10 December. Original directory not included. No raw assets redistributed.",
+      "revision": 1
     }
   ],
   "assertions": [
@@ -2969,6 +2987,539 @@
       "checkedDate": "2026-12-04",
       "checkedBy": "AI visual review; owner review pending",
       "rationale": "Manual visual reading of headings; not an authoritative complete map inventory.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0150",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0001",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-16",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0037",
+      "revision": 2
+    },
+    {
+      "id": "AST-0151",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0002",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-14",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0040",
+      "revision": 2
+    },
+    {
+      "id": "AST-0152",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0004",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-11",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0047",
+      "revision": 2
+    },
+    {
+      "id": "AST-0153",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0005",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-9",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0050",
+      "revision": 2
+    },
+    {
+      "id": "AST-0154",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0007",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-18",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0057",
+      "revision": 2
+    },
+    {
+      "id": "AST-0155",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0008",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-6",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0060",
+      "revision": 2
+    },
+    {
+      "id": "AST-0156",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0010",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-13",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0068",
+      "revision": 2
+    },
+    {
+      "id": "AST-0157",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0011",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-10",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0071",
+      "revision": 2
+    },
+    {
+      "id": "AST-0158",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0012",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-2",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0074",
+      "revision": 2
+    },
+    {
+      "id": "AST-0159",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0013",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-5",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0077",
+      "revision": 2
+    },
+    {
+      "id": "AST-0160",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0014",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-7",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0080",
+      "revision": 2
+    },
+    {
+      "id": "AST-0161",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0015",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-8",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0083",
+      "revision": 2
+    },
+    {
+      "id": "AST-0162",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0016",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-3",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0137",
+      "revision": 2
+    },
+    {
+      "id": "AST-0163",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0017",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-12",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0090",
+      "revision": 2
+    },
+    {
+      "id": "AST-0164",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0018",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-4",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0140",
+      "revision": 2
+    },
+    {
+      "id": "AST-0165",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0019",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-15",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0096",
+      "revision": 2
+    },
+    {
+      "id": "AST-0166",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0020",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-1",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0100",
+      "revision": 2
+    },
+    {
+      "id": "AST-0167",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0021",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-17",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0103",
+      "revision": 2
+    },
+    {
+      "id": "AST-0168",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0022",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H4S1",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0169",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0023",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H8N12",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 2",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0170",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0024",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N17",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0171",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0025",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N10-3",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0172",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0026",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H5S1",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0173",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0027",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N27",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0174",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0028",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N25",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0175",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0029",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H5B26",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0120",
+      "revision": 2
+    },
+    {
+      "id": "AST-0176",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0030",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H11E16",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 4",
+      "rationale": "Label and exhibitor display name visually matched on uploaded plan; legal identity and current organiser revision not independently authenticated. Staged only, not routing.",
+      "supersedesId": "AST-0123",
+      "revision": 2
+    },
+    {
+      "id": "AST-0177",
+      "subjectType": "Evidence",
+      "subjectId": "MAP-LEAD-006",
+      "fieldPath": "pageCount",
+      "value": 10,
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "PDF parsed locally.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0178",
+      "subjectType": "Evidence",
+      "subjectId": "MAP-LEAD-006",
+      "fieldPath": "printedExhibitionDateRange",
+      "value": [
+        "2026-12-07",
+        "2026-12-13"
+      ],
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 1",
+      "rationale": "Printed title header.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0179",
+      "subjectType": "Evidence",
+      "subjectId": "MAP-LEAD-006",
+      "fieldPath": "lianzhouPrintedEventDates",
+      "value": [
+        "2026-12-07",
+        "2026-12-10"
+      ],
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 10",
+      "rationale": "Page-specific exhibition period, distinct from general event dates; no visitor admission hours inferred.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0180",
+      "subjectType": "Evidence",
+      "subjectId": "MAP-LEAD-006",
+      "fieldPath": "lianzhouPrintedDrawingDate",
+      "value": "2026-11-19",
+      "sourceIds": [
+        "REF-024"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI visual and PDF text review; owner review pending",
+      "pageOrSection": "Page 10",
+      "rationale": "Printed drawing date specific to page 10; not a revision for other pages.",
       "supersedesId": null,
       "revision": 1
     }

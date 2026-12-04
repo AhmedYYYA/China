@@ -1,0 +1,690 @@
+{
+  "testedCommit": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
+  "dataset": "0.5.0-staging",
+  "execution": "V8 execution of extracted suite functions, actual M01 fixture, memory storage; no native browser or filesystem wrappers",
+  "suites": {
+    "M02": [
+      {
+        "name": "M01 migration validates",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "All source rows retained",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "All source locations retained in exact order",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "All comparisons retained",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Prior master records retained",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "References and assertions retained",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "30 crosswalk candidates and six issues",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "No canonical promotion",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Deterministic repeated migration",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Input not mutated",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Mismatched comparison rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Unsupported schema rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Duplicate ID rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Orphan source reference rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Missing location rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Duplicate ordinal rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "False canonical assignment rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "False association verification rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Missing map observation rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Map label mismatch rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Public/private leakage rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Unknown fields rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid date rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid timezone rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid time order rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Verified access without hours rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Taxonomy order protected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Parent cycle rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid participation link rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Unsupported source assertion rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "False publication and routing flags rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Unsafe JSON keys rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Nonfinite numbers rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Valid empty private package",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private package needs public context",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private data not overwritten",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Unapproved change blocked",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Changed record requires review",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Failed update leaves originals intact",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Source location label conservation",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Actual location status totals preserved",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Shared count falsification rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid normalised label rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Unresolved private evidence link rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private revision is not a public record",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Legacy backup preserved and not applied",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "JSON parser rejects invalid and oversized inputs",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Valid bounded JSON round trip",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Generic many-to-many shared booth valid",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Orphan map node rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Generic stress dataset 10k companies and 50k products",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "M04": [
+      {
+        "name": "Real M01 seed validated and staged",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Initial state contains one private setting and no fabricated records",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Seed reload is idempotent and preserves settings",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Public snapshot unchanged by private preference",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid setting rejected without write",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Stale concurrent writer rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Reload permits reviewed retry",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Malformed seed is rejected before writes",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Corrupt stored snapshot is not overwritten",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Storage absence explicitly selects memory fallback",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Storage patch invalid scope rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Public update requires approval",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Reviewed unchanged public update retains private state and backup",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Public conflicting record change blocked",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Public rollback retains private records",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private export roundtrip and confirmation",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Malformed private backup rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private import cannot accept public data",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Public export excludes private settings",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Directory projection preserves all original names, countries and pages",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Directory search and filter",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Returned snapshot mutation cannot alter persistent state",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Failed write does not report success or change controller state",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Concurrent empty-store boot safely adopts winning initialization",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid zero revision nonempty snapshot is preserved",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Missing settings in stored workspace blocks boot without overwrite",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private backup preview rejects missing settings before confirmation",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Undefined and nonplain storage patches rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Revision overflow rejected before write",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "M06": [
+      {
+        "name": "Prior private package remains valid",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Selected day persists",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Date outside event rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "General appointment saved without source association",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Overlap rejected without write",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Adjacent appointment accepted",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid time and duration rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Midnight overflow rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Appointment edit and revision",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Complete appointment and prevent edit",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Cancel and reopen appointment",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Reopen conflict rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Checklist creates one day plan",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Duplicate task ID rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Task completion persists and can reopen",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Structured draft saved",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Draft restored after controller reopen",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Draft edited and completed",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Empty completed note and completed-note edit rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private revision history and integrity",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Private backup round trip retains tasks and notes",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Source package unchanged",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Stale writer cannot overwrite private workspace",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Imported overlapping pending appointments rejected before preview and restore",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Imported appointment outside event rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Duplicate event day rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Imported day plan outside event rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Imported active date outside event rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Imported blank checklist item rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Imported completed standalone note needs content",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "All invalid imports preserve committed storage",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "M07": [
+      {
+        "name": "Create reusable general question",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Blank and duplicate questions rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Save two independent answers",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid source or answer state rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Answer editing does not promote verification",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Inactive question rejects new answer",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Saved draft accepts linked reference metadata",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Duplicate source link and unknown note rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Answer linked bidirectionally to draft",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Completed note rejects new links",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Create general gap and due date",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid due date rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Gap status sequence and closure reason",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Follow-up linked and closed",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Invalid gap link rejected",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Five local administrative report types generated",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Report source and uncertainty retained",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Report edits preserve identity and source register",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Explicit approval and locked approved report",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Arabic report and daily date validation",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Local export contains selected report only",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Backup round trip preserves knowledge history",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "Public source package unchanged",
+        "passed": true,
+        "error": null
+      },
+      {
+        "name": "No binary assets or public promotions",
+        "passed": true,
+        "error": null
+      }
+    ]
+  }
+}

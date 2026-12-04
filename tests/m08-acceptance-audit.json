@@ -1,0 +1,367 @@
+{
+  "testedBase": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
+  "candidate": "0.4.1-knowledge",
+  "date": "2026-12-04",
+  "dataset": "0.5.0-staging",
+  "statuses": {
+    "Partial": 28,
+    "Blocked": 4,
+    "Missing": 1,
+    "Not authorised": 1
+  },
+  "closed": 0,
+  "requirements": [
+    {
+      "requirement": "FR-001",
+      "test": "AT-001",
+      "status": "Partial",
+      "implementation": "exhibition.mjs; workspaces.mjs; m02-contract.mjs",
+      "evidence": "M02/M05",
+      "gap": "1,097 staged rows preserved/searchable; unique canonical identities and official completeness not established.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-002",
+      "test": "AT-002",
+      "status": "Partial",
+      "implementation": "workspaces.mjs; m02-contract.mjs",
+      "evidence": "M02/M05",
+      "gap": "Eleven bilingual taxonomy labels and directory access; approved full focused-view associations and multi-tag acceptance not established.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-003",
+      "test": "AT-003",
+      "status": "Partial",
+      "implementation": "exhibition.mjs; workspaces.mjs",
+      "evidence": "M05",
+      "gap": "Source profiles with tabs and explicit unknowns; enriched profile and identity approval incomplete.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-004",
+      "test": "AT-004",
+      "status": "Partial",
+      "implementation": "m02-contract.mjs; administrative.mjs; foundation.mjs",
+      "evidence": "M02/M07",
+      "gap": "Event IDs and local history retained; two-event switching/isolation not demonstrated.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-005",
+      "test": "AT-005",
+      "status": "Blocked",
+      "implementation": "workspaces.mjs; M01 data",
+      "evidence": "M05",
+      "gap": "Reference status displayed; rights-cleared interactive map and full map acceptance unavailable.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-006",
+      "test": "AT-006",
+      "status": "Partial",
+      "implementation": "administrative.mjs; workspaces.mjs",
+      "evidence": "M06",
+      "gap": "Standalone personal appointments/checklists only; complete manual/automatic/hybrid workflow not implemented.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-007",
+      "test": "AT-007",
+      "status": "Partial",
+      "implementation": "administrative.mjs; m02-contract.mjs",
+      "evidence": "M06",
+      "gap": "Adjacent/overlapping appointment and cancellation constraints tested; confirmed access hours and complete feasibility acceptance open.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-008",
+      "test": "AT-008",
+      "status": "Missing",
+      "implementation": "administrative.mjs",
+      "evidence": "None",
+      "gap": "Dynamic proposal comparison and approval workflow not implemented.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-009",
+      "test": "AT-009",
+      "status": "Partial",
+      "implementation": "administrative.mjs; workspaces.mjs",
+      "evidence": "M06/M07",
+      "gap": "Saved local drafts and three mode labels; differentiated forms, linked context, attachment and native reopen acceptance open.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-010",
+      "test": "AT-010",
+      "status": "Partial",
+      "implementation": "administrative.mjs; foundation.mjs",
+      "evidence": "M07",
+      "gap": "Reference metadata links only; binary evidence, reuse and byte restoration not implemented.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-011",
+      "test": "AT-011",
+      "status": "Partial",
+      "implementation": "administrative.mjs; workspaces.mjs",
+      "evidence": "M07",
+      "gap": "General Q10 reusable questions/independent answers; other approved question categories and comprehensive search open.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-012",
+      "test": "AT-012",
+      "status": "Partial",
+      "implementation": "m02-contract.mjs; administrative.mjs",
+      "evidence": "M02/M07",
+      "gap": "Source references and local revisions; competing field assertions and reviewer-approved correction workflow incomplete.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-013",
+      "test": "AT-013",
+      "status": "Partial",
+      "implementation": "administrative.mjs; workspaces.mjs",
+      "evidence": "M07",
+      "gap": "General gaps, status transitions, closure reason and follow-up tested; event/date filtering not demonstrated.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-014",
+      "test": "AT-014",
+      "status": "Partial",
+      "implementation": "administrative.mjs; workspaces.mjs",
+      "evidence": "M07/candidate",
+      "gap": "Five editable administrative templates with source metadata; three templates, redaction and real print/PDF acceptance outstanding.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-015",
+      "test": "AT-015",
+      "status": "Partial",
+      "implementation": "m02-contract.mjs; foundation.mjs; workspaces.mjs",
+      "evidence": "M02/M04/M05",
+      "gap": "Validation, review summaries and rollback; full field-level duplicate/conflict resolution and approval not demonstrated.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-016",
+      "test": "AT-016",
+      "status": "Partial",
+      "implementation": "workspaces.mjs",
+      "evidence": "M05/M07",
+      "gap": "Language/theme/preferences exercised; untranslated enums/messages and actual UI accessibility review remain.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-017",
+      "test": "AT-017",
+      "status": "Blocked",
+      "implementation": "build.mjs; storage.mjs",
+      "evidence": "candidate build",
+      "gap": "Offline structures present; file and isolated HTTPS browser navigation blocked; native offline workflow not tested.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-018",
+      "test": "AT-018",
+      "status": "Partial",
+      "implementation": "foundation.mjs; m02-contract.mjs",
+      "evidence": "M02/M04/M07",
+      "gap": "JSON backup and restore tested in memory; binary restoration, legacy migration, scoped reset and native recovery not accepted.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-019",
+      "test": "AT-019",
+      "status": "Partial",
+      "implementation": "build.mjs; build-m05.mjs",
+      "evidence": "candidate build",
+      "gap": "One portable HTML generated, syntax and static dependencies checked; actual file:// and supported-device tests blocked.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-020",
+      "test": "AT-020",
+      "status": "Not authorised",
+      "implementation": "build.mjs; build-m05.mjs",
+      "evidence": "candidate build",
+      "gap": "Web edition generated in memory; hosting/CI/distribution and deployed rollback not authorised or verified.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-021",
+      "test": "AT-021",
+      "status": "Partial",
+      "implementation": "workspaces.mjs; build-m05.mjs",
+      "evidence": "M03/M05/candidate build",
+      "gap": "Six-second timer/skip in simulation, no login, no-script fallback outside inert shell; actual timing and failure accessibility untested.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-022",
+      "test": "AT-022",
+      "status": "Partial",
+      "implementation": "workspaces.mjs; exhibition.mjs",
+      "evidence": "M05/M06",
+      "gap": "Source counts and contexts; complete next-visit metrics and all denominator/date acceptance not demonstrated.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-023",
+      "test": "AT-023",
+      "status": "Partial",
+      "implementation": "workspaces.mjs; workspaces.css",
+      "evidence": "M03/M05/M07",
+      "gap": "Six workspaces and general search, card/table layouts; actual keyboard/device/usability and map mode acceptance open.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-024",
+      "test": "AT-024",
+      "status": "Blocked",
+      "implementation": "workspaces.mjs; M01 data",
+      "evidence": "None",
+      "gap": "No verified map geometry or multi-zone navigation/revision acceptance.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-025",
+      "test": "AT-025",
+      "status": "Partial",
+      "implementation": "foundation.mjs; m02-contract.mjs",
+      "evidence": "M02/M04/M05",
+      "gap": "Memory tests preserve private workspace on public update and rollback; native transaction acceptance not established.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-026",
+      "test": "AT-026",
+      "status": "Partial",
+      "implementation": "build.mjs; m02-contract.mjs; workspaces.mjs",
+      "evidence": "M02/M04/M07/candidate",
+      "gap": "CSP and escaping checks, local export and scope isolation; real network logs, CSV and security audit outstanding.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-027",
+      "test": "AT-027",
+      "status": "Blocked",
+      "implementation": "workspaces.css; m02-contract.mjs",
+      "evidence": "M02/M03",
+      "gap": "Synthetic capacity and simulated interface evidence; native device, accessibility, contrast and performance acceptance not executed.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-028",
+      "test": "AT-028",
+      "status": "Partial",
+      "implementation": "TRACEABILITY_MATRIX.md; docs/M08_VERIFICATION.md",
+      "evidence": "M08 audit",
+      "gap": "All 34 audited; evidence/defect gates tracked; formal acceptance and owner release decision remain open.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-029",
+      "test": "AT-029",
+      "status": "Partial",
+      "implementation": "m02-contract.mjs; M01 data; workspaces.mjs",
+      "evidence": "M02/M05",
+      "gap": "Original source IDs, pages and uncertainty maintained; source rights, completeness and claim-level verification unresolved.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-030",
+      "test": "AT-030",
+      "status": "Partial",
+      "implementation": "workspaces.mjs; administrative.mjs",
+      "evidence": "M05/M07",
+      "gap": "Directory and local-note text/event/date search; cross-entity and advanced filters incomplete.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-031",
+      "test": "AT-031",
+      "status": "Partial",
+      "implementation": "storage.mjs; workspaces.mjs",
+      "evidence": "M04/M06/M07",
+      "gap": "Memory fallback and revision checks tested; unsaved forms session-only; native quota and interrupted-save recovery not demonstrated.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-032",
+      "test": "AT-032",
+      "status": "Partial",
+      "implementation": "foundation.mjs; administrative.mjs; build.mjs",
+      "evidence": "M02/M04/M06/M07/candidate build",
+      "gap": "Shared pure functions, copying and deterministic in-memory builds; full architectural and real filesystem/legacy migration acceptance incomplete.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-033",
+      "test": "AT-033",
+      "status": "Partial",
+      "implementation": "build-m05.mjs; workspaces.mjs; administrative.mjs",
+      "evidence": "M03/M05/M07/candidate build",
+      "gap": "Attribution and slogan retained in UI/report source; complete distribution metadata and actual visual/print acceptance open.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    },
+    {
+      "requirement": "FR-034",
+      "test": "AT-034",
+      "status": "Partial",
+      "implementation": "m02-contract.mjs; exhibition.mjs; administrative.mjs",
+      "evidence": "M02/M06/M07",
+      "gap": "Event dates and local time zone preserved; daily report event-local date logic; actual visitor access and confirmed programme unresolved.",
+      "fullAcceptance": "NOT CLOSED",
+      "ownerApproval": "PENDING"
+    }
+  ],
+  "evidenceMap": {
+    "M02": "tests/m08-controller-results.json:suites.M02",
+    "M03": "tests/m08-ui-build-results.json:suites.M03 (separate retained prototype)",
+    "M04": "tests/m08-controller-results.json:suites.M04",
+    "M05": "tests/m08-candidate-results.json:suites.M05",
+    "M06": "tests/m08-controller-results.json:suites.M06; tests/m08-candidate-results.json:suites.M06UI",
+    "M07": "tests/m08-controller-results.json:suites.M07; tests/m08-candidate-results.json:suites.M07UI",
+    "candidate": "tests/m08-candidate-results.json:suites.candidateBuild"
+  },
+  "release": "NO-GO",
+  "browser": "NOT RUN: administrator navigation policy",
+  "ownerGate": "PENDING"
+}

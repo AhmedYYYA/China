@@ -3,7 +3,7 @@ import {localReportExport} from "../modules/administrative.mjs";
 import {chooseStorage} from "../services/storage.mjs";
 import {createFoundation} from "../core/foundation.mjs";
 import {WORKSPACES,exhibitionModel,sourceProfile,directoryPage} from "../modules/exhibition.mjs";
-const M05_VERSION="0.4.0-knowledge";
+const M05_VERSION="0.4.1-knowledge";
 const M05_ICONS={dashboard:"M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",library:"M12 3 3 8l9 5 9-5-9-5Z M3 12l9 5 9-5",directory:"M4 21V4h12v17 M16 10h4v11 M8 8h4 M8 12h4 M8 16h4 M2 21h20",explorer:"M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z M9 3v15 M15 6v15",planner:"M4 6h16v15H4z M4 10h16 M8 3v5 M16 3v5 M8 14h3 M14 14h3",knowledge:"M4 4h16v16H4z M8 8h8 M8 12h8 M8 16h5"};
 async function startFoundation(doc=document,env=globalThis){
  const by=id=>doc.getElementById(id);
@@ -18,7 +18,7 @@ async function startFoundation(doc=document,env=globalThis){
  const pill=(t,w=false)=>'<span class="pill'+(w?' warn':'')+'">'+esc(t)+'</span>';
  const card=(h,c="c6")=>'<section class="card '+c+'">'+h+'</section>';
  const line=(a,b,c="")=>'<div class="line"><div><strong>'+esc(a)+'</strong><br><small>'+esc(b)+'</small></div>'+c+'</div>';
- const heading=(a,b,c,d)=>'<div class="headline"><div class="eyebrow">TVP / M06</div><h1>'+L(a,b)+'</h1><p class="muted">'+L(c,d)+'</p></div>';
+ const heading=(a,b,c,d)=>'<div class="headline"><div class="eyebrow">TVP / M08</div><h1>'+L(a,b)+'</h1><p class="muted">'+L(c,d)+'</p></div>';
  const empty=(a,b,c,d)=>'<div class="empty"><h3>'+L(a,b)+'</h3><p>'+L(c,d)+'</p></div>';
  const metric=(a,n,b)=>card('<small>'+esc(a)+'</small><div class="metric">'+fmt(n)+'</div><small>'+esc(b)+'</small>',"c3");
  const say=(t,e=false)=>{by("message").textContent=t;by("message").dataset.error=String(e);};
@@ -87,7 +87,7 @@ async function startFoundation(doc=document,env=globalThis){
  }else if(S.knowledgeTab==="reports"){
  const p=kReport(),types=[["daily",L("Daily","يومي")],["meeting",L("Meeting","اجتماعات")],["gap",L("Gap","فجوات")],["executive",L("Executive summary","ملخص تنفيذي")],["final",L("Final exhibition","ختامي للمعرض")]];
  body=card('<h2>'+L("Generate local draft","إنشاء مسودة محلية")+'</h2>'+kForm("report",kField("report","title",L("Report title","عنوان التقرير"),'maxlength="500"')+kSelect("report","reportType",L("Report type","نوع التقرير"),types)+kField("report","date",L("Date — daily reports only","التاريخ — للتقرير اليومي فقط"),'type="date"'))+'<p class="field-note">'+L("Five administrative templates. Company, classification and public technology register templates remain pending.","خمسة قوالب إدارية. قوالب الشركات والتصنيفات وسجل التقنيات العامة معلقة.")+'</p>'+r.reports.filter(x=>x.eventId===model.event.id).map(x=>line(x.title,x.id+" · "+x.status+" · "+x.generatedAt,btn("kn-report:"+x.id,L("Open","فتح")))).join(""),"c5");
- body+=card(p?'<h2>'+esc(p.title)+'</h2>'+line(L("Status / snapshot","الحالة / النسخة"),p.status+" · "+p.snapshotRevision)+p.sections.map((s,i)=>'<div class="section"><h3>'+esc(s.title)+'</h3><p class="profile-text" style="white-space:pre-wrap">'+esc(s.body)+'</p>'+(p.status==="draft"&&i>0&&i<p.sections.length-1?btn("kn-section:"+i,L("Edit section","تحرير القسم")):"")+'</div>').join("")+(p.status==="draft"&&S.reportBody!==null?'<div class="form section">'+area("kn-report-body",L("Edit section text — personal, unverified","تحرير النص — شخصي غير متحقق"),S.reportBody)+btn("kn-report-save",L("Save section","حفظ القسم"),"primary")+'</div>':"")+'<div class="actions section">'+(p.status==="draft"?btn("kn-approve",L("Approve local report","اعتماد التقرير المحلي")):"")+btn("kn-export",L("Export private JSON","تصدير JSON خاص"))+btn("kn-print",L("Print selected report","طباعة التقرير المحدد"))+'</div>':empty("No report selected","لم يحدد تقرير","Generate or open a saved report.","أنشئ أو افتح تقريراً محفوظاً."),"c7");
+ body+=card(p?'<h2>'+esc(p.title)+'</h2>'+line(L("Status / snapshot","الحالة / النسخة"),p.status+" · "+p.snapshotRevision)+p.sections.map((s,i)=>'<div class="section"><h3>'+esc(s.title)+'</h3><p class="profile-text">'+esc(s.body)+'</p>'+(p.status==="draft"&&i>0&&i<p.sections.length-1?btn("kn-section:"+i,L("Edit section","تحرير القسم")):"")+'</div>').join("")+(p.status==="draft"&&S.reportBody!==null?'<div class="form section">'+area("kn-report-body",L("Edit section text — personal, unverified","تحرير النص — شخصي غير متحقق"),S.reportBody)+btn("kn-report-save",L("Save section","حفظ القسم"),"primary")+btn("kn-report-discard",L("Discard section edits","تجاهل تعديلات القسم"))+'</div>':"")+'<div class="actions section">'+(p.status==="draft"?btn("kn-approve",L("Approve local report","اعتماد التقرير المحلي")):"")+btn("kn-export",L("Export private JSON","تصدير JSON خاص"))+btn("kn-print",L("Print selected report","طباعة التقرير المحدد"))+'</div>':empty("No report selected","لم يحدد تقرير","Generate or open a saved report.","أنشئ أو افتح تقريراً محفوظاً."),"c7");
  }
  return heading("Knowledge Centre","مركز المعرفة","Private records, general administrative information and traceable local reports.","سجلات خاصة ومعلومات إدارية عامة وتقارير محلية قابلة للتتبع.")+tabs+'<div class="grid">'+body+'</div>';
  }
@@ -109,9 +109,11 @@ async function startFoundation(doc=document,env=globalThis){
  const p=kReport();if(!p)return;
  if(k==="kn-section"){if(!allowDiscard(S.reportBody!==null))return;S.reportIndex=Number(v);S.reportBody=p.sections[S.reportIndex]?.body??"";render();return;}
  if(k==="kn-report-save"){if(await send({type:"reportEdit",id:p.id,index:S.reportIndex,body:S.reportBody})){S.reportBody=null;render();}return;}
+ if(k==="kn-report-discard"){if(allowDiscard(S.reportBody!==null)){S.reportBody=null;render();}return;}
+ if((k==="kn-export"||k==="kn-print")&&S.reportBody!==null){say(L("Save or discard unsaved section before export or print.","احفظ تعديلات القسم أو تجاهلها قبل التصدير أو الطباعة."),true);return;}
  if(k==="kn-approve"){if(S.reportBody!==null){say(L("Save or discard unsaved section first","احفظ القسم أو تجاهل التعديل أولاً"),true);return;}if(env.confirm(L("Approve this local snapshot? Not factual verification.","اعتماد هذه النسخة المحلية؟ لا يعني التحقق من الحقائق.")))return send({type:"reportApprove",id:p.id,approved:true});return;}
  if(k==="kn-export"){if(env.confirm(L("Export selected private report?","تصدير التقرير الخاص المحدد؟")))download(localReportExport(p),"private-report-"+p.id+".json");return;}
- if(k==="kn-print"){if(!env.confirm(L("Print selected private report?","طباعة التقرير الخاص المحدد؟")))return;const h=by("main").innerHTML;by("main").innerHTML='<article><h1>'+esc(p.title)+'</h1><p>'+esc(p.status)+' · '+esc(p.generatedAt)+'</p>'+p.sections.map(s=>'<h2>'+esc(s.title)+'</h2><p style="white-space:pre-wrap">'+esc(s.body)+'</p>').join("")+'</article>';try{env.print();}finally{by("main").innerHTML=h;}return;}
+ if(k==="kn-print"){if(!env.confirm(L("Print selected private report?","طباعة التقرير الخاص المحدد؟")))return;const h=by("main").innerHTML;by("main").innerHTML='<article><h1>'+esc(p.title)+'</h1><p>'+esc(p.status)+' · '+esc(p.generatedAt)+'</p>'+p.sections.map(s=>'<h2>'+esc(s.title)+'</h2><p class="profile-text">'+esc(s.body)+'</p>').join("")+'</article>';try{env.print();}finally{by("main").innerHTML=h;}return;}
  }
  function knowledgeInput(e){const key=e.target.id;if(key==="kn-history-query"){S.historyQuery=e.target.value.slice(0,500);return true;}if(key==="kn-report-body"){S.reportBody=e.target.value;return true;}const m=/^kn-([A-Za-z]+)-([A-Za-z]+)$/.exec(key);if(m){kDraft(m[1])[m[2]]=e.target.value;return true;}return false;}
 

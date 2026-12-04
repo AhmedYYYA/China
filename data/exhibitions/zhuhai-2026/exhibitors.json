@@ -576,7 +576,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0036"
+        "AST-0036",
+        "AST-0125"
       ],
       "reportedLocationId": "LOC-ZH-0001"
     },
@@ -596,7 +597,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0039"
+        "AST-0039",
+        "AST-0126"
       ],
       "reportedLocationId": "LOC-ZH-0002"
     },
@@ -634,7 +636,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0046"
+        "AST-0046",
+        "AST-0127"
       ],
       "reportedLocationId": "LOC-ZH-0004"
     },
@@ -654,7 +657,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0049"
+        "AST-0049",
+        "AST-0128"
       ],
       "reportedLocationId": "LOC-ZH-0005"
     },
@@ -674,7 +678,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0053"
+        "AST-0053",
+        "AST-0129"
       ],
       "reportedLocationId": "LOC-ZH-0006"
     },
@@ -694,7 +699,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0056"
+        "AST-0056",
+        "AST-0130"
       ],
       "reportedLocationId": "LOC-ZH-0007"
     },
@@ -752,7 +758,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0067"
+        "AST-0067",
+        "AST-0131"
       ],
       "reportedLocationId": "LOC-ZH-0010"
     },
@@ -772,7 +779,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0070"
+        "AST-0070",
+        "AST-0132"
       ],
       "reportedLocationId": "LOC-ZH-0011"
     },
@@ -792,7 +800,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0073"
+        "AST-0073",
+        "AST-0133"
       ],
       "reportedLocationId": "LOC-ZH-0012"
     },
@@ -832,7 +841,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0079"
+        "AST-0079",
+        "AST-0134"
       ],
       "reportedLocationId": "LOC-ZH-0014"
     },
@@ -852,7 +862,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0082"
+        "AST-0082",
+        "AST-0135"
       ],
       "reportedLocationId": "LOC-ZH-0015"
     },
@@ -870,9 +881,10 @@
         "REF-007"
       ],
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0086"
+        "AST-0086",
+        "AST-0137"
       ],
       "reportedLocationId": "LOC-ZH-0016"
     },
@@ -892,7 +904,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0089"
+        "AST-0089",
+        "AST-0138"
       ],
       "reportedLocationId": "LOC-ZH-0017"
     },
@@ -910,9 +923,10 @@
         "REF-007"
       ],
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0092"
+        "AST-0092",
+        "AST-0140"
       ],
       "reportedLocationId": "LOC-ZH-0018"
     },
@@ -932,7 +946,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0095"
+        "AST-0095",
+        "AST-0141"
       ],
       "reportedLocationId": "LOC-ZH-0019"
     },
@@ -972,7 +987,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0102"
+        "AST-0102",
+        "AST-0142"
       ],
       "reportedLocationId": "LOC-ZH-0021"
     },
@@ -990,7 +1006,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0105"
+        "AST-0105",
+        "AST-0143"
       ]
     },
     {
@@ -1075,7 +1092,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0115"
+        "AST-0115",
+        "AST-0144"
       ]
     },
     {
@@ -1092,7 +1110,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0117"
+        "AST-0117",
+        "AST-0145"
       ]
     },
     {
@@ -1109,7 +1128,8 @@
       "recordStatus": "draft",
       "revision": 1,
       "assertionIds": [
-        "AST-0119"
+        "AST-0119",
+        "AST-0146"
       ],
       "reportedLocationId": "LOC-ZH-0029"
     },

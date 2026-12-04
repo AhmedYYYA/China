@@ -12,3 +12,9 @@ Current dates corroborated by government-hosted report and event partners. Index
 6. M02: executable schemas, IDs, date/time normalisation, field status mappings, referential integrity and package migration. G02 owner review still pending.
 
 No procurement ranking, weapons performance information, restricted site information or private data collected. No deployment.
+
+## Phase 2 — 2026-12-04
+
+Directory transcriptions were accessed in readable text from Dixiaokong, Emage and Chipsmate; Xuefeiji was indexed but direct access failed. The published total is supported by endpoint numbering and the sum of 18 source filter totals; neither proves uniqueness or official completeness. Twenty existing records were cross-referenced, including two conflicting pavilion location labels. No new companies were merged or promoted. Original organiser list was not retrieved. Direct raw web retrieval from the working environment failed (DNS); source reuse rights not established.
+
+Map listing direct access failed; two organiser PDF references were found, but screenshot requests failed. The Chinese revision of 2025-08-15 prints superseded event dates; the English file revision is unresolved. Bendibao reports a 2026-11-27 cutoff but original images were not accessible. No current map asset or geometry imported. M01 remains in progress; obtain original directory and current rights-cleared public floor plans before G02. All actual application tests remain NOT RUN.

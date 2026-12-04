@@ -1,6 +1,6 @@
 {
   "asOfDate": "2026-12-04",
-  "method": "Executed in-memory checks during M01 acquisition; not application QA or M02 executable schema validation.",
+  "method": "Phase 2 in-memory reconciliation and structural checks, not application QA or full source verification.",
   "checks": [
     {
       "label": "Unique company IDs",
@@ -23,59 +23,63 @@
       "passed": true
     },
     {
-      "label": "Unique access IDs",
+      "label": "Unique crosswalk IDs",
       "passed": true
     },
     {
-      "label": "All participation company/event references resolve",
+      "label": "Participation relationships resolve",
       "passed": true
     },
     {
-      "label": "All location candidate participation references resolve",
+      "label": "Location and crosswalk relationships resolve",
       "passed": true
     },
     {
-      "label": "All assertion source references resolve",
+      "label": "Assertion source links resolve",
       "passed": true
     },
     {
-      "label": "All linked assertion IDs resolve",
+      "label": "Assertion links resolve",
       "passed": true
     },
     {
-      "label": "No fabricated route geometry or verified routing flags",
+      "label": "Superseded assertions retained",
       "passed": true
     },
     {
-      "label": "All company classifications unassigned",
+      "label": "Both conflicting records retain alternatives, no accepted label",
       "passed": true
     },
     {
-      "label": "Unknown booth data not invented",
+      "label": "Published filter arithmetic",
       "passed": true
     },
     {
-      "label": "No false coverage denominator",
+      "label": "Official denominator and coverage unset",
       "passed": true
     },
     {
-      "label": "All published source data remain staged",
+      "label": "No route geometry or verified routing",
       "passed": true
     },
     {
-      "label": "Approved taxonomy has exactly eleven codes",
+      "label": "No asset marked accepted",
       "passed": true
     },
     {
-      "label": "Event dates ordered and access dates within event",
+      "label": "No invented classification",
       "passed": true
     },
     {
-      "label": "All package filenames resolve",
+      "label": "No staged records promoted",
+      "passed": true
+    },
+    {
+      "label": "Version consistency",
       "passed": true
     }
   ],
-  "passed": 18,
+  "passed": 19,
   "failed": 0,
   "applicationTests": "NOT RUN"
 }

@@ -10,3 +10,7 @@ As of 2026-12-04. Owner-approved acquisition only; all records are draft pending
 - Field-level source assertions and explicit review queue included; 18 in-memory structural checks passed. M02 schemas and AT tests not executed. Date-only acquisition timestamp used because exact retrieval instants were not captured; schema normalisation is pending M02.
 
 Review manifest.json, quality.json, references.json and validation.json before approval. Do not publish, deploy or use for automated routing.
+
+## Phase 2 — 0.2.0-staging
+
+30 organisation records retained. 20 crosswalk candidates checked; 14 existing labels match secondary transcriptions, two conflict, and four require identity or label review. The source-reported 1,125 count is internally consistent (first and last number observed, 18 reported filter totals sum to 1,125) but the full official list, row-by-row audit and current floor-plan originals are not acquired. 21 records retain nonconflicting reported labels, two are in conflict, seven have no reported label. None are verified for routing. See reconciliation.json. 19 structural checks passed. No deployment.

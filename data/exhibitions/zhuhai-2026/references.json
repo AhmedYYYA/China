@@ -163,10 +163,10 @@
       "publicationDate": null,
       "retrievedDate": "2026-12-04",
       "pageOrSection": null,
-      "access": "unreadable_direct_indexed",
+      "access": "indexed_current_summary_direct_unreadable",
       "usageRights": "link_only_no_asset_redistribution",
-      "limitations": "Direct page had no readable content; link only.",
-      "revision": 1
+      "limitations": "Indexed official portal indicates three public exhibition areas and event date ranges; direct page unreadable. No route or geometry accepted.",
+      "revision": 2
     },
     {
       "id": "REF-013",
@@ -177,10 +177,10 @@
       "publicationDate": null,
       "retrievedDate": "2026-12-04",
       "pageOrSection": null,
-      "access": "indexed_excerpt",
+      "access": "read_text_sample_and_endpoints",
       "usageRights": "link_only_no_asset_redistribution",
-      "limitations": "Claims 1,125 listed exhibitors and 27 countries; original organiser list not independently recovered. Not an audited denominator; not imported.",
-      "revision": 1
+      "limitations": "Source claims 1125 entries and 27 countries, compiled 2026-11-28. First and last numbered records visible; 18 filter totals sum to 1125. No full row extraction, uniqueness audit or original official comparison. Common upstream source likely.",
+      "revision": 2
     },
     {
       "id": "REF-014",
@@ -191,10 +191,10 @@
       "publicationDate": "2026-11-30",
       "retrievedDate": "2026-12-04",
       "pageOrSection": null,
-      "access": "indexed_excerpt",
+      "access": "read_text_images_not_retrieved",
       "usageRights": "link_only_no_asset_redistribution",
-      "limitations": "Claims map/directory cutoff 27 November; primary files not independently retrieved. No geometry imported.",
-      "revision": 1
+      "limitations": "States directory and plan information cutoff 2026-11-27; original images not available in extracted page. No geometry or rights verified.",
+      "revision": 2
     },
     {
       "id": "REF-015",
@@ -205,10 +205,10 @@
       "publicationDate": "2026-11-29",
       "retrievedDate": "2026-12-04",
       "pageOrSection": null,
-      "access": "indexed_excerpt",
+      "access": "indexed_table_excerpt_direct_failed",
       "usageRights": "link_only_no_asset_redistribution",
-      "limitations": "Secondary transcription lead; not reconciled against original organiser directory.",
-      "revision": 1
+      "limitations": "Indexed numbered rows agree on samples; direct retrieval failed. Not independent corroboration.",
+      "revision": 2
     },
     {
       "id": "REF-016",
@@ -219,10 +219,10 @@
       "publicationDate": null,
       "retrievedDate": "2026-12-04",
       "pageOrSection": null,
-      "access": "indexed_excerpt",
+      "access": "indexed_pdf_text_visual_retrieval_failed",
       "usageRights": "link_only_no_asset_redistribution",
-      "limitations": "Search index reports 15 August 2025 revision; historical, not accepted for 2026 routing. PDF not retrieved or analysed.",
-      "revision": 1
+      "limitations": "English organiser-hosted PDF text accessible, revision/date not established in extracted text; page screenshot failed. Current validity unconfirmed; do not use for routing.",
+      "revision": 2
     },
     {
       "id": "REF-017",
@@ -236,6 +236,76 @@
       "access": "indexed_excerpt",
       "usageRights": "link_only_no_asset_redistribution",
       "limitations": "Direct retrieval failed; indexed corroboration of credential admission window, not complete visitor hours.",
+      "revision": 1
+    },
+    {
+      "id": "REF-018",
+      "title": "Additional exhibitor directory",
+      "issuer": "Emage Company",
+      "sourceKind": "S4",
+      "urlOrFilename": "https://exhibitors.emagecompany.com/vehicle/airshow16.html",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_text",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Commercial directory; sample rows inspected; no independent original provenance or reuse rights established.",
+      "revision": 1
+    },
+    {
+      "id": "REF-019",
+      "title": "Additional numbered exhibitor list",
+      "issuer": "Chipsmate",
+      "sourceKind": "S4",
+      "urlOrFilename": "https://www.chipsmate.com/activity/detail?id=242",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_text",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Sample numbered rows inspected; likely common upstream directory, not independent confirmation.",
+      "revision": 1
+    },
+    {
+      "id": "REF-020",
+      "title": "Chinese historical site plan",
+      "issuer": "Zhuhai Airshow Group Co., Ltd.",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://www.airshow.com.cn/UploadFiles/SingleNode/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E5%B1%95%E4%BC%9A%E5%9C%B0%E5%9B%BE-20250815.pdf",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "indexed_pdf_text_visual_retrieval_failed",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Revision 2025-08-15; printed November 2026 event dates superseded. Screenshot failed. Historical only; no geometry imported.",
+      "revision": 1
+    },
+    {
+      "id": "REF-021",
+      "title": "Airshow cloud visitor portal lead",
+      "issuer": "Airshow China",
+      "sourceKind": "S1",
+      "urlOrFilename": "https://cloud.airshow.com.cn/#/home",
+      "publicationDate": null,
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "direct_unavailable",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Portal referenced by government publication; could not access; no content verified.",
+      "revision": 1
+    },
+    {
+      "id": "REF-022",
+      "title": "Exhibition directory publication report",
+      "issuer": "SkyFamily",
+      "sourceKind": "S4",
+      "urlOrFilename": "https://skyfamily.com.cn/news/1/4964.html",
+      "publicationDate": "2026-11-26",
+      "retrievedDate": "2026-12-04",
+      "pageOrSection": null,
+      "access": "read_text",
+      "usageRights": "link_only_no_asset_redistribution",
+      "limitations": "Reports a public directory announcement on 2026-11-26; not original document and does not establish a count.",
       "revision": 1
     }
   ],
@@ -2387,6 +2457,408 @@
       "checkedDate": "2026-12-04",
       "checkedBy": "AI source review; owner review pending",
       "rationale": "Government-hosted press report announces dates; detailed agenda and access unavailable.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0125",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0001",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 1,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0126",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0002",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 9,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0127",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0004",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 14,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0128",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0005",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 15,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0129",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0006",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 16,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0130",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0007",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 27,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0131",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0010",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 33,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0132",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0011",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 40,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0133",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0012",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 42,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0134",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0014",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 56,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0135",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0015",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 57,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0136",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0016",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-3",
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "conflicting",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary transcription contradicts pavilion label; preserve both values.",
+      "supersedesId": "AST-0087",
+      "revision": 2
+    },
+    {
+      "id": "AST-0137",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0016",
+      "fieldPath": "locationResolution",
+      "value": null,
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007",
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "conflicting",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "No accepted current assignment pending original organiser or pavilion confirmation.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0138",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0017",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 79,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0139",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0018",
+      "fieldPath": "reportedBoothLabel",
+      "value": "H3N16-4",
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "conflicting",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary transcription contradicts pavilion label; preserve both values.",
+      "supersedesId": "AST-0093",
+      "revision": 2
+    },
+    {
+      "id": "AST-0140",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0018",
+      "fieldPath": "locationResolution",
+      "value": null,
+      "sourceIds": [
+        "REF-005",
+        "REF-006",
+        "REF-007",
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "conflicting",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "No accepted current assignment pending original organiser or pavilion confirmation.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0141",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0019",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 83,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0142",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0021",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 89,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Secondary directory name and reported booth label match current staged record; common upstream source possible.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0143",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0022",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 4,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Candidate for manual identity or label reconciliation; no new location or entity merger accepted.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0144",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0027",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 32,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Candidate for manual identity or label reconciliation; no new location or entity merger accepted.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0145",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0028",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 67,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Candidate for manual identity or label reconciliation; no new location or entity merger accepted.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0146",
+      "subjectType": "Participation",
+      "subjectId": "PTC-ZH-0029",
+      "fieldPath": "secondaryDirectoryRow",
+      "value": 80,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "unverified",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "AI source review; owner review pending",
+      "rationale": "Candidate for manual identity or label reconciliation; no new location or entity merger accepted.",
       "supersedesId": null,
       "revision": 1
     }

@@ -269,19 +269,41 @@
     {
       "id": "LOC-ZH-0016",
       "participationId": "PTC-ZH-0016",
-      "reportedLabel": "H3N16-4",
+      "reportedLabel": null,
       "sourceIds": [
         "REF-005",
         "REF-006",
         "REF-007"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "conflicting",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0087"
+        "AST-0087",
+        "AST-0136",
+        "AST-0137"
+      ],
+      "reportedAlternatives": [
+        {
+          "label": "H3N16-4",
+          "sourceIds": [
+            "REF-005",
+            "REF-006",
+            "REF-007"
+          ],
+          "assertionId": "AST-0087"
+        },
+        {
+          "label": "H3N16-3",
+          "sourceIds": [
+            "REF-013",
+            "REF-018",
+            "REF-019"
+          ],
+          "assertionId": "AST-0136"
+        }
       ]
     },
     {
@@ -305,19 +327,41 @@
     {
       "id": "LOC-ZH-0018",
       "participationId": "PTC-ZH-0018",
-      "reportedLabel": "H3N16-3",
+      "reportedLabel": null,
       "sourceIds": [
         "REF-005",
         "REF-006",
         "REF-007"
       ],
-      "status": "matched_within_pavilion_sources",
+      "status": "conflicting",
       "geometry": null,
       "verifiedForRouting": false,
       "recordStatus": "draft",
-      "revision": 1,
+      "revision": 2,
       "assertionIds": [
-        "AST-0093"
+        "AST-0093",
+        "AST-0139",
+        "AST-0140"
+      ],
+      "reportedAlternatives": [
+        {
+          "label": "H3N16-3",
+          "sourceIds": [
+            "REF-005",
+            "REF-006",
+            "REF-007"
+          ],
+          "assertionId": "AST-0093"
+        },
+        {
+          "label": "H3N16-4",
+          "sourceIds": [
+            "REF-013",
+            "REF-018",
+            "REF-019"
+          ],
+          "assertionId": "AST-0139"
+        }
       ]
     },
     {
@@ -415,5 +459,35 @@
   "visitorEdges": [],
   "mapAssets": [],
   "verifiedForRouting": false,
-  "reason": "No current organiser map revision or redistribution rights established; source-reported labels not accepted as map coordinates."
+  "reason": "Current organiser map and reuse rights not verified; historical or unresolved references only. Two booth conflicts require manual review. No verified routes.",
+  "mapAcquisitionLeads": [
+    {
+      "id": "MAP-LEAD-001",
+      "sourceId": "REF-011",
+      "status": "listing_indexed_direct_failed",
+      "currentRevision": null,
+      "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-002",
+      "sourceId": "REF-016",
+      "status": "pdf_text_available_visual_retrieval_failed",
+      "currentRevision": null,
+      "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-003",
+      "sourceId": "REF-020",
+      "status": "historical_superseded_event_dates",
+      "revisionDate": "2025-08-15",
+      "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-004",
+      "sourceId": "REF-014",
+      "status": "cutoff_reported_original_unavailable",
+      "reportedCutoff": "2026-11-27",
+      "accepted": false
+    }
+  ]
 }

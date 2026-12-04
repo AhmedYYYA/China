@@ -1,6 +1,6 @@
 {
   "eventId": "EVT-ZH2026",
-  "datasetVersion": "0.1.0-staging",
+  "datasetVersion": "0.2.0-staging",
   "asOfDate": "2026-12-04",
   "recordStatus": "draft",
   "publicationStatus": "staging_only",
@@ -17,7 +17,8 @@
     "DP08": "references.json"
   },
   "qualityFile": "quality.json",
-  "previousVersion": null,
+  "previousVersion": "0.1.0-staging",
   "scope": "Public exhibition administrative information only; no operational assessment",
-  "notForRouting": true
+  "notForRouting": true,
+  "reconciliationFile": "reconciliation.json"
 }

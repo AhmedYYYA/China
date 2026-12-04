@@ -1,0 +1,364 @@
+{
+  "asOfDate": "2026-12-04",
+  "version": "0.2.0-staging",
+  "recordStatus": "draft",
+  "directory": {
+    "claimedRows": 1125,
+    "firstRowObserved": 1,
+    "lastRowObserved": 1125,
+    "reportedFilterBucketCount": 18,
+    "sumOfPublishedFilterCounts": 1125,
+    "allRowsExtracted": false,
+    "uniqueLegalEntitiesAudited": false,
+    "claimedCountryCount": 27,
+    "officialDenominator": null,
+    "sourceIds": [
+      "REF-013"
+    ],
+    "sourceCompilationDate": "2026-11-28",
+    "assessment": "Internal arithmetic and endpoint numbering agree with 1125; does not demonstrate contiguous rows, uniqueness, official completeness or actual attendance.",
+    "forecastComparison": "Earlier organiser-linked reporting cites over 1100 and nearly 50 countries/regions. Scope/counting definitions unresolved."
+  },
+  "crosswalk": [
+    {
+      "id": "XW-0001",
+      "companyId": "CMP-ZH-0001",
+      "participationId": "PTC-ZH-0001",
+      "secondaryRow": 1,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0125"
+    },
+    {
+      "id": "XW-0002",
+      "companyId": "CMP-ZH-0002",
+      "participationId": "PTC-ZH-0002",
+      "secondaryRow": 9,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0126"
+    },
+    {
+      "id": "XW-0004",
+      "companyId": "CMP-ZH-0004",
+      "participationId": "PTC-ZH-0004",
+      "secondaryRow": 14,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0127"
+    },
+    {
+      "id": "XW-0005",
+      "companyId": "CMP-ZH-0005",
+      "participationId": "PTC-ZH-0005",
+      "secondaryRow": 15,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0128"
+    },
+    {
+      "id": "XW-0006",
+      "companyId": "CMP-ZH-0006",
+      "participationId": "PTC-ZH-0006",
+      "secondaryRow": 16,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0129"
+    },
+    {
+      "id": "XW-0007",
+      "companyId": "CMP-ZH-0007",
+      "participationId": "PTC-ZH-0007",
+      "secondaryRow": 27,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0130"
+    },
+    {
+      "id": "XW-0010",
+      "companyId": "CMP-ZH-0010",
+      "participationId": "PTC-ZH-0010",
+      "secondaryRow": 33,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0131"
+    },
+    {
+      "id": "XW-0011",
+      "companyId": "CMP-ZH-0011",
+      "participationId": "PTC-ZH-0011",
+      "secondaryRow": 40,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0132"
+    },
+    {
+      "id": "XW-0012",
+      "companyId": "CMP-ZH-0012",
+      "participationId": "PTC-ZH-0012",
+      "secondaryRow": 42,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0133"
+    },
+    {
+      "id": "XW-0014",
+      "companyId": "CMP-ZH-0014",
+      "participationId": "PTC-ZH-0014",
+      "secondaryRow": 56,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0134"
+    },
+    {
+      "id": "XW-0015",
+      "companyId": "CMP-ZH-0015",
+      "participationId": "PTC-ZH-0015",
+      "secondaryRow": 57,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0135"
+    },
+    {
+      "id": "XW-0016",
+      "companyId": "CMP-ZH-0016",
+      "participationId": "PTC-ZH-0016",
+      "secondaryRow": 68,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "conflict",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0137"
+    },
+    {
+      "id": "XW-0017",
+      "companyId": "CMP-ZH-0017",
+      "participationId": "PTC-ZH-0017",
+      "secondaryRow": 79,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0138"
+    },
+    {
+      "id": "XW-0018",
+      "companyId": "CMP-ZH-0018",
+      "participationId": "PTC-ZH-0018",
+      "secondaryRow": 81,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "conflict",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0140"
+    },
+    {
+      "id": "XW-0019",
+      "companyId": "CMP-ZH-0019",
+      "participationId": "PTC-ZH-0019",
+      "secondaryRow": 83,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0141"
+    },
+    {
+      "id": "XW-0021",
+      "companyId": "CMP-ZH-0021",
+      "participationId": "PTC-ZH-0021",
+      "secondaryRow": 89,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "same_label",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0142"
+    },
+    {
+      "id": "XW-0022",
+      "companyId": "CMP-ZH-0022",
+      "participationId": "PTC-ZH-0022",
+      "secondaryRow": 4,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "identity_review",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0143"
+    },
+    {
+      "id": "XW-0027",
+      "companyId": "CMP-ZH-0027",
+      "participationId": "PTC-ZH-0027",
+      "secondaryRow": 32,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "secondary_location_candidate",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0144"
+    },
+    {
+      "id": "XW-0028",
+      "companyId": "CMP-ZH-0028",
+      "participationId": "PTC-ZH-0028",
+      "secondaryRow": 67,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "secondary_location_candidate",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0145"
+    },
+    {
+      "id": "XW-0029",
+      "companyId": "CMP-ZH-0029",
+      "participationId": "PTC-ZH-0029",
+      "secondaryRow": 80,
+      "sourceIds": [
+        "REF-013",
+        "REF-018",
+        "REF-019"
+      ],
+      "status": "label_normalisation_review",
+      "recordStatus": "draft",
+      "note": "Name or booth reference compared in secondary transcription; no organiser master authentication or independent confirmation.",
+      "assertionId": "AST-0146"
+    }
+  ],
+  "sourceIndependence": "Secondary listings may derive from one common original; not independent official confirmation.",
+  "mapAcquisition": [
+    {
+      "id": "MAP-LEAD-001",
+      "sourceId": "REF-011",
+      "status": "listing_indexed_direct_failed",
+      "currentRevision": null,
+      "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-002",
+      "sourceId": "REF-016",
+      "status": "pdf_text_available_visual_retrieval_failed",
+      "currentRevision": null,
+      "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-003",
+      "sourceId": "REF-020",
+      "status": "historical_superseded_event_dates",
+      "revisionDate": "2025-08-15",
+      "accepted": false
+    },
+    {
+      "id": "MAP-LEAD-004",
+      "sourceId": "REF-014",
+      "status": "cutoff_reported_original_unavailable",
+      "reportedCutoff": "2026-11-27",
+      "accepted": false
+    }
+  ],
+  "originalDirectoryAcquired": false,
+  "latestFloorPlansAcquired": false,
+  "reuseRightsCleared": false,
+  "blockedActions": [
+    "Approve complete directory",
+    "Publish map assets",
+    "Enable automated visitor routes"
+  ],
+  "note": "A full official directory or rights-cleared copy is required for row-level ingestion. No external source files were downloaded or republished."
+}

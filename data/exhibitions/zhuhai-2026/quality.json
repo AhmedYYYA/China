@@ -11,10 +11,17 @@
   "unlocated": 7,
   "verifiedRoutingLocations": 0,
   "classificationAssociations": 0,
-  "sourceRecords": 17,
-  "fieldAssertions": 124,
+  "sourceRecords": 22,
+  "fieldAssertions": 146,
   "identityReviewCandidates": 6,
   "officialDirectoryTotal": null,
   "directoryCoveragePercent": null,
-  "approvedForPublication": false
+  "approvedForPublication": false,
+  "conflictingLocationRecords": 2,
+  "nonconflictingReportedLocationRows": 21,
+  "secondaryCrosswalkRows": 20,
+  "secondaryDirectoryClaimedRows": 1125,
+  "secondaryDirectoryFilterSum": 1125,
+  "originalDirectoryAcquired": false,
+  "currentFloorPlansAcquired": false
 }

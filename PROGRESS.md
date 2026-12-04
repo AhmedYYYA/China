@@ -8,7 +8,7 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | Milestone | Status | Evidence / next step |
 |---|---|---|
 | M00 | Documentation baseline approved | G01 approved; verify repository commit and branches |
-| M01 | In progress — staging subset acquired | 30 source-linked organisation records; official master directory/maps and access verification remain open |
+| M01 | In progress — staging subset acquired | 30 source-linked organisation records; 20 secondary crosswalks, two conflicts; original directory/maps and access verification remain open |
 | M02 | Conceptual contract prepared | Implement executable schemas and review migration |
 | M03 | Direction approved; final design pending | Produce actual high-fidelity prototypes and usability review |
 | M04–M07 | Not started | Wait for data/design gates; implement shared source |
@@ -31,3 +31,6 @@ G01 approved. M01 acquisition in progress; G02 data/schema review and G03 final 
 
 ## M01 acquisition update — 2026-12-04
 Draft package 0.1.0-staging staged on develop. 30 organisations, 23 source-reported booth assignments, 17 references, 124 assertions; 18 in-memory checks passed. Full directory, current map, public hours, source rights and G02 review outstanding. No claim of full M01 completion. No application development, deployment or test execution.
+
+## M01 Phase 2 — 2026-12-04
+Version 0.2.0-staging: 1125 secondary listing count arithmetically reconciled, not officially audited; 20 existing record crosswalks and two conflicting labels. 22 source records, 146 assertions, 19 checks passed. Current original directory and floor-plan retrieval blocked; no full import or geometry, no G02 approval, no deployment.

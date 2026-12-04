@@ -22,3 +22,8 @@ This is a specification version, not application v1.0. No release or source code
 ## 1.0.0-schema — 4 December 2026
 - Owner conditionally accepted M01; added executable public/private schema contracts, relational checks, M01 staging migration and test evidence on develop.
 - All 51 pure-JavaScript cases passed after two corrections. No application release or deployment. Existing approved D01–D09 unchanged.
+
+## 0.1.0-design — 4 December 2026
+- M02 conditionally accepted; M03 standalone interactive prototype and 24 executed test cases added on develop.
+- Preserved source data, approved identity and six workspace structure; production UI, complete workflows and browser/device acceptance remain pending.
+- No hosting, deployment, CI or production release enabled.

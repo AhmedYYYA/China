@@ -1,0 +1,110 @@
+{
+  "version": "0.1.0-design",
+  "sourceCommit": "c121aaa630094b8e946b99fcd82cc0f05f4c72c2",
+  "sourceDataset": "0.5.0-staging",
+  "execution": "Actual JS execution from the HTML source using a simulated document and LocalStorage, plus static checks. Node file wrapper, actual browser layout and device tests not executed.",
+  "checks": [
+    {
+      "name": "All original directory source names, country labels and page references preserved",
+      "passed": true
+    },
+    {
+      "name": "Unique row identifiers",
+      "passed": true
+    },
+    {
+      "name": "Eleven frozen taxonomy labels",
+      "passed": true
+    },
+    {
+      "name": "Actual script boot completes in document simulation",
+      "passed": true
+    },
+    {
+      "name": "Opening screen isolates underlying interface",
+      "passed": true
+    },
+    {
+      "name": "Immediate skip restores interface",
+      "passed": true
+    },
+    {
+      "name": "Six-second automatic dismiss",
+      "passed": true
+    },
+    {
+      "name": "All six workspace renderers",
+      "passed": true
+    },
+    {
+      "name": "Six mobile navigation buttons",
+      "passed": true
+    },
+    {
+      "name": "Exact ID search",
+      "passed": true
+    },
+    {
+      "name": "Country filter",
+      "passed": true
+    },
+    {
+      "name": "Table and card layouts",
+      "passed": true
+    },
+    {
+      "name": "Pagination",
+      "passed": true
+    },
+    {
+      "name": "Source profile and reference tab",
+      "passed": true
+    },
+    {
+      "name": "English LTR and Arabic RTL",
+      "passed": true
+    },
+    {
+      "name": "Dark mode and Hijri date format",
+      "passed": true
+    },
+    {
+      "name": "Personal task capture and completion",
+      "passed": true
+    },
+    {
+      "name": "Draft persists across navigation; escaped input",
+      "passed": true
+    },
+    {
+      "name": "Note saving and draft report",
+      "passed": true
+    },
+    {
+      "name": "Denied storage produces usable memory-only state",
+      "passed": true
+    },
+    {
+      "name": "No remote asset references or network calls",
+      "passed": true
+    },
+    {
+      "name": "No map geometry or booth index embedded",
+      "passed": true
+    },
+    {
+      "name": "Responsive CSS and reduced-motion declarations",
+      "passed": true
+    },
+    {
+      "name": "Static no-script fallback",
+      "passed": true
+    }
+  ],
+  "passed": 24,
+  "failed": 0,
+  "browserTests": "NOT RUN",
+  "physicalDeviceTests": "NOT RUN",
+  "ownerG03": "PENDING",
+  "retest": "First unreferenced tree returned malformed 39-character SHA; rebuilt valid tree. Initial startup fallback issue corrected in rebuilt HTML before tests."
+}

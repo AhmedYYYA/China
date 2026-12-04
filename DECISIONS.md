@@ -31,3 +31,6 @@ Change requests must record ID, reason, impacted requirements, data/security imp
 
 ## Milestone authorisation — 4 December 2026
 Owner conditionally accepted M01 with documented unresolved discrepancies and authorised M02 on develop only, no deployment. This does not approve canonical identity promotion, map/access verification, redistribution, final design or application release. M02 implementation choices (schema 1.0.0, pure ECMAScript validation and separate staging/public/private contracts) are recorded for G02 review. D01–D09 remain unchanged.
+
+## M03 authorisation — 4 December 2026
+Owner conditionally accepted M02 with outstanding integration work preserved and authorised a professional high-fidelity responsive prototype, using actual available data where appropriate, on develop only; no deployment. Proposed visual composition, single-file design preview and prototype-only local persistence are submitted for G03 review, not changes to D01–D09 or the final technical stack.

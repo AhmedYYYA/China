@@ -44,3 +44,6 @@ UX01 any main workspace within one interaction from main navigation; UX02 global
 
 ## Approval gate
 Produce journey maps, low-fidelity wireframes, high-fidelity designs of all main screens and relevant states, then interactive prototype (desktop, iPad and phone; Arabic and English, light/dark). Review actual visual hierarchy and usability, not generic card mockups alone. Obtain owner approval before production UI implementation. Existing screenshots are historical and not accepted designs.
+
+## M03 design candidate
+See `prototype/index.html` and `docs/M03_DESIGN_REVIEW.md`. The candidate uses the approved navy/slate/gold/ivory palette, abstract layered mark, six workspaces, RTL/LTR, three modes, system typography and adaptive navigation. It is a standalone review artifact, not the production codebase. Final visual/interaction acceptance requires actual desktop, tablet and phone browser review, both languages, light/dark, and owner approval. No raw floor plans, detailed location index or unsupported associations are embedded. Remaining design/functional requirements are not waived.

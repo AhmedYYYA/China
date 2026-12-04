@@ -9,8 +9,8 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 |---|---|---|
 | M00 | Documentation baseline approved | G01 approved; verify repository commit and branches |
 | M01 | Conditionally accepted by owner | 1,097 source rows and 1,223 locations; unresolved identity, visual, source and access verification retained |
-| M02 | Executable staging baseline prepared; G02 review pending | 44 contracts; 51 pure JavaScript tests passed; storage and full legacy migration not tested |
-| M03 | Direction approved; final design pending | Produce actual high-fidelity prototypes and usability review |
+| M02 | Conditionally accepted by owner | 44 contracts; 51 tests passed; integration requirements remain open |
+| M03 | Interactive design preview prepared; G03 review pending | 24 simulated-document/static tests passed; browser and owner review outstanding |
 | M04–M07 | Not started | Wait for data/design gates; implement shared source |
 | M08 | Not run | All AT rows not run; actual device evidence mandatory |
 | M09 | Not authorised | Explicit repository and release permissions separate |
@@ -27,7 +27,7 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | B07 | Asset permissions and storage/package sizes unknown | Distribution constraints | Rights review and storage measurements |
 | B08 | Short lead time before reported exhibition | Full feature release may not be feasible | Prioritise verified preview without false completion claim |
 
-G01 approved. M01 conditionally accepted. M02 executable staging baseline prepared; G02 data/schema review and G03 final UX approval remain pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
+G01 approved. M01 conditionally accepted. M02 conditionally accepted by owner; G03 design approval pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
 
 ## M01 acquisition update — 2026-12-04
 Draft package 0.1.0-staging staged on develop. 30 organisations, 23 source-reported booth assignments, 17 references, 124 assertions; 18 in-memory checks passed. Full directory, current map, public hours, source rights and G02 review outstanding. No claim of full M01 completion. No application development, deployment or test execution.
@@ -52,3 +52,7 @@ M01 full-directory code-level reconciliation register prepared; owner acceptance
 
 ## M02 — 4 December 2026
 Owner conditionally accepted M01 (1,097 source rows, 1,223 source locations; all recorded discrepancies remain open) and explicitly authorised M02 on develop only, without deployment. Schema contract 1.0.0 implemented with 44 collections (29 public/staging, 15 private), executable structural and relational validation, M01 migration, guarded public update preview/application, and reproducible data-test runner. In-memory migration retained 1,097 source rows, 1,223 source location labels, 1,223 comparisons, 582 unique map text observations, 30 companies, 30 participations, 30 prior location candidates, 30 candidate crosswalk associations, 25 references, 190 assertions, 11 taxonomy categories and six open review issues. No automatic identity or association promotion. All 51 pure JavaScript tests passed, including generic 10,000-company/50,000-product validation; two interim defects corrected and retested. See tests/m02-results.json. Node file-I/O wrappers, external schema validators, actual browser persistence/IndexedDB transactions, binary file validation, real legacy V1/V2 migration, user interface and application acceptance tests are not executed. M02 technical baseline prepared for G02 review; acceptance pending. No deployment or changes to main.
+
+## M03 design prototype — 4 December 2026
+
+Owner conditionally accepted M02 with all documented integration requirements carried forward, and authorised M03 on develop only, without deployment. Created standalone interactive HTML design prototype 0.1.0-design in prototype/index.html using a reduced, read-only projection of the actual 0.5.0-staging directory (all 1,097 source names, country/region designations, IDs and source-page references; no detailed location index, unverified association, route or map geometry). All 11 taxonomy labels, 25 source titles and derived administrative counts included. No source data changed. Six workspaces, three context modes, Arabic default/English LTR toggle, light/dark/system appearance, numeral/calendar preferences, six-second skippable splash, responsive desktop/tablet/mobile navigation, search/filter/pagination, table/cards, profile tabs, personal administrative checklist, local notes/draft/report preview and local preview export. LocalStorage is prototype-only with explicit memory fallback; no real IndexedDB application or production workflows. 24/24 executed pure/static checks passed with simulated document and storage; actual browser visual layout, accessibility, touch/physical devices and full AT tests remain NOT RUN. Added optional browser review script. G03 owner review pending. No deployment or main branch change.

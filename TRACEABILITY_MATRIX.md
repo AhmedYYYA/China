@@ -55,3 +55,6 @@ F01→021,033; F02→022; F03→002; F04→001,003; F05→003,012,029; F06→005
 | FR-027/AT-027 | Synthetic 10k/50k validation capacity test | Passed; no device performance benchmark |
 | FR-032/AT-032, FR-034/AT-034 | Pure logic tests and date/access integrity | Component tests passed; full AT not run |
 Evidence: tests/m02-results.json (51/51), tested on M01 staging dataset 0.5.0 at 3f3e1966da3b5d67882b4631876ba4efd02ec8cb; generated schemas/public-package.schema.json and schemas/private-package.schema.json. All formal AT-001–034 statuses remain NOT RUN until integrated acceptance. No deployment.
+
+## M03 component/design evidence
+`prototype/validation.json` records 24/24 actual simulated-document/static tests (boot/skip, directory source conservation and search/filter/views, six workspaces, profile/reference tabs, localisation/theme, generic local checklist and note draft/preview, storage denial and input escaping, source/network boundaries). Relevant FR-001/002/003/009/014/016/021/022/023/026/031/033 components have preliminary evidence only; no full AT is closed. CSS responsive breakpoints inspected statically; browser layout/overflow, keyboard and touch, WCAG audit, physical-device and UX timing remain NOT RUN. `prototype/browser-review.mjs` is an unexecuted optional browser review script. No deployment.

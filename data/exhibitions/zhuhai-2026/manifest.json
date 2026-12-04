@@ -1,6 +1,6 @@
 {
   "eventId": "EVT-ZH2026",
-  "datasetVersion": "0.4.0-staging",
+  "datasetVersion": "0.5.0-staging",
   "asOfDate": "2026-12-04",
   "recordStatus": "draft",
   "publicationStatus": "staging_only",
@@ -17,7 +17,7 @@
     "DP08": "references.json"
   },
   "qualityFile": "quality.json",
-  "previousVersion": "0.3.0-staging",
+  "previousVersion": "0.4.0-staging",
   "scope": "Public exhibition administrative information only; no operational assessment",
   "notForRouting": true,
   "reconciliationFile": "reconciliation.json",
@@ -26,5 +26,9 @@
   "directoryRowsFile": "directory-source-rows.json",
   "directoryReconciliationFile": "directory-reconciliation.json",
   "directorySummaryFile": "directory-summary.json",
-  "directoryValidationFile": "directory-validation.json"
+  "directoryValidationFile": "directory-validation.json",
+  "mapDirectoryCrosscheckFile": "map-directory-crosscheck.json",
+  "m01ReconciliationSummaryFile": "m01-reconciliation-summary.json",
+  "m01ReconciliationValidationFile": "m01-reconciliation-validation.json",
+  "m02SchemaDesignReady": true
 }

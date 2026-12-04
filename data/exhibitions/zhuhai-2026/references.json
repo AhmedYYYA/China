@@ -3602,6 +3602,108 @@
       "rationale": "Document-derived data; count difference is arithmetic, not proof of missing entities.",
       "supersedesId": null,
       "revision": 1
+    },
+    {
+      "id": "AST-0185",
+      "subjectType": "Evidence",
+      "subjectId": "M01-RECON-001",
+      "fieldPath": "directoryRowsScreened",
+      "value": 1097,
+      "sourceIds": [
+        "REF-024",
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "Automated exact-code comparison of uploaded map text with staged directory rows; owner review pending",
+      "rationale": "Derived count from executed comparison; not proof of company-to-booth identity or public access.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0186",
+      "subjectType": "Evidence",
+      "subjectId": "M01-RECON-001",
+      "fieldPath": "locationEntriesScreened",
+      "value": 1223,
+      "sourceIds": [
+        "REF-024",
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "Automated exact-code comparison of uploaded map text with staged directory rows; owner review pending",
+      "rationale": "Derived count from executed comparison; not proof of company-to-booth identity or public access.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0187",
+      "subjectType": "Evidence",
+      "subjectId": "M01-RECON-001",
+      "fieldPath": "ordinaryLocationEntriesFound",
+      "value": 1074,
+      "sourceIds": [
+        "REF-024",
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "Automated exact-code comparison of uploaded map text with staged directory rows; owner review pending",
+      "rationale": "Derived count from executed comparison; not proof of company-to-booth identity or public access.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0188",
+      "subjectType": "Evidence",
+      "subjectId": "M01-RECON-001",
+      "fieldPath": "ordinaryLocationEntriesNotFound",
+      "value": 37,
+      "sourceIds": [
+        "REF-024",
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "Automated exact-code comparison of uploaded map text with staged directory rows; owner review pending",
+      "rationale": "Derived count from executed comparison; not proof of company-to-booth identity or public access.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0189",
+      "subjectType": "Evidence",
+      "subjectId": "M01-RECON-001",
+      "fieldPath": "sharedOrdinaryCodes",
+      "value": 44,
+      "sourceIds": [
+        "REF-024",
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "Automated exact-code comparison of uploaded map text with staged directory rows; owner review pending",
+      "rationale": "Derived count from executed comparison; not proof of company-to-booth identity or public access.",
+      "supersedesId": null,
+      "revision": 1
+    },
+    {
+      "id": "AST-0190",
+      "subjectType": "Evidence",
+      "subjectId": "M01-RECON-001",
+      "fieldPath": "allCodesFoundRows",
+      "value": 990,
+      "sourceIds": [
+        "REF-024",
+        "REF-025"
+      ],
+      "status": "direct_observation",
+      "checkedDate": "2026-12-04",
+      "checkedBy": "Automated exact-code comparison of uploaded map text with staged directory rows; owner review pending",
+      "rationale": "Derived count from executed comparison; not proof of company-to-booth identity or public access.",
+      "supersedesId": null,
+      "revision": 1
     }
   ]
 }

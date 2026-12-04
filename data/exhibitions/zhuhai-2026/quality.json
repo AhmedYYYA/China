@@ -12,7 +12,7 @@
   "verifiedRoutingLocations": 0,
   "classificationAssociations": 0,
   "sourceRecords": 25,
-  "fieldAssertions": 184,
+  "fieldAssertions": 190,
   "identityReviewCandidates": 6,
   "officialDirectoryTotal": null,
   "directoryCoveragePercent": null,
@@ -38,5 +38,35 @@
   "directorySourceMultipleLocationRows": 85,
   "directorySourcePublishedLocationEntries": 1223,
   "directorySourceNormalisedDuplicateNames": 0,
-  "directoryCrosswalkMatches": 28
+  "directoryCrosswalkMatches": 28,
+  "m01Reconciliation": {
+    "directoryRows": 1097,
+    "locationEntries": 1223,
+    "mapPagesInspected": 10,
+    "mapOrdinaryCodeCount": 591,
+    "uniqueDirectoryOrdinaryCodes": 618,
+    "uniqueOrdinaryCodesFound": 581,
+    "uniqueOrdinaryCodesNotFound": 37,
+    "rowStatusCounts": {
+      "all_codes_found": 990,
+      "no_ordinary_code_found": 26,
+      "partial_or_special_review": 63,
+      "special_or_hall_only": 18
+    },
+    "locationStatusCounts": {
+      "code_found": 1074,
+      "code_not_found": 37,
+      "hall_heading_only": 2,
+      "special_location_manual_review": 110
+    },
+    "sharedOrdinaryCodeCount": 44,
+    "rowsWithSharedOrdinaryCode": 529,
+    "samePageNameSignalRows": 42,
+    "verifiedNameToBoothAssociationsFromThisPass": 0,
+    "previousTargetedCommercialMatches": 28,
+    "secondaryCountDifference": 28,
+    "verifiedRoutingLocations": 0
+  },
+  "m01OwnerAcceptance": "pending",
+  "m02SchemaDesignReady": true
 }

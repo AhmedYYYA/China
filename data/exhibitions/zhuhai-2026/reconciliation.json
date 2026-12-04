@@ -401,5 +401,22 @@
   "pdfReviewFile": "pdf-review.json",
   "userDirectoryPdfReceived": true,
   "directorySourceRows": 1097,
-  "directoryReconciliationFile": "directory-reconciliation.json"
+  "directoryReconciliationFile": "directory-reconciliation.json",
+  "m01FinalScreening": {
+    "version": "0.5.0-staging",
+    "summaryFile": "m01-reconciliation-summary.json",
+    "crosscheckFile": "map-directory-crosscheck.json",
+    "validationFile": "m01-reconciliation-validation.json",
+    "assertionIds": [
+      "AST-0185",
+      "AST-0186",
+      "AST-0187",
+      "AST-0188",
+      "AST-0189",
+      "AST-0190"
+    ],
+    "allDirectoryRowsScreened": true,
+    "allNameBoothAssociationsVerified": false,
+    "ownerAcceptancePending": true
+  }
 }

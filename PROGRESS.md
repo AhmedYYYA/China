@@ -8,8 +8,8 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | Milestone | Status | Evidence / next step |
 |---|---|---|
 | M00 | Documentation baseline approved | G01 approved; verify repository commit and branches |
-| M01 | In progress — staging subset acquired | 30 source-linked organisation records; 20 secondary crosswalks, two conflicts; original directory/maps and access verification remain open |
-| M02 | Conceptual contract prepared | Implement executable schemas and review migration |
+| M01 | Conditionally accepted by owner | 1,097 source rows and 1,223 locations; unresolved identity, visual, source and access verification retained |
+| M02 | Executable staging baseline prepared; G02 review pending | 44 contracts; 51 pure JavaScript tests passed; storage and full legacy migration not tested |
 | M03 | Direction approved; final design pending | Produce actual high-fidelity prototypes and usability review |
 | M04–M07 | Not started | Wait for data/design gates; implement shared source |
 | M08 | Not run | All AT rows not run; actual device evidence mandatory |
@@ -27,7 +27,7 @@ D01–D09 explicitly approved. Owner authorised M00 in the existing repository A
 | B07 | Asset permissions and storage/package sizes unknown | Distribution constraints | Rights review and storage measurements |
 | B08 | Short lead time before reported exhibition | Full feature release may not be feasible | Prioritise verified preview without false completion claim |
 
-G01 approved. M01 acquisition in progress; G02 data/schema review and G03 final UX approval remain pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
+G01 approved. M01 conditionally accepted. M02 executable staging baseline prepared; G02 data/schema review and G03 final UX approval remain pending. Do not conflate documentation readiness with implementation maturity. No deployment without G06.
 
 ## M01 acquisition update — 2026-12-04
 Draft package 0.1.0-staging staged on develop. 30 organisations, 23 source-reported booth assignments, 17 references, 124 assertions; 18 in-memory checks passed. Full directory, current map, public hours, source rights and G02 review outstanding. No claim of full M01 completion. No application development, deployment or test execution.
@@ -49,3 +49,6 @@ User-supplied 26-page directory explicitly revised 27 November 2026. 1097 source
 All 1,097 staged source rows and 1,223 published location entries were compared against all ten pages of the supplied floor-plan PDF (REF-024), using exact ordinary booth-code tokens on pages 1, 2, 4, 6 and 10 and a separate Hall 9/10 heading check on page 3. 990 rows have all codes found, 63 have partial or special-location review, 26 have no ordinary code found, 18 have only special/hall-level entries. Of 1,223 location entries, 1,074 ordinary codes appear, 37 ordinary codes do not appear, 110 require special-location manual review, and two are hall-level only. 581 of 618 distinct ordinary directory codes are found. 44 ordinary codes are shared by 529 rows; no automatic merging. Same-page company text signal for 42 rows is not proof of association. Previous targeted crosswalk for 28 commercial records retained. No additional company-to-booth associations certified. All 11 targeted structural checks passed. Prior validations remain intact. Original file fingerprints checked against previously registered SHA-256 values; this does not authenticate the issuer or rights.
 
 M01 full-directory code-level reconciliation register prepared; owner acceptance and unresolved visual/name/identity/source-rights review remain open. The 28-record difference from the secondary claim of 1,125 remains unresolved at row level. M02 schema design may proceed on a staged-data basis after owner approval; no canonical identity promotion, route geometry, operational access assumptions, classifications, raw PDF redistribution or deployment. No application tests executed.
+
+## M02 — 4 December 2026
+Owner conditionally accepted M01 (1,097 source rows, 1,223 source locations; all recorded discrepancies remain open) and explicitly authorised M02 on develop only, without deployment. Schema contract 1.0.0 implemented with 44 collections (29 public/staging, 15 private), executable structural and relational validation, M01 migration, guarded public update preview/application, and reproducible data-test runner. In-memory migration retained 1,097 source rows, 1,223 source location labels, 1,223 comparisons, 582 unique map text observations, 30 companies, 30 participations, 30 prior location candidates, 30 candidate crosswalk associations, 25 references, 190 assertions, 11 taxonomy categories and six open review issues. No automatic identity or association promotion. All 51 pure JavaScript tests passed, including generic 10,000-company/50,000-product validation; two interim defects corrected and retested. See tests/m02-results.json. Node file-I/O wrappers, external schema validators, actual browser persistence/IndexedDB transactions, binary file validation, real legacy V1/V2 migration, user interface and application acceptance tests are not executed. M02 technical baseline prepared for G02 review; acceptance pending. No deployment or changes to main.

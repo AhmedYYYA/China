@@ -28,3 +28,6 @@ Newer explicit owner decisions supersede earlier conflicting ones. The old singl
 - O06: Decide whether any future online collaboration, accounts or cloud backups are required. None are included initially.
 
 Change requests must record ID, reason, impacted requirements, data/security implications, test updates, owner decision and date. Never silently reinterpret a frozen decision. All numerical targets below are proposed engineering acceptance baselines unless a specific decision fixed them.
+
+## Milestone authorisation — 4 December 2026
+Owner conditionally accepted M01 with documented unresolved discrepancies and authorised M02 on develop only, no deployment. This does not approve canonical identity promotion, map/access verification, redistribution, final design or application release. M02 implementation choices (schema 1.0.0, pure ECMAScript validation and separate staging/public/private contracts) are recorded for G02 review. D01–D09 remain unchanged.

@@ -1,0 +1,259 @@
+{
+  "milestone": "M02",
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.5.0-staging",
+  "testedBaseCommit": "3f3e1966da3b5d67882b4631876ba4efd02ec8cb",
+  "execution": "Actual execution of the same pure JavaScript definitions in V8; Node file-I/O wrappers not separately executed. Generic stress fixture is a validation capacity test, not a performance benchmark. No browser, IndexedDB or full application AT tests.",
+  "counts": {
+    "exhibitions": 1,
+    "accessWindows": 6,
+    "zones": 0,
+    "halls": 0,
+    "booths": 0,
+    "maps": 0,
+    "visitorNodes": 0,
+    "visitorEdges": 0,
+    "visitorFacilities": 0,
+    "companies": 30,
+    "participations": 30,
+    "products": 0,
+    "displayAssociations": 0,
+    "classifications": 11,
+    "classificationAssociations": 0,
+    "programmeItems": 1,
+    "references": 25,
+    "assertions": 190,
+    "evidenceAnchors": 4,
+    "publicAssets": 0,
+    "publicEvidence": 0,
+    "sourceRows": 1097,
+    "sourceLocations": 1223,
+    "mapObservations": 582,
+    "comparisons": 1223,
+    "locationCandidates": 30,
+    "candidateAssociations": 30,
+    "reviewIssues": 6,
+    "revisions": 0
+  },
+  "results": [
+    {
+      "name": "M01 migration validates",
+      "result": "PASS"
+    },
+    {
+      "name": "All source rows retained",
+      "result": "PASS"
+    },
+    {
+      "name": "All source locations retained in exact order",
+      "result": "PASS"
+    },
+    {
+      "name": "All comparisons retained",
+      "result": "PASS"
+    },
+    {
+      "name": "Prior master records retained",
+      "result": "PASS"
+    },
+    {
+      "name": "References and assertions retained",
+      "result": "PASS"
+    },
+    {
+      "name": "30 crosswalk candidates and six issues",
+      "result": "PASS"
+    },
+    {
+      "name": "No canonical promotion",
+      "result": "PASS"
+    },
+    {
+      "name": "Deterministic repeated migration",
+      "result": "PASS"
+    },
+    {
+      "name": "Input not mutated",
+      "result": "PASS"
+    },
+    {
+      "name": "Mismatched comparison rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unsupported schema rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Duplicate ID rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Orphan source reference rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Missing location rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Duplicate ordinal rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "False canonical assignment rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "False association verification rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Missing map observation rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Map label mismatch rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Public/private leakage rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unknown fields rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid date rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid timezone rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid time order rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Verified access without hours rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Taxonomy order protected",
+      "result": "PASS"
+    },
+    {
+      "name": "Parent cycle rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid participation link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unsupported source assertion rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "False publication and routing flags rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unsafe JSON keys rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Nonfinite numbers rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Valid empty private package",
+      "result": "PASS"
+    },
+    {
+      "name": "Private package needs public context",
+      "result": "PASS"
+    },
+    {
+      "name": "Private data not overwritten",
+      "result": "PASS"
+    },
+    {
+      "name": "Unapproved change blocked",
+      "result": "PASS"
+    },
+    {
+      "name": "Changed record requires review",
+      "result": "PASS"
+    },
+    {
+      "name": "Failed update leaves originals intact",
+      "result": "PASS"
+    },
+    {
+      "name": "Source location label conservation",
+      "result": "PASS"
+    },
+    {
+      "name": "Actual location status totals preserved",
+      "result": "PASS"
+    },
+    {
+      "name": "Shared count falsification rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid normalised label rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Unresolved private evidence link rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Private revision is not a public record",
+      "result": "PASS"
+    },
+    {
+      "name": "Legacy backup preserved and not applied",
+      "result": "PASS"
+    },
+    {
+      "name": "JSON parser rejects invalid and oversized inputs",
+      "result": "PASS"
+    },
+    {
+      "name": "Valid bounded JSON round trip",
+      "result": "PASS"
+    },
+    {
+      "name": "Generic many-to-many shared booth valid",
+      "result": "PASS"
+    },
+    {
+      "name": "Orphan map node rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Generic stress dataset 10k companies and 50k products",
+      "result": "PASS"
+    }
+  ],
+  "passed": 51,
+  "failed": 0,
+  "retests": [
+    {
+      "issue": "Invalid normalized label caused exception",
+      "resolution": "Optional safe shared-count lookup; rejects invalid label",
+      "result": "PASS"
+    },
+    {
+      "issue": "TextEncoder unavailable in test isolate",
+      "resolution": "Portable code-point UTF-8 byte counting",
+      "result": "PASS"
+    }
+  ],
+  "applicationAcceptance": "NOT RUN"
+}

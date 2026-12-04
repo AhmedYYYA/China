@@ -18,3 +18,7 @@ This is a specification version, not application v1.0. No release or source code
 - Selected existing GitHub repository AhmedYYYA/China; private visibility and write access verified.
 - Authorised M00 documentation and skeleton only; no application development or deployment.
 - Licensing, dependency versions, authoritative exhibition dataset, final UI/UX and device tests remain open.
+
+## 1.0.0-schema — 4 December 2026
+- Owner conditionally accepted M01; added executable public/private schema contracts, relational checks, M01 staging migration and test evidence on develop.
+- All 51 pure-JavaScript cases passed after two corrections. No application release or deployment. Existing approved D01–D09 unchanged.

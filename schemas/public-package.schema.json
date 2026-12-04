@@ -1,0 +1,3653 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:tvp:public:1.0.0",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "packageType": {
+      "const": "public"
+    },
+    "datasetVersion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "createdAt": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sourceAsOfDate": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "eventId": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "records": {
+      "type": "object",
+      "properties": {
+        "exhibitions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "nameEn": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "nameAr": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "nameZh": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "edition": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "country": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "city": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "venue": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "organiser": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "officialUrl": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2048
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "timeZone": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "startDate": {
+                "type": "string",
+                "format": "date"
+              },
+              "endDate": {
+                "type": "string",
+                "format": "date"
+              },
+              "datasetVersion": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "accessWindows": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "programmeIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "nameEn",
+              "timeZone",
+              "startDate",
+              "endDate",
+              "datasetVersion",
+              "accessWindows",
+              "programmeIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "accessWindows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "visitorType": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "startTime": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "endTime": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "accessStatus": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "eventId",
+              "date",
+              "visitorType",
+              "startTime",
+              "endTime",
+              "accessStatus",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "zones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "description": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "mapIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "eventId",
+              "name",
+              "mapIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "halls": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "zoneId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "hallCode": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "mapIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "zoneId",
+              "name",
+              "hallCode",
+              "mapIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "booths": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "hallId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "boothCode": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "label": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "mapId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "publicAccessNodeId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "geometry": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "x": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000000
+                      },
+                      "y": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000000
+                      },
+                      "width": {
+                        "type": "number",
+                        "minimum": 0.000001,
+                        "maximum": 1000000000
+                      },
+                      "height": {
+                        "type": "number",
+                        "minimum": 0.000001,
+                        "maximum": 1000000000
+                      }
+                    },
+                    "required": [
+                      "x",
+                      "y",
+                      "width",
+                      "height"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "locationStatus": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "hallId",
+              "boothCode",
+              "mapId",
+              "locationStatus",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "maps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "zoneId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "hallId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "assetId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revisionLabel": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "sourceId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "width": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 1000000000
+              },
+              "height": {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 1000000000
+              },
+              "scaleMPerUnit": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0.000001,
+                    "maximum": 1000000000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "coordinateSystem": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "permissionStatus": {
+                "enum": [
+                  "permitted",
+                  "restricted",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "eventId",
+              "zoneId",
+              "hallId",
+              "title",
+              "assetId",
+              "revisionLabel",
+              "sourceId",
+              "width",
+              "height",
+              "scaleMPerUnit",
+              "coordinateSystem",
+              "permissionStatus"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "visitorNodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "mapId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              "kind": {
+                "enum": [
+                  "ordinary_public",
+                  "facility",
+                  "entrance",
+                  "exit"
+                ]
+              },
+              "accessStatus": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "mapId",
+              "x",
+              "y",
+              "kind",
+              "accessStatus",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "visitorEdges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "mapId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "fromNodeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "toNodeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "lengthM": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0.000001,
+                    "maximum": 1000000000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "accessStatus": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              },
+              "direction": {
+                "enum": [
+                  "both",
+                  "forward"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "mapId",
+              "fromNodeId",
+              "toNodeId",
+              "lengthM",
+              "accessStatus",
+              "direction",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "visitorFacilities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "mapId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "publicNodeId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "type": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "hours": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "verificationStatus": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "eventId",
+              "mapId",
+              "publicNodeId",
+              "type",
+              "name",
+              "hours",
+              "verificationStatus",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "companies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "nameEn": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "nameZh": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "nameAr": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1000
+                },
+                "maxItems": 100000
+              },
+              "parentCompanyId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "country": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "kind": {
+                "enum": [
+                  "OEM",
+                  "integrator",
+                  "sensor",
+                  "component",
+                  "research",
+                  "startup",
+                  "company",
+                  "association",
+                  "government",
+                  "other"
+                ]
+              },
+              "overview": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "officialWebsite": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2048
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "classificationStatus": {
+                "enum": [
+                  "unclassified",
+                  "classified"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "nameEn",
+              "aliases",
+              "parentCompanyId",
+              "country",
+              "kind",
+              "classificationStatus"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "participations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "companyId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "status": {
+                "enum": [
+                  "confirmed",
+                  "reported",
+                  "unverified",
+                  "cancelled"
+                ]
+              },
+              "boothIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "displayName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "reportedLocationId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "participationEvidence": {
+                "type": "string",
+                "maxLength": 12000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "eventId",
+              "companyId",
+              "status",
+              "boothIds",
+              "displayName",
+              "sourceIds",
+              "reportedLocationId"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "products": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "companyId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "officialName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "description": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "publiclyStatedPurpose": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "publicDevelopmentStatus": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "trl": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 9
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "evidenceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "photoIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "companyId",
+              "officialName",
+              "trl",
+              "evidenceIds",
+              "photoIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "displayAssociations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "participationId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "productId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "displayStatus": {
+                "enum": [
+                  "confirmed",
+                  "reported",
+                  "unverified",
+                  "not_displayed"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "participationId",
+              "productId",
+              "displayStatus",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "classifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "enum": [
+                  "L01",
+                  "L02",
+                  "L03",
+                  "L04",
+                  "L05",
+                  "L06",
+                  "L07",
+                  "L08",
+                  "L09",
+                  "L10",
+                  "L11"
+                ]
+              },
+              "code": {
+                "enum": [
+                  "L01",
+                  "L02",
+                  "L03",
+                  "L04",
+                  "L05",
+                  "L06",
+                  "L07",
+                  "L08",
+                  "L09",
+                  "L10",
+                  "L11"
+                ]
+              },
+              "labelEn": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "labelAr": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              }
+            },
+            "required": [
+              "id",
+              "code",
+              "labelEn",
+              "labelAr",
+              "source"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "classificationAssociations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "entityType": {
+                "enum": [
+                  "Company",
+                  "Product"
+                ]
+              },
+              "entityId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "code": {
+                "enum": [
+                  "L01",
+                  "L02",
+                  "L03",
+                  "L04",
+                  "L05",
+                  "L06",
+                  "L07",
+                  "L08",
+                  "L09",
+                  "L10",
+                  "L11"
+                ]
+              },
+              "role": {
+                "enum": [
+                  "primary",
+                  "secondary"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "entityType",
+              "entityId",
+              "code",
+              "role",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "programmeItems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "startDate": {
+                "type": "string",
+                "format": "date"
+              },
+              "endDate": {
+                "type": "string",
+                "format": "date"
+              },
+              "startTime": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "endTime": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "publicLocation": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "status": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "eventId",
+              "title",
+              "startDate",
+              "endDate",
+              "startTime",
+              "endTime",
+              "publicLocation",
+              "sourceIds",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "issuer": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "sourceKind": {
+                "enum": [
+                  "S1",
+                  "S2",
+                  "S3",
+                  "S4",
+                  "S5",
+                  "S6",
+                  "organiser",
+                  "institution",
+                  "corporate",
+                  "secondary",
+                  "field",
+                  "unsupported"
+                ]
+              },
+              "urlOrFilename": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048
+              },
+              "publicationDate": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "retrievedDate": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "pageOrSection": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 12000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "access": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "usageRights": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "limitations": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "originalUrl": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048
+              },
+              "byteLength": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              "pdfMetadataModification": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "revisionLabel": {
+                "type": "string",
+                "maxLength": 12000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "title",
+              "sourceKind",
+              "urlOrFilename",
+              "publicationDate",
+              "retrievedDate",
+              "usageRights"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "assertions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "subjectType": {
+                "enum": [
+                  "Exhibition",
+                  "AccessWindow",
+                  "Company",
+                  "Participation",
+                  "ProgrammeItem",
+                  "Evidence",
+                  "Product",
+                  "Booth",
+                  "Map",
+                  "ClassificationAssociation",
+                  "SourceRow",
+                  "SourceLocation"
+                ]
+              },
+              "subjectId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "fieldPath": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "value": {},
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "status": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              },
+              "checkedDate": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "checkedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "checkedBy": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "rationale": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "supersedesId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "pageOrSection": {
+                "type": "string",
+                "maxLength": 12000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "subjectType",
+              "subjectId",
+              "fieldPath",
+              "value",
+              "sourceIds",
+              "status",
+              "supersedesId"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "evidenceAnchors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "legacyPointer": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "title",
+              "sourceIds",
+              "legacyPointer"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "publicAssets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "mime": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "byteLength": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "originalFilename": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "rightsStatus": {
+                "enum": [
+                  "permitted",
+                  "restricted",
+                  "unknown"
+                ]
+              },
+              "storageScope": {
+                "const": "public"
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "mime",
+              "byteLength",
+              "originalFilename",
+              "rightsStatus",
+              "storageScope"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "publicEvidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "kind": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "description": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "sourceId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "assetId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "permissionStatus": {
+                "enum": [
+                  "permitted",
+                  "restricted",
+                  "unknown"
+                ]
+              },
+              "verificationStatus": {
+                "enum": [
+                  "verified",
+                  "corroborated",
+                  "attributed",
+                  "company_statement",
+                  "direct_observation",
+                  "unverified",
+                  "conflicting",
+                  "unknown"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "kind",
+              "title",
+              "sourceId",
+              "assetId",
+              "permissionStatus",
+              "verificationStatus"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "sourceRows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "eventId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "sourceId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "sourcePage": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "rowOnPage": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "companyNameAsPrinted": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 12000
+              },
+              "countryRegionAsPrinted": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "locationCount": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10000
+              },
+              "canonicalCompanyId": {
+                "type": "null"
+              },
+              "recordStatus": {
+                "const": "draft"
+              }
+            },
+            "required": [
+              "id",
+              "eventId",
+              "sourceId",
+              "sourcePage",
+              "rowOnPage",
+              "companyNameAsPrinted",
+              "countryRegionAsPrinted",
+              "locationCount",
+              "canonicalCompanyId",
+              "recordStatus"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "sourceLocations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "sourceRowId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "ordinal": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10000
+              },
+              "originalLabel": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "normalisedLabel": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "locationType": {
+                "enum": [
+                  "ordinary_code",
+                  "hall_reference",
+                  "special_label"
+                ]
+              },
+              "recordStatus": {
+                "const": "draft"
+              }
+            },
+            "required": [
+              "id",
+              "sourceRowId",
+              "ordinal",
+              "originalLabel",
+              "normalisedLabel",
+              "locationType",
+              "recordStatus"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "mapObservations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "sourceId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "literalCode": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "kind": {
+                "enum": [
+                  "code_text",
+                  "hall_heading"
+                ]
+              },
+              "recordStatus": {
+                "const": "draft"
+              }
+            },
+            "required": [
+              "id",
+              "sourceId",
+              "page",
+              "literalCode",
+              "kind",
+              "recordStatus"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "comparisons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "sourceLocationId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "mapSourceId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "status": {
+                "enum": [
+                  "code_found",
+                  "code_not_found",
+                  "hall_heading_only",
+                  "special_location_manual_review"
+                ]
+              },
+              "mapObservationIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "sharedDirectoryRowCount": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "nameTextSignal": {
+                "enum": [
+                  "normalised_name_on_same_page",
+                  "not_established"
+                ]
+              },
+              "associationVerified": {
+                "const": false
+              },
+              "recordStatus": {
+                "const": "draft"
+              }
+            },
+            "required": [
+              "id",
+              "sourceLocationId",
+              "mapSourceId",
+              "status",
+              "mapObservationIds",
+              "sharedDirectoryRowCount",
+              "nameTextSignal",
+              "associationVerified",
+              "recordStatus"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "locationCandidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "participationId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "reportedLabel": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "status": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "geometry": {
+                "type": "null"
+              },
+              "verifiedForRouting": {
+                "const": false
+              },
+              "reportedAlternatives": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 1000
+                    },
+                    "sourceIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 100,
+                        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                      },
+                      "uniqueItems": true,
+                      "maxItems": 100000
+                    },
+                    "assertionId": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100,
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                    }
+                  },
+                  "required": [
+                    "label",
+                    "sourceIds",
+                    "assertionId"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "participationId",
+              "reportedLabel",
+              "sourceIds",
+              "status",
+              "geometry",
+              "verifiedForRouting"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "candidateAssociations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "companyId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "participationId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "sourceRowId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "identityStatus": {
+                "enum": [
+                  "candidate_match",
+                  "distinct_legal_name_review",
+                  "not_separately_listed"
+                ]
+              },
+              "locationAgreement": {
+                "enum": [
+                  "matches",
+                  "review",
+                  "not_applicable"
+                ]
+              },
+              "ownerReview": {
+                "const": "pending"
+              }
+            },
+            "required": [
+              "id",
+              "companyId",
+              "participationId",
+              "sourceRowId",
+              "identityStatus",
+              "locationAgreement",
+              "ownerReview"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "reviewIssues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "type": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "count": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2147483647
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "disposition": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 12000
+              },
+              "status": {
+                "enum": [
+                  "open",
+                  "under_review",
+                  "closed"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "count",
+              "disposition",
+              "status",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        },
+        "revisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "createdAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "updatedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "recordStatus": {
+                "enum": [
+                  "draft",
+                  "approved",
+                  "retired"
+                ]
+              },
+              "assertionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              },
+              "entityType": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "entityId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "previousRevision": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 2147483647
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "newRevision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "changedAt": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 12000
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                },
+                "uniqueItems": true,
+                "maxItems": 100000
+              }
+            },
+            "required": [
+              "id",
+              "revision",
+              "createdAt",
+              "updatedAt",
+              "recordStatus",
+              "assertionIds",
+              "entityType",
+              "entityId",
+              "previousRevision",
+              "newRevision",
+              "changedAt",
+              "reason",
+              "sourceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 100000
+        }
+      },
+      "required": [
+        "exhibitions",
+        "accessWindows",
+        "zones",
+        "halls",
+        "booths",
+        "maps",
+        "visitorNodes",
+        "visitorEdges",
+        "visitorFacilities",
+        "companies",
+        "participations",
+        "products",
+        "displayAssociations",
+        "classifications",
+        "classificationAssociations",
+        "programmeItems",
+        "references",
+        "assertions",
+        "evidenceAnchors",
+        "publicAssets",
+        "publicEvidence",
+        "sourceRows",
+        "sourceLocations",
+        "mapObservations",
+        "comparisons",
+        "locationCandidates",
+        "candidateAssociations",
+        "reviewIssues",
+        "revisions"
+      ],
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "properties": {
+        "sourceFiles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "maxItems": 100000
+        },
+        "assetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+          },
+          "uniqueItems": true,
+          "maxItems": 100000
+        },
+        "sourcePackageVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stage": {
+          "enum": [
+            "staging",
+            "workspace"
+          ]
+        },
+        "publicationApproved": {
+          "const": false
+        },
+        "routingApproved": {
+          "const": false
+        }
+      },
+      "required": [
+        "sourceFiles",
+        "assetIds",
+        "sourcePackageVersion",
+        "stage",
+        "publicationApproved",
+        "routingApproved"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "packageType",
+    "datasetVersion",
+    "createdAt",
+    "sourceAsOfDate",
+    "eventId",
+    "records",
+    "manifest"
+  ],
+  "additionalProperties": false
+}

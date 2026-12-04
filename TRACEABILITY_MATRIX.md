@@ -43,3 +43,15 @@ Retains the original FR-001–020 / AT-001–020 identifiers and adds FR-021–0
 
 ## Original F01–F18 mapping
 F01→021,033; F02→022; F03→002; F04→001,003; F05→003,012,029; F06→005,024; F07→006,008; F08→006,007,034; F09→007; F10→006,008,022; F11→009,010; F12→013; F13→014; F14→012,029; F15→015,018,025,031; F16→016; F17→023,027; F18→021,026. UX01–15 covered by AT-023, 009, 016, 021, 027, 031 and relevant workspace tests. Expand into individual executable cases at M02/M03; cross-reference code and artifacts in CI.
+
+## M02 component evidence (not full acceptance)
+| Requirement/test | Component evidence | Status |
+|---|---|---|
+| FR-001/AT-001, FR-004/AT-004 | Source-row and location conservation; identity and participation references | Component tests passed; full AT not run |
+| FR-002/AT-002 | Frozen classification code ordering and association evidence checks | Component tests passed; UI not run |
+| FR-012/AT-012, FR-029/AT-029 | Source and assertion integrity, map evidence boundaries, review issues | Component tests passed; full verification remains open |
+| FR-015/AT-015, FR-018/AT-018, FR-025/AT-025 | Schema validation, deterministic M01 migration, private-preserving update preview and backup | Component tests passed; IndexedDB and full restore not run |
+| FR-026/AT-026 | Unsafe input rejection, package scope, source/asset flags | Component tests passed; complete security review not run |
+| FR-027/AT-027 | Synthetic 10k/50k validation capacity test | Passed; no device performance benchmark |
+| FR-032/AT-032, FR-034/AT-034 | Pure logic tests and date/access integrity | Component tests passed; full AT not run |
+Evidence: tests/m02-results.json (51/51), tested on M01 staging dataset 0.5.0 at 3f3e1966da3b5d67882b4631876ba4efd02ec8cb; generated schemas/public-package.schema.json and schemas/private-package.schema.json. All formal AT-001–034 statuses remain NOT RUN until integrated acceptance. No deployment.

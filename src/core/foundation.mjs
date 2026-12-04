@@ -2,7 +2,7 @@
 import {makeContract,validatePackage,parsePackage,previewPublicUpdate,applyPublicUpdate} from "../../schemas/m02-contract.mjs";
 import {COPY} from "../services/storage.mjs";
 import {applyAdministrativeCommand,applyKnowledgeCommand} from "../modules/administrative.mjs";
-const FOUNDATION_VERSION="0.1.2-foundation";
+const FOUNDATION_VERSION="0.1.3-foundation";
 function requirePackage(p,type,context=null){
  if(!p||p.packageType!==type)throw Error("incorrect package scope");
  const v=validatePackage(p,context);if(!v.ok)throw Error(v.errors.slice(0,8).join("; "));
@@ -39,8 +39,8 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
  async function boot(seed){
   requirePackage(seed,"public");
   const raw=await store.read();inspectSnapshot(raw);
-  if(raw.revision===0){const pub=COPY(seed),workspace=newWorkspace(pub,clock());try{await store.commit(0,{publicPackage:pub,privateWorkspace:workspace});}catch(e){if(e.code!=="REVISION_CONFLICT")throw e;const winner=inspectSnapshot(await store.read());if(winner.revision===0||winner.publicPackage.eventId!==pub.eventId)throw e;}}
-  const loaded=await reload();if(loaded.publicPackage.eventId!==seed.eventId){state=null;throw Error("stored event differs from embedded event; preserve storage and use the matching edition");}return loaded;
+  if(raw.revision===0){const pub=COPY(seed),workspace=newWorkspace(pub,clock());const next=inspectSnapshot({revision:1,publicPackage:pub,privateWorkspace:workspace,publicBackup:null});try{const committed=await store.commit(0,{publicPackage:pub,privateWorkspace:workspace});if(committed!==1)throw Error("unexpected initial revision; reopen storage");state=next;return COPY(state);}catch(e){if(e.code!=="REVISION_CONFLICT")throw e;const winner=inspectSnapshot(await store.read());if(winner.revision===0||winner.publicPackage.eventId!==pub.eventId)throw e;state=winner;return COPY(state);}}
+  if(raw.publicPackage.eventId!==seed.eventId){state=null;throw Error("stored event differs from embedded event; preserve storage and use the matching edition");}state=raw;return COPY(state);
  }
  async function write(patch){const s=active(),next=inspectSnapshot({...s,...COPY(patch),revision:s.revision+1});const revision=await store.commit(s.revision,patch);if(revision!==next.revision)throw Error("unexpected committed revision; reload storage before retrying");state=next;return COPY(state);}
 

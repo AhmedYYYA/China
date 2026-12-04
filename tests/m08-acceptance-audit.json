@@ -1,6 +1,6 @@
 {
   "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
-  "candidate": "0.4.2-knowledge",
+  "candidate": "0.4.3-knowledge",
   "date": "2026-12-04",
   "dataset": "0.5.0-staging",
   "statuses": {
@@ -49,7 +49,9 @@
       "evidence": "M02/M07",
       "gap": "Event IDs and local history retained; two-event switching/isolation not demonstrated.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "Saved standalone personal history now supports text, date, status and source filtering; cross-event switching remains absent."
     },
     {
       "requirement": "FR-005",
@@ -101,7 +103,9 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
-      "phase2Update": "Reference-only saved notes now complete without fabricated summary/observation; linked metadata retained. Differentiated forms, binary attachments and native reopen remain open."
+      "phase2Update": "Reference-only saved notes now complete without fabricated summary/observation; linked metadata retained. Differentiated forms, binary attachments and native reopen remain open.",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "History filters and pagination added for saved standalone notes; differentiated capture, binary evidence and actual reopen acceptance remain open."
     },
     {
       "requirement": "FR-010",
@@ -187,7 +191,9 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
-      "phase2Update": "Committed transaction no longer depends on a second storage read; prior native browser blocker remains, no fresh native offline acceptance."
+      "phase2Update": "Committed transaction no longer depends on a second storage read; prior native browser blocker remains, no fresh native offline acceptance.",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "First boot now adopts validated successful commit without redundant post-commit read. Failed initial reads do not seed or overwrite; native browser/offline acceptance remains blocked."
     },
     {
       "requirement": "FR-018",
@@ -199,7 +205,9 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
-      "phase2Update": "Scoped reset requires exact current exported private JSON and explicit confirmation; stale backup/revision rejected; public and rollback state preserved; simulated reset and restore passed. Binary restoration, legacy mapping and native recovery open."
+      "phase2Update": "Scoped reset requires exact current exported private JSON and explicit confirmation; stale backup/revision rejected; public and rollback state preserved; simulated reset and restore passed. Binary restoration, legacy mapping and native recovery open.",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "Single-read boot and no-overwrite-on-read-failure tests passed in memory; native recovery and binary/legacy migration remain open."
     },
     {
       "requirement": "FR-019",
@@ -249,7 +257,9 @@
       "evidence": "M03/M05/M07",
       "gap": "Six workspaces and general search, card/table layouts; actual keyboard/device/usability and map mode acceptance open.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "Bilingual history filters, result count and pagination implemented and simulated; actual device/accessibility acceptance remains open."
     },
     {
       "requirement": "FR-024",
@@ -323,7 +333,9 @@
       "evidence": "M05/M07",
       "gap": "Directory and local-note text/event/date search; cross-entity and advanced filters incomplete.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "Standalone personal notes now searchable by text, event/date, linked source identifier/title and status, with event-local date range and pagination. Full cross-entity/company/product/category search remains outstanding."
     },
     {
       "requirement": "FR-031",
@@ -335,7 +347,9 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
-      "phase2Update": "Commit result distinguished from subsequent reads; failed operations visibly flagged; before-unload warning and dirty reload confirmation added. Unsaved forms still session-only; actual native quota/eviction/interrupted-save acceptance open."
+      "phase2Update": "Commit result distinguished from subsequent reads; failed operations visibly flagged; before-unload warning and dirty reload confirmation added. Unsaved forms still session-only; actual native quota/eviction/interrupted-save acceptance open.",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "First launch and existing workspace boot avoid redundant reads; failed initial read does not trigger write. Native quota/eviction and device durability remain unverified."
     },
     {
       "requirement": "FR-032",
@@ -347,7 +361,9 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
-      "phase2Update": "Validated committed candidate and revision result; deterministic builds tested; architecture and legacy migration acceptance still open."
+      "phase2Update": "Validated committed candidate and revision result; deterministic builds tested; architecture and legacy migration acceptance still open.",
+      "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
+      "continuationUpdate": "Pure history filter and initialisation logic tested; deterministic builds pass; complete architectural and legacy migration review remains open."
     },
     {
       "requirement": "FR-033",
@@ -378,7 +394,8 @@
     "M06": "tests/m08-controller-results.json:suites.M06; tests/m08-candidate-results.json:suites.M06UI",
     "M07": "tests/m08-controller-results.json:suites.M07; tests/m08-candidate-results.json:suites.M07UI",
     "candidate": "tests/m08-candidate-results.json:suites.candidateBuild",
-    "phase2": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json"
+    "phase2": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
+    "phase2Continuation": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json"
   },
   "release": "NO-GO",
   "browser": "NOT RUN: administrator navigation policy",
@@ -391,5 +408,13 @@
     "total": 149,
     "failed": 0,
     "scope": "V8 extracted component suites; memory storage, simulated document, in-memory builds; foundation suite precedes final note/export refinement; no full AT closure."
+  },
+  "continuationTestedBase": "d3a3f4453f429c74b51fd1877e84d071ce7e05ca",
+  "continuationChecks": {
+    "controller": 146,
+    "interfaceBuild": 58,
+    "total": 204,
+    "failed": 0,
+    "scope": "Actual V8 extracted suite functions on migrated staged fixture, memory storage, simulated DOM and in-memory builds; no native browser or full AT closure."
   }
 }

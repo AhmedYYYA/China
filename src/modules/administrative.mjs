@@ -86,4 +86,25 @@ function reportCsv(p){
 function reportMetadataExport(p){return JSON.stringify({type:"private-report-metadata-only",warning:"No report title, free text, personal records, source identifiers or author details included. Metadata may still be private; review before sharing.",report:{reportType:ADMIN_REPORT_TYPES.includes(p.reportType)?p.reportType:"other",status:["draft","approved"].includes(p.status)?p.status:"unknown",generatedAt:p.generatedAt,snapshotRevision:p.snapshotRevision,sectionCount:p.sections.length}},null,2);}
 function localReportExport(p){return JSON.stringify({type:"private-administrative-report",warning:"Private report; personal statements unverified; approval is not publication or fact verification.",report:p},null,2);}
 
-export {applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};
+
+/* Personal documentation search: local-only, event-local calendar dates, no mutation. */
+function searchPersonalHistory(records,publicRecords,filters={}){
+ const text=String(filters.query??"").trim().slice(0,500).toLocaleLowerCase();
+ const dateValid=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x+"T00:00:00Z"))&&new Date(x+"T00:00:00Z").toISOString().slice(0,10)===x;
+ const from=filters.from??"",to=filters.to??"",status=filters.status??"all",source=filters.source??"all";
+ if(from&&!dateValid(from)||to&&!dateValid(to)||from&&to&&from>to)throw Error("invalid history date range");
+ if(!["all","draft","complete"].includes(status))throw Error("invalid history status");
+ const events=new Map(publicRecords.exhibitions.map(x=>[x.id,x])),evidence=new Map(records.evidence.map(x=>[x.id,x])),answers=new Map(records.answers.map(x=>[x.id,x]));
+ const refs=new Map(publicRecords.references.map(x=>[x.id,x])),formatters=new Map();
+ if(source!=="all"&&!refs.has(source))throw Error("unknown history source");
+ function dateFor(n){const event=events.get(n.eventId);if(!event)return null;let fmt=formatters.get(event.timeZone);if(!fmt){fmt=new Intl.DateTimeFormat("en-CA",{timeZone:event.timeZone,year:"numeric",month:"2-digit",day:"2-digit"});formatters.set(event.timeZone,fmt);}const p=fmt.formatToParts(new Date(n.recordedAt));return ["year","month","day"].map(k=>p.find(x=>x.type===k).value).join("-");}
+ return records.visitRecords.filter(n=>{
+  if(n.visitId!==null||n.participationId!==null||status!=="all"&&n.status!==status)return false;
+  const ids=new Set();for(const id of n.evidenceIds){const e=evidence.get(id);if(e?.sourceId)ids.add(e.sourceId);}for(const id of n.questionAnswerIds){for(const sid of answers.get(id)?.sourceIds??[])ids.add(sid);}
+  if(source!=="all"&&!ids.has(source))return false;
+  const day=dateFor(n);if((from||to)&&(!day||from&&day<from||to&&day>to))return false;
+  return !text||[n.id,n.title,n.summary,n.observation,n.eventId,n.recordedAt,day,...ids,...[...ids].map(id=>refs.get(id)?.title)].some(v=>String(v??"").toLocaleLowerCase().includes(text));
+ }).slice().sort((a,b)=>b.recordedAt.localeCompare(a.recordedAt)||a.id.localeCompare(b.id));
+}
+
+export {searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};

@@ -1,0 +1,24 @@
+{
+  "milestone": "M06",
+  "engineeringRevision": "0.3.1-administrative",
+  "testedBase": "567b3b58f390ca286b32db4fd014392a16c72b26",
+  "execution": "Actual in-memory dual-edition generation from revised source with migrated M01 fixture; syntax/static checks only",
+  "checks": [
+    {
+      "name": "Both editions compile with revised administrative module",
+      "passed": true
+    },
+    {
+      "name": "Portable has no external runtime dependencies",
+      "passed": true
+    },
+    {
+      "name": "Actual staged source package preserved in both editions",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "failed": 0,
+  "portableCharacters": 1133544,
+  "browserTests": "NOT RUN"
+}

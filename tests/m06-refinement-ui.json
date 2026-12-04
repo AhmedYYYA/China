@@ -1,0 +1,42 @@
+{
+  "milestone": "M06",
+  "version": "0.3.1-administrative",
+  "testedBase": "567b3b58f390ca286b32db4fd014392a16c72b26",
+  "execution": "Actual V8 execution of revised UI on migrated M01 data, memory adapter and simulated document; build tests separated. Native browser/IndexedDB and physical-device tests not run.",
+  "checks": [
+    {
+      "name": "Planner and note forms render",
+      "passed": true
+    },
+    {
+      "name": "All six workspaces remain accessible",
+      "passed": true
+    },
+    {
+      "name": "Unsaved note survives navigation and explicit save",
+      "passed": true
+    },
+    {
+      "name": "Draft revision and completion through UI",
+      "passed": true
+    },
+    {
+      "name": "Language change and directory retained",
+      "passed": true
+    },
+    {
+      "name": "Unsaved note not overwritten when confirmation declined",
+      "passed": true
+    },
+    {
+      "name": "Saved draft is normalised and remains editable",
+      "passed": true
+    },
+    {
+      "name": "Declined switch to another draft preserves unsaved text",
+      "passed": true
+    }
+  ],
+  "passed": 8,
+  "failed": 0
+}

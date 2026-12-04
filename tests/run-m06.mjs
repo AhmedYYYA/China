@@ -36,6 +36,15 @@ async function runM06(seed){
  await test("Private backup round trip retains tasks and notes",async()=>{const backup=app.exportPrivate(),other=createFoundation(createMemoryStore(),clock);await other.boot(seed);await other.restorePrivate(backup,true);return JSON.stringify(other.snapshot().privateWorkspace)===JSON.stringify(app.snapshot().privateWorkspace);});
  await test("Source package unchanged",()=>JSON.stringify(app.snapshot().publicPackage)===JSON.stringify(seed));
  await test("Stale writer cannot overwrite private workspace",async()=>{const other=createFoundation(store,clock);await other.boot(seed);await command("addTask",{id:"ADM-TASK-3",date:day,title:"Additional document"});try{await other.administrative({type:"addTask",id:"ADM-STALE",date:day,title:"Stale"});return false;}catch{return !(await store.read()).privateWorkspace.records.dayPlans[0].administrativeChecklist.some(x=>x.id==="ADM-STALE");}});
+
+ await test("Imported overlapping pending appointments rejected before preview and restore",async()=>{const p=JSON.parse(app.exportPrivate());const x=p.records.appointments.find(a=>a.status==="pending");p.records.appointments.push({...x,id:"ADM-IMPORTED-OVERLAP"});const j=JSON.stringify(p);return await reject(()=>app.previewPrivate(j))&&await reject(()=>app.restorePrivate(j,true));});
+ await test("Imported appointment outside event rejected",async()=>{const p=JSON.parse(app.exportPrivate());p.records.appointments[0].date="2020-01-01";return reject(()=>app.restorePrivate(JSON.stringify(p),true));});
+ await test("Duplicate event day rejected",async()=>{const p=JSON.parse(app.exportPrivate());p.records.dayPlans.push({...p.records.dayPlans[0],id:"ADM-DUPLICATE-DAY"});return reject(()=>app.restorePrivate(JSON.stringify(p),true));});
+ await test("Imported day plan outside event rejected",async()=>{const p=JSON.parse(app.exportPrivate());p.records.dayPlans[0].date="2020-01-01";return reject(()=>app.restorePrivate(JSON.stringify(p),true));});
+ await test("Imported active date outside event rejected",async()=>{const p=JSON.parse(app.exportPrivate());p.records.settings[0].activeDate="2020-01-01";return reject(()=>app.restorePrivate(JSON.stringify(p),true));});
+ await test("Imported blank checklist item rejected",async()=>{const p=JSON.parse(app.exportPrivate());p.records.dayPlans[0].administrativeChecklist[0].title="   ";return reject(()=>app.restorePrivate(JSON.stringify(p),true));});
+ await test("Imported completed standalone note needs content",async()=>{const p=JSON.parse(app.exportPrivate());p.records.visitRecords[0].summary="";p.records.visitRecords[0].observation="";return reject(()=>app.restorePrivate(JSON.stringify(p),true));});
+ await test("All invalid imports preserve committed storage",async()=>JSON.stringify(await store.read())===JSON.stringify(app.snapshot()));
  return results;
 }
 

@@ -4,7 +4,7 @@ function applyAdministrativeCommand(workspace,pub,command,now){
  const w=COPY(workspace),r=w.records,event=pub.records.exhibitions.find(e=>e.id===pub.eventId);
  if(!event||!command||typeof command!=="object")throw Error("invalid administrative command");
  const text=(v,max,required=false)=>{if(typeof v!=="string"||v.length>max||(required&&!v.trim()))throw Error("invalid text");return v.trim();};
- const date=v=>{if(typeof v!=="string"||!(/^\d{4}-\d{2}-\d{2}$/).test(v)||v<event.startDate||v>event.endDate)throw Error("date outside event");return v;};
+ const date=v=>{if(typeof v!=="string"||!(/^\d{4}-\d{2}-\d{2}$/).test(v)||!Number.isFinite(Date.parse(v+"T00:00:00Z"))||new Date(v+"T00:00:00Z").toISOString().slice(0,10)!==v||v<event.startDate||v>event.endDate)throw Error("date outside event");return v;};
  const mins=v=>{if(typeof v!=="string"||!(/^(?:[01]\d|2[0-3]):[0-5]\d$/).test(v))throw Error("invalid time");return +v.slice(0,2)*60 + +v.slice(3);};
  const id=v=>{if(typeof v!=="string"||!/^ADM-[A-Za-z0-9_-]{1,90}$/.test(v))throw Error("invalid local identifier");return v;};
  const base=v=>({id:id(v),revision:1,createdAt:now,updatedAt:now});

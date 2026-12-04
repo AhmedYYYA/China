@@ -13,13 +13,16 @@ async function runM06UI(seed,modules,css){
  await test("Actual staged source package preserved in both editions",()=>["portable.html","web/index.html"].every(k=>JSON.stringify(JSON.parse(out[k].match(/<script type="application\/json" id="seed">([\s\S]*?)<\/script>/)[1]))===JSON.stringify(seed)));
  const elements=new Map(),listeners={};const el=id=>{if(!elements.has(id))elements.set(id,{id,innerHTML:"",textContent:"",dataset:{},value:"",hidden:false,inert:false,open:false,focus(){},setAttribute(){},showModal(){this.open=true},close(){this.open=false}});return elements.get(id);};
  el("seed").textContent=JSON.stringify(seed);el("splash").hidden=true;
- const env={matchMedia:()=>({matches:false,addEventListener(){}}),setTimeout(){},scrollTo(){},confirm:()=>true};
+ let approve=true;const env={matchMedia:()=>({matches:false,addEventListener(){}}),setTimeout(){},scrollTo(){},confirm:()=>approve};
  const api=await startFoundation({documentElement:{dataset:{}},getElementById:el,addEventListener:(k,v)=>listeners[k]=v},env);
  await test("Planner and note forms render",async()=>{if(!api)return false;await api.act("skip");api.go("planner");const a=el("main").innerHTML.includes('id="appointment-form"')&&el("main").innerHTML.includes('id="task-form"');api.go("knowledge");return a&&el("main").innerHTML.includes('id="note-form"');});
  await test("All six workspaces remain accessible",()=>WORKSPACES.every(w=>{api.go(w[0]);return el("main").innerHTML.length>150;}));
  await test("Unsaved note survives navigation and explicit save",async()=>{api.go("knowledge");listeners.input({target:{id:"note-title",value:"Generic note"}});listeners.input({target:{id:"note-summary",value:"<personal> observation"}});api.go("dashboard");api.go("knowledge");const preserved=el("main").innerHTML.includes("&lt;personal&gt;");await api.act("note-save:draft");return preserved&&api.snapshot().privateWorkspace.records.visitRecords[0].summary==="<personal> observation";});
  await test("Draft revision and completion through UI",async()=>{listeners.input({target:{id:"note-observation",value:"Updated"}});await api.act("note-save:complete");return api.snapshot().privateWorkspace.records.visitRecords[0].status==="complete";});
  await test("Language change and directory retained",async()=>{await api.act("language");api.go("directory");return el("main").innerHTML.includes("Exhibitor Directory")&&api.model().rows.length===1097;});
+ await test("Unsaved note not overwritten when confirmation declined",async()=>{api.go("knowledge");listeners.input({target:{id:"note-title",value:"Second generic note"}});const n=api.state().noteDraft;approve=false;await api.act("note-clear");approve=true;return api.state().noteDraft.title===n.title;});
+ await test("Saved draft is normalised and remains editable",async()=>{api.go("knowledge");listeners.input({target:{id:"note-title",value:"  Another generic note  "}});listeners.input({target:{id:"note-summary",value:"  Summary  "}});await api.act("note-save:draft");return api.state().noteDraft.title==="Another generic note"&&api.state().noteDraft.summary==="Summary"&&api.state().noteDraft.edit;});
+ await test("Declined switch to another draft preserves unsaved text",async()=>{api.go("knowledge");const saved=api.state().noteDraft.id;listeners.input({target:{id:"note-summary",value:"Unsaved text"}});approve=false;await api.act("note-edit:"+saved);approve=true;return api.state().noteDraft.summary==="Unsaved text";});
  api.close();return results;
 }
 

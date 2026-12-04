@@ -118,7 +118,20 @@ function validatePackage(pkg,publicContext=null){
  for(const a of records.maps)if(a.recordStatus==="approved"&&(a.permissionStatus!=="permitted"||!a.revisionLabel))err("map approval needs rights and revision");
  for(const a of records.companies){let id=a.parentCompanyId,seen=new Set([a.id]);while(id){if(seen.has(id)){err("parent cycle "+a.id);break;}seen.add(id);id=get("companies",id)?.parentCompanyId;}}
  const minutes=t=>+t.slice(0,2)*60+ +t.slice(3);
- for(const a of records.appointments??[])if(minutes(a.startTime)+a.durationMin>1440)err("appointment beyond day");
+ const pendingByDay=new Map();
+ for(const a of records.appointments??[]){
+  const event=get("exhibitions",a.eventId),start=minutes(a.startTime),end=start+a.durationMin;
+  if(end>1440)err("appointment beyond day "+a.id);
+  if(event&&(a.date<event.startDate||a.date>event.endDate))err("appointment outside event "+a.id);
+  if(!a.title.trim())err("blank appointment title "+a.id);
+  if(a.status==="pending"){const key=a.eventId+"|"+a.date,list=pendingByDay.get(key)??[];list.push({id:a.id,start,end});pendingByDay.set(key,list);}
+ }
+ for(const list of pendingByDay.values()){list.sort((a,b)=>a.start-b.start||a.end-b.end);let end=-1;for(const a of list){if(a.start<end)err("pending appointment overlap "+a.id);end=Math.max(end,a.end);}}
+ unique(records.dayPlans??[],p=>p.eventId+"|"+p.date,"event day plan");
+ for(const p of records.dayPlans??[]){const event=get("exhibitions",p.eventId);if(event&&(p.date<event.startDate||p.date>event.endDate))err("day plan outside event "+p.id);for(const t of p.administrativeChecklist??[])if(!t.title.trim())err("blank checklist title "+t.id);}
+ for(const p of records.settings??[]){const event=get("exhibitions",p.activeEventId);if(p.activeDate&&(!event||p.activeDate<event.startDate||p.activeDate>event.endDate))err("active date outside event");}
+ for(const n of records.visitRecords??[]){if(!n.title.trim())err("blank note title "+n.id);if(n.status==="complete"&&n.visitId===null&&n.participationId===null&&!(n.summary??"").trim()&&!(n.observation??"").trim()&&!n.evidenceIds.length&&!n.questionAnswerIds.length)err("completed standalone note without content "+n.id);}
+
  for(const p of records.dayPlans??[]){if(new Set((p.administrativeChecklist??[]).map(t=>t.id)).size!==(p.administrativeChecklist??[]).length)err("duplicate checklist ID");if(p.openingTime&&p.closingTime&&(minutes(p.closingTime)-minutes(p.openingTime)<p.breakMinutes+p.contingencyMinutes||p.closingTime<=p.openingTime))err("day plan invalid window");for(const id of p.orderedVisitIds){const v=get("visits",id),pt=v&&get("participations",v.participationId);if(v&&(v.date!==p.date||pt?.eventId!==p.eventId))err("day plan visit mismatch");}}
  for(const g of records.gaps??[])if(g.status==="closed"&&!g.closureReason?.trim())err("closed gap without reason");
  return {ok:errors.length===0,errors};

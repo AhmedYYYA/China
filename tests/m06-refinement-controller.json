@@ -1,0 +1,134 @@
+{
+  "milestone": "M06",
+  "version": "0.3.1-administrative",
+  "testedBase": "567b3b58f390ca286b32db4fd014392a16c72b26",
+  "execution": "Actual V8 execution of revised modules on migrated M01 data and memory adapter. Native browser/IndexedDB and physical-device tests not run.",
+  "checks": [
+    {
+      "name": "Prior private package remains valid",
+      "passed": true
+    },
+    {
+      "name": "Selected day persists",
+      "passed": true
+    },
+    {
+      "name": "Date outside event rejected",
+      "passed": true
+    },
+    {
+      "name": "General appointment saved without source association",
+      "passed": true
+    },
+    {
+      "name": "Overlap rejected without write",
+      "passed": true
+    },
+    {
+      "name": "Adjacent appointment accepted",
+      "passed": true
+    },
+    {
+      "name": "Invalid time and duration rejected",
+      "passed": true
+    },
+    {
+      "name": "Midnight overflow rejected",
+      "passed": true
+    },
+    {
+      "name": "Appointment edit and revision",
+      "passed": true
+    },
+    {
+      "name": "Complete appointment and prevent edit",
+      "passed": true
+    },
+    {
+      "name": "Cancel and reopen appointment",
+      "passed": true
+    },
+    {
+      "name": "Reopen conflict rejected",
+      "passed": true
+    },
+    {
+      "name": "Checklist creates one day plan",
+      "passed": true
+    },
+    {
+      "name": "Duplicate task ID rejected",
+      "passed": true
+    },
+    {
+      "name": "Task completion persists and can reopen",
+      "passed": true
+    },
+    {
+      "name": "Structured draft saved",
+      "passed": true
+    },
+    {
+      "name": "Draft restored after controller reopen",
+      "passed": true
+    },
+    {
+      "name": "Draft edited and completed",
+      "passed": true
+    },
+    {
+      "name": "Empty completed note and completed-note edit rejected",
+      "passed": true
+    },
+    {
+      "name": "Private revision history and integrity",
+      "passed": true
+    },
+    {
+      "name": "Private backup round trip retains tasks and notes",
+      "passed": true
+    },
+    {
+      "name": "Source package unchanged",
+      "passed": true
+    },
+    {
+      "name": "Stale writer cannot overwrite private workspace",
+      "passed": true
+    },
+    {
+      "name": "Imported overlapping pending appointments rejected before preview and restore",
+      "passed": true
+    },
+    {
+      "name": "Imported appointment outside event rejected",
+      "passed": true
+    },
+    {
+      "name": "Duplicate event day rejected",
+      "passed": true
+    },
+    {
+      "name": "Imported day plan outside event rejected",
+      "passed": true
+    },
+    {
+      "name": "Imported active date outside event rejected",
+      "passed": true
+    },
+    {
+      "name": "Imported blank checklist item rejected",
+      "passed": true
+    },
+    {
+      "name": "Imported completed standalone note needs content",
+      "passed": true
+    },
+    {
+      "name": "All invalid imports preserve committed storage",
+      "passed": true
+    }
+  ],
+  "passed": 31,
+  "failed": 0
+}

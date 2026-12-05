@@ -1,0 +1,197 @@
+{
+  "scope": "Historical prototype and foundation build checks, not RC10 native acceptance",
+  "suites": {
+    "M03": [
+      {
+        "name": "All original directory source names, country labels and page references preserved",
+        "passed": true
+      },
+      {
+        "name": "Unique row identifiers",
+        "passed": true
+      },
+      {
+        "name": "Eleven frozen taxonomy labels",
+        "passed": true
+      },
+      {
+        "name": "Actual script boot completes in document simulation",
+        "passed": true
+      },
+      {
+        "name": "Opening screen isolates underlying interface",
+        "passed": true
+      },
+      {
+        "name": "Immediate skip restores interface",
+        "passed": true
+      },
+      {
+        "name": "Six-second automatic dismiss",
+        "passed": true
+      },
+      {
+        "name": "All six workspace renderers",
+        "passed": true
+      },
+      {
+        "name": "Six mobile navigation buttons",
+        "passed": true
+      },
+      {
+        "name": "Exact ID search",
+        "passed": true
+      },
+      {
+        "name": "Country filter",
+        "passed": true
+      },
+      {
+        "name": "Table and card layouts",
+        "passed": true
+      },
+      {
+        "name": "Pagination",
+        "passed": true
+      },
+      {
+        "name": "Source profile and reference tab",
+        "passed": true
+      },
+      {
+        "name": "English LTR and Arabic RTL",
+        "passed": true
+      },
+      {
+        "name": "Dark mode and Hijri date format",
+        "passed": true
+      },
+      {
+        "name": "Personal task capture and completion",
+        "passed": true
+      },
+      {
+        "name": "Draft persists across navigation; escaped input",
+        "passed": true
+      },
+      {
+        "name": "Note saving and draft report",
+        "passed": true
+      },
+      {
+        "name": "Denied storage produces usable memory-only state",
+        "passed": true
+      },
+      {
+        "name": "No remote asset references or network calls",
+        "passed": true
+      },
+      {
+        "name": "No map geometry or booth index embedded",
+        "passed": true
+      },
+      {
+        "name": "Responsive CSS and reduced-motion declarations",
+        "passed": true
+      },
+      {
+        "name": "Static no-script fallback",
+        "passed": true
+      },
+      {
+        "name": "Manual splash skip is idempotent and timer does not steal focus",
+        "passed": true
+      },
+      {
+        "name": "Selected date persists",
+        "passed": true
+      },
+      {
+        "name": "Invalid date does not change selection",
+        "passed": true
+      },
+      {
+        "name": "Corrupt stored preview remains unchanged",
+        "passed": true
+      },
+      {
+        "name": "Valid stored preview preserves date and notes",
+        "passed": true
+      },
+      {
+        "name": "Valid backup parses with no mutation",
+        "passed": true
+      },
+      {
+        "name": "Unapproved backup restore leaves data unchanged",
+        "passed": true
+      },
+      {
+        "name": "Approved preview backup replaces only local records",
+        "passed": true
+      },
+      {
+        "name": "Invalid backup fails without data changes",
+        "passed": true
+      },
+      {
+        "name": "Duplicate local IDs rejected",
+        "passed": true
+      },
+      {
+        "name": "Oversized or incomplete backup rejected",
+        "passed": true
+      },
+      {
+        "name": "Backup cannot overwrite source data",
+        "passed": true
+      },
+      {
+        "name": "Accessible mobile field labels and search announcement",
+        "passed": true
+      }
+    ],
+    "M04Build": [
+      {
+        "name": "Both editions generated",
+        "passed": true
+      },
+      {
+        "name": "Same application bundle in both editions",
+        "passed": true
+      },
+      {
+        "name": "Portable uses only embedded CSS, data and JavaScript",
+        "passed": true
+      },
+      {
+        "name": "Portable runtime lacks service worker and network calls",
+        "passed": true
+      },
+      {
+        "name": "Generated application script parses",
+        "passed": true
+      },
+      {
+        "name": "Generated web service worker and registration parse",
+        "passed": true
+      },
+      {
+        "name": "Both embedded seeds conserve all source records",
+        "passed": true
+      },
+      {
+        "name": "Web cache restricts requests to explicit build asset list",
+        "passed": true
+      },
+      {
+        "name": "Web manifest resolves local start and scope",
+        "passed": true
+      },
+      {
+        "name": "No external map or image assets bundled",
+        "passed": true
+      }
+    ]
+  }
+}

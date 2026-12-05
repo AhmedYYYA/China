@@ -119,3 +119,6 @@ Personal administrative appointment-linked notes, prefilled capture, recovery, h
 
 ## M09 Phase 8 — 1.0.0-rc.9
 Completed/cancelled administrative appointment documentation, manual copy to unsaved form, revision-guarded checklist correction/removal and meeting reports containing linked notes. 275/275 consolidated checks: 183 controllers, 72 simulated UI/build, 20 hosted. Executable local Playwright runner and private local build helper added; native navigation blocked, zero native acceptance passes. 29 partial, 4 blocked, 1 missing; 0 formal requirements closed. Source and approved requirements/design protected by Git hashes. Develop only; no deployment. See docs/M09_PHASE8_FUNCTIONAL.md.
+
+## M09 Phase 9 — 1.0.0-rc.10
+Personal administrative appointment comparison and explicit approval; FR-008 partial only. 282/282 current checks, 47/47 historical checks separately. All 34 original acceptance criteria individually audited; 30 partial, 4 blocked, none missing, none closed. Native runner version updated but no native acceptance rerun; prior policy block unresolved. Protected data/design/master hashes unchanged. Develop only; NO-GO. See docs/M09_PHASE9_FUNCTIONAL.md.

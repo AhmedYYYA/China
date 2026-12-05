@@ -49,7 +49,7 @@ def main():
 
     def boot(page):
         page.goto(target, wait_until='load', timeout=20000)
-        expect(page.locator('#app-status')).to_contain_text('1.0.0-rc.9', timeout=20000)
+        expect(page.locator('#app-status')).to_contain_text('1.0.0-rc.10', timeout=20000)
         skip = page.locator('#splash-skip')
         if skip.is_visible():
             expect(skip).to_be_focused()

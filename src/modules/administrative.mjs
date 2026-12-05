@@ -16,6 +16,10 @@ function applyAdministrativeCommand(workspace,pub,command,now){
  const day=v=>{date(v);let plans=r.dayPlans.filter(x=>x.eventId===event.id&&x.date===v);if(plans.length>1)throw Error("ambiguous day plan");if(plans.length)return plans[0];const key="ADM-DAY-"+v;fresh("dayPlans",key);const p={...base(key),eventId:event.id,date:v,openingTime:null,closingTime:null,breakMinutes:0,contingencyMinutes:0,transitionBufferMin:5,walkingSpeedKmh:4,mode:"manual",orderedVisitIds:[],planRevision:1,administrativeChecklist:[]};r.dayPlans.push(p);audit("dayPlans",p,null,"Administrative day created");return p;};
  switch(command.type){
  case "selectDate":{const p=r.settings[0];p.activeDate=date(command.date);touch(p);break;}
+ case "approveAppointmentChange":{
+ const prior=find("appointments",command.id);if(command.confirmed!==true||!Number.isSafeInteger(command.expectedRevision)||prior.revision!==command.expectedRevision||prior.status!=="pending"||prior.participationId!==null||prior.visitId!==null||prior.locationId!==null)throw Error("current pending personal appointment and explicit approval required");
+ return applyAdministrativeCommand(workspace,pub,{type:"saveAppointment",id:prior.id,edit:true,expectedRevision:prior.revision,title:command.title,date:command.date,startTime:command.startTime,durationMin:command.durationMin,notes:command.notes},now);
+ }
  case "saveAppointment":{
  const existing=command.edit===true?find("appointments",command.id):null;if(existing&&(existing.participationId!==null||existing.visitId!==null||existing.locationId!==null||existing.status!=="pending"))throw Error("only pending general appointments editable");
  if(existing&&command.expectedRevision!==undefined&&command.expectedRevision!==existing.revision)throw Error("appointment revision changed; reopen form");if(!existing)fresh("appointments",id(command.id));const d=date(command.date),start=mins(command.startTime),duration=command.durationMin;

@@ -1,0 +1,103 @@
+{
+  "base": "0eb947f489d9a43ecec46b0ffa052a138b846c5c",
+  "version": "1.0.0-rc.10",
+  "execution": "V8 simulated hosted UI, memory storage and static worker checks; not native browser",
+  "checks": [
+    {
+      "name": "Hosted source exclusion",
+      "passed": true
+    },
+    {
+      "name": "CSP and worker version",
+      "passed": true
+    },
+    {
+      "name": "Dataset update disabled",
+      "passed": true
+    },
+    {
+      "name": "Public boot",
+      "passed": true
+    },
+    {
+      "name": "dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "directory renders",
+      "passed": true
+    },
+    {
+      "name": "library renders",
+      "passed": true
+    },
+    {
+      "name": "explorer renders",
+      "passed": true
+    },
+    {
+      "name": "planner renders",
+      "passed": true
+    },
+    {
+      "name": "knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "governance renders",
+      "passed": true
+    },
+    {
+      "name": "Full local directory retained",
+      "passed": true
+    },
+    {
+      "name": "Appointment created",
+      "passed": true
+    },
+    {
+      "name": "Comparison renders original and proposed text",
+      "passed": true
+    },
+    {
+      "name": "Preview leaves committed state untouched",
+      "passed": true
+    },
+    {
+      "name": "Reject preserves original",
+      "passed": true
+    },
+    {
+      "name": "Declined approval leaves record unchanged",
+      "passed": true
+    },
+    {
+      "name": "Explicit approval commits reviewed title and revision",
+      "passed": true
+    },
+    {
+      "name": "Completed appointment linked documentation retained",
+      "passed": true
+    },
+    {
+      "name": "Copy remains unsaved",
+      "passed": true
+    },
+    {
+      "name": "Task correction retained",
+      "passed": true
+    },
+    {
+      "name": "Task removal retained",
+      "passed": true
+    },
+    {
+      "name": "Meeting report contains linked note",
+      "passed": true
+    },
+    {
+      "name": "Original source package unchanged",
+      "passed": true
+    }
+  ]
+}

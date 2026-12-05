@@ -1,12 +1,12 @@
 {
   "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
-  "candidate": "1.0.0-rc.9",
+  "candidate": "1.0.0-rc.10",
   "date": "2026-12-04",
   "dataset": "0.5.0-staging",
   "statuses": {
-    "Partial": 29,
+    "Partial": 30,
     "Blocked": 4,
-    "Missing": 1
+    "Missing": 0
   },
   "closed": 0,
   "requirements": [
@@ -20,7 +20,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Import a reviewed fixture with aliases and duplicate candidates; count unique participants, compare against authoritative coverage statement; no unverified record labelled confirmed.",
+        "evidence": "M02,M05",
+        "remainingGap": "Unique canonical identity and authoritative coverage statement not established; staged rows are not verified attendance.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-002",
@@ -32,7 +39,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Check codes/labels/order against baseline; select multiple tags on one sample; verify one master record, correct filter results and non-duplicate visit count.",
+        "evidence": "M02,M05",
+        "remainingGap": "Baseline labels retained; approved multi-tag and focused associations incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-003",
@@ -44,7 +58,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Open basic, enriched and incomplete profiles; expand without duplicating records; verify source, unknown fields and participation vs portfolio distinction.",
+        "evidence": "M05",
+        "remainingGap": "Basic source profiles retained; reviewed enrichment, identity and portfolio distinction incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-004",
@@ -58,7 +79,14 @@
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
       "continuationUpdate": "Saved standalone personal history now supports text, date, status and source filtering; cross-event switching remains absent.",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Create two fictional events; reuse company across both, verify separate booths and visit history; switching event never mixes schedules.",
+        "evidence": "M02,M04,M07",
+        "remainingGap": "Two-event switching and isolation not demonstrated.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-005",
@@ -70,7 +98,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Load a rights-cleared test floor plan; select hall/booth, pan/zoom, show revision and public route; unknown scale/location clearly flagged; closed/unverified path not shown as verified.",
+        "evidence": "M05",
+        "remainingGap": "Rights-cleared interactive maps, verified geometry and native map acceptance unavailable.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-006",
@@ -86,7 +121,14 @@
       "m09Phase7Update": "Pending personal appointment can open a prefilled structured documentation form; existing scheduling and status handling retained. No complete hybrid visit scheduling claim.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "General administrative appointments, including completed and cancelled, can open linked documentation; copy to a new unsaved form supports manual repeat scheduling with explicit save and current overlap checks. No automatic exhibitor schedule."
+      "m09Phase8Update": "General administrative appointments, including completed and cancelled, can open linked documentation; copy to a new unsaved form supports manual repeat scheduling with explicit save and current overlap checks. No automatic exhibitor schedule.",
+      "m09Phase9": {
+        "criterion": "Use generic visitor fixtures, verify manual ordering, user-approved proposal, durations, fixed times, route availability and overflow reasons.",
+        "evidence": "M06,M06UI,hosted",
+        "remainingGap": "Manual personal appointment comparison added; full hybrid visitor scheduling, fixed visit handling and feasibility acceptance remain open.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-007",
@@ -100,13 +142,20 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Stale edit revision guard added to current UI and controller; older callers may omit revision for compatibility. Existing pending appointment overlap checks unchanged; no claimed access-hour verification."
+      "m09Phase8Update": "Stale edit revision guard added to current UI and controller; older callers may omit revision for compatibility. Existing pending appointment overlap checks unchanged; no claimed access-hour verification.",
+      "m09Phase9": {
+        "criterion": "Test adjacent and overlapping appointments, out-of-hours and cancellation; fixed times preserved and infeasibility visible.",
+        "evidence": "M06,M06UI",
+        "remainingGap": "Approval revalidates current pending personal appointment and existing overlap rules; access windows and complete feasibility not established.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-008",
       "test": "AT-008",
-      "status": "Missing",
-      "implementation": "administrative.mjs",
+      "status": "Partial",
+      "implementation": "administrative.mjs; workspaces.mjs",
       "evidence": "None",
       "gap": "Dynamic proposal comparison and approval workflow not implemented.",
       "fullAcceptance": "NOT CLOSED",
@@ -114,7 +163,15 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Manual appointment copy supports repeat entry only. Approved dynamic proposal comparison/approval remains missing; not implemented."
+      "m09Phase8Update": "Manual appointment copy supports repeat entry only. Approved dynamic proposal comparison/approval remains missing; not implemented.",
+      "m09Phase9": {
+        "criterion": "Simulate delay, cancellation, new stop and manual current position; compare proposal with original; reject leaves original untouched; accept preserves completed history.",
+        "evidence": "M06,M06UI,hosted",
+        "remainingGap": "Personal pending appointment original/proposed comparison, reject without mutation and explicit approval tested. Full dynamic replanning, new-stop handling and manual position acceptance are not implemented.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      },
+      "m09Phase9Update": "Personal pending appointment original/proposed comparison, reject without mutation and explicit approval tested. Full dynamic replanning, new-stop handling and manual position acceptance are not implemented."
     },
     {
       "requirement": "FR-009",
@@ -146,7 +203,14 @@
       "m09Phase7Update": "Optional administrative appointment link added to standalone notes. Explicit selection, prefilled form, revision, backup and recovery tested. General appointments only; linked company/visit workflows remain incomplete.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Completed and cancelled administrative appointments now expose linked documentation and linked-note count. No new company/visit links."
+      "m09Phase8Update": "Completed and cancelled administrative appointments now expose linked documentation and linked-note count. No new company/visit links.",
+      "m09Phase9": {
+        "criterion": "Create each capture type, navigate away and resume; prefill linked context; attach permitted evidence; persist after reopen.",
+        "evidence": "M06,M06UI,M07",
+        "remainingGap": "Prior general appointment-linked notes and three modes retained; native reopen and remaining linked capture cases unverified.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-010",
@@ -168,7 +232,14 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Prior private PDF/image attachment storage, reuse, removal and byte-level backup restore exist and have controller/interface evidence. Full evidence and native storage acceptance remain open; original historical gap wording was outdated."
+      "m09Phase8Update": "Prior private PDF/image attachment storage, reuse, removal and byte-level backup restore exist and have controller/interface evidence. Full evidence and native storage acceptance remain open; original historical gap wording was outdated.",
+      "m09Phase9": {
+        "criterion": "Attach one valid image and document to two records; verify metadata, one stored asset, export/restore and rejection of unsafe content.",
+        "evidence": "M07,M07UI,M04",
+        "remainingGap": "Prior attachment reuse, metadata, byte restoration and unsafe-content rejection tests retained; full native persistence acceptance unverified.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-011",
@@ -180,7 +251,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Create Q01–Q10 examples, assign same question twice, record independent answer states; verify search and reuse.",
+        "evidence": "M07",
+        "remainingGap": "General Q10 only; full Q01–Q10 independent assignment/answer acceptance incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-012",
@@ -192,7 +270,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Import competing claims; preserve both, compare source scope and revision; approve a correction with reviewer/date; no silent overwrite.",
+        "evidence": "M02,M07",
+        "remainingGap": "Source references and audit history retained; competing assertions and reviewed correction workflow incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-013",
@@ -204,7 +289,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Create gap, transition open→requested→received→under review→closed with rationale; filter by event and due date.",
+        "evidence": "M07,M07UI",
+        "remainingGap": "General gap lifecycle retained; event/due-date filtering acceptance incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-014",
@@ -232,7 +324,14 @@
       "m09Phase7Update": "Daily/executive/final local administrative reports include linked appointment context; all eight existing templates retained. Full approved content and native print acceptance remain open.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Meeting reports include linked administrative note content and exclude unrelated notes; existing source and attachment metadata retained. Full report content and native print acceptance open."
+      "m09Phase8Update": "Meeting reports include linked administrative note content and exclude unrelated notes; existing source and attachment metadata retained. Full report content and native print acceptance open.",
+      "m09Phase9": {
+        "criterion": "Generate each report with confirmed and unverified test claims; source references, unknowns, private redaction, print/PDF and edit/snapshot verified.",
+        "evidence": "M07,M07UI,hosted",
+        "remainingGap": "Eight report templates and linked administrative content retained; all approved content, native print and privacy acceptance incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-015",
@@ -244,7 +343,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Import invalid, conflicting and valid packages; preview diff; reject bad entries; approve valid transaction; confirm quality indicators and revision rollback.",
+        "evidence": "M02,M04,M05",
+        "remainingGap": "Import validation, preview summaries and rollback retained; full field-level conflict approval incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-016",
@@ -256,7 +362,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Switch languages and themes in each view; inspect direction, labels, ARIA, mixed names and dates; choices persist; no missing dictionary keys.",
+        "evidence": "M05,M06UI,M07UI",
+        "remainingGap": "Arabic/English and theme simulation passes; comprehensive native label, direction and accessibility verification outstanding.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-017",
@@ -280,7 +393,14 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Executable native acceptance runner added for file and trusted local HTTPS; Chromium 144.0.7559.96 rejected both file and loopback navigation in this environment. Native application offline tests unexecuted."
+      "m09Phase8Update": "Executable native acceptance runner added for file and trusted local HTTPS; Chromium 144.0.7559.96 rejected both file and loopback navigation in this environment. Native application offline tests unexecuted.",
+      "m09Phase9": {
+        "criterion": "Install web edition and cache chosen dataset; disconnect; restart and perform search/map/planner/capture/export; portable edition separately with zero network.",
+        "evidence": "prior RC9 native attempt; build",
+        "remainingGap": "Previous environment policy blocked local file and loopback browser navigation; RC10 native execution not attempted. Runner version updated only.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-018",
@@ -310,7 +430,14 @@
       "m09Phase7Update": "Optional appointment linkage validated by updated private contract; legacy records remain accepted. Restore rejects nonexistent appointment IDs. Native storage and cross-version acceptance open.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Native runner explicitly verifies IndexedDB note persistence across offline browser restart. No native test result yet."
+      "m09Phase8Update": "Native runner explicitly verifies IndexedDB note persistence across offline browser restart. No native test result yet.",
+      "m09Phase9": {
+        "criterion": "Export data+assets; restore clean instance; verify IDs, relationships and bytes; malformed/unsupported import rejected; confirm scoped reset and recovery.",
+        "evidence": "M04,M07",
+        "remainingGap": "Controller backup and restoration tested; clean native instance, asset persistence and physical-device recovery not accepted.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-019",
@@ -328,7 +455,14 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Local portable build helper uses existing generator; requires new file outside repository; no restricted data added to Git. Native file execution blocked."
+      "m09Phase8Update": "Local portable build helper uses existing generator; requires new file outside repository; no restricted data added to Git. Native file execution blocked.",
+      "m09Phase9": {
+        "criterion": "Inspect exactly one HTML, inline style/script, no forbidden resources; test file:// in supported browsers and actual devices; unsupported environments documented.",
+        "evidence": "build,M04Build",
+        "remainingGap": "Deterministic portable build checks pass; native file:// supported-browser and physical-device matrix outstanding.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-020",
@@ -344,7 +478,14 @@
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
       "m09Phase2Update": "Hosted RC3 candidate built from updated source modules plus RC1 local loader/worker. No live deployment; previous RC1 remains live. Deployment acceptance open.",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Build with base path, cache and version manifest; verify CI and owner approval before deploy; test public/private boundaries and rollback.",
+        "evidence": "build,M04Build",
+        "remainingGap": "Build evidence retained; CI, deployment rollback, publication and owner release approvals outstanding.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-021",
@@ -356,7 +497,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Measure transition within 5–7 sec; skip immediately; simulate boot failure and JS-disabled view; useful content/error, never blank screen.",
+        "evidence": "M03,M05",
+        "remainingGap": "Simulated splash, skip and no-script behavior tested; actual timing and native failure accessibility outstanding.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-022",
@@ -368,7 +516,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Check known fixture results including zero denominator, date filters and selected vs completed; all three contexts preserve access.",
+        "evidence": "M05,M06",
+        "remainingGap": "Existing administrative metrics retained; complete context and date/denominator acceptance incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-023",
@@ -384,7 +539,14 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Checklist correction and removal controls use native browser prompt/confirmation; current plan revision protected. Native layout, touch and keyboard test runner prepared, actual tests blocked."
+      "m09Phase8Update": "Checklist correction and removal controls use native browser prompt/confirmation; current plan revision protected. Native layout, touch and keyboard test runner prepared, actual tests blocked.",
+      "m09Phase9": {
+        "criterion": "Execute UX01–15; desktop/iPad/mobile, card/table/map modes; actual usability and keyboard test, owner approves high-fidelity design.",
+        "evidence": "M06UI,M07UI",
+        "remainingGap": "Current form comparison and rejection paths tested in simulated interface; actual keyboard/device usability and owner approval outstanding.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-024",
@@ -396,7 +558,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Use synthetic two-zone plan; unsupported transfer stays unknown; changed revision flags impacted locations; user can manually find booth without fake route.",
+        "evidence": "no full evidence",
+        "remainingGap": "Rights-cleared multi-zone map and verified transfer/revision behavior unavailable.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-025",
@@ -420,7 +589,14 @@
       "m09Phase7Update": "Same-event general appointment constraint and invalid link rejection tested in memory; protected dataset hashes unchanged. Native transactions unverified.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Checklist correction/deletion audit revisions and stale edit rejection tested in controllers. No schema changes or source mutations."
+      "m09Phase8Update": "Checklist correction/deletion audit revisions and stale edit rejection tested in controllers. No schema changes or source mutations.",
+      "m09Phase9": {
+        "criterion": "Update dataset while private visits/notes exist; verify IDs, history and content unchanged; conflicting removals flagged; rollback test.",
+        "evidence": "M02,M04,M06",
+        "remainingGap": "Stale edit approval rejection and preservation of other records tested; full native dataset-update/rollback acceptance incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-026",
@@ -446,7 +622,14 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Native runner limits hosted origin to local HTTPS; observed external-request and page-error checks executable. Browser network/security acceptance unexecuted."
+      "m09Phase8Update": "Native runner limits hosted origin to local HTTPS; observed external-request and page-error checks executable. Browser network/security acceptance unexecuted.",
+      "m09Phase9": {
+        "criterion": "Inspect network logs, CSP, injection fixtures, formula-safe CSV, export filters and repository package; no private asset or secret in public build.",
+        "evidence": "build,M07,M02",
+        "remainingGap": "Static dependency/CSP checks and existing escape/export tests retained; real network, complete security and distribution audit outstanding.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-027",
@@ -462,7 +645,14 @@
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Runner covers six workspaces at 360/768/1440 px in RTL/LTR, control heights, keyboard focus and offline restart, but actual execution blocked; physical device, contrast and performance acceptance still open."
+      "m09Phase8Update": "Runner covers six workspaces at 360/768/1440 px in RTL/LTR, control heights, keyboard focus and offline restart, but actual execution blocked; physical device, contrast and performance acceptance still open.",
+      "m09Phase9": {
+        "criterion": "Benchmark on agreed devices with 10k/50k data, test reduced motion, keyboard/focus, 360px layout and contrast, actual iOS/Android offline.",
+        "evidence": "prior RC9 native attempt; M02",
+        "remainingGap": "Native test runner prepared in RC9, updated for RC10; physical-device, contrast, performance and keyboard acceptance outstanding.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-028",
@@ -492,7 +682,14 @@
       "m09Phase7Update": "269 checks passed after fixing out-of-scope selector helper in staging. All 34 requirements reviewed; none formally closed.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "275/275 consolidated controller/simulated interface/build/hosted checks passed. All 34 requirements retained and reviewed, none formally closed."
+      "m09Phase8Update": "275/275 consolidated controller/simulated interface/build/hosted checks passed. All 34 requirements retained and reviewed, none formally closed.",
+      "m09Phase9": {
+        "criterion": "Link all requirements to test evidence, assess critical/high defects and score thresholds, verify G01–G06 decisions; block release if any mandatory gate fails.",
+        "evidence": "all suites",
+        "remainingGap": "All 34 original criteria explicitly recorded below; mandatory gates and owner acceptance unmet.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-029",
@@ -516,7 +713,14 @@
       "m09Phase7Update": "No source changes or newly embedded directory records in hosted candidate. Redistribution permissions unresolved.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "No dataset/schema/master changes, verified protected Git blob hashes. Hosted source seed remains empty. Source redistribution not cleared."
+      "m09Phase8Update": "No dataset/schema/master changes, verified protected Git blob hashes. Hosted source seed remains empty. Source redistribution not cleared.",
+      "m09Phase9": {
+        "criterion": "Check source records and rights manifest; confirm no fabricated location, no unsupported TRL, unknown denominator N/A and field-level evidence.",
+        "evidence": "protected hash comparison; hosted",
+        "remainingGap": "32 protected Git blob hashes unchanged, empty hosted source seed verified; redistribution clearance unresolved.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-030",
@@ -538,7 +742,14 @@
       "m09Phase7Update": "Personal history search includes linked administrative appointment ID, title and date. Broader cross-entity search remains incomplete.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Planner linked-note count and meeting report scoped linked note content improve retrieval; broad cross-entity search remains partial."
+      "m09Phase8Update": "Planner linked-note count and meeting report scoped linked note content improve retrieval; broad cross-entity search remains partial.",
+      "m09Phase9": {
+        "criterion": "Index synthetic linked records; search across fields and verify correct filters, evidence links, historical records and no private leakage.",
+        "evidence": "M07,M07UI",
+        "remainingGap": "Existing history search and linked administrative retrieval retained; all cross-entity field/filter tests incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-031",
@@ -570,7 +781,14 @@
       "m09Phase7Update": "Explicit and opt-in debounced note recovery retain optional appointment ID; recover into new form, not silent record overwrite. Native durability and other forms not verified.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "Existing draft recovery preserved; native offline restart check prepared but unexecuted. Other unfinished forms still not automatically journaled."
+      "m09Phase8Update": "Existing draft recovery preserved; native offline restart check prepared but unexecuted. Other unfinished forms still not automatically journaled.",
+      "m09Phase9": {
+        "criterion": "Simulate denied storage, quota exceeded, interrupted save, stale cache; show accurate state, memory fallback and export, no false saved indicator.",
+        "evidence": "M04,M07UI",
+        "remainingGap": "Existing recovery and storage fault tests retained; native interrupted-session and other form recovery incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-032",
@@ -598,7 +816,14 @@
       "m09Phase7Update": "Optional private appointment field added to executable and JSON schemas; legacy snapshots pass; older readers may reject new fields.",
       "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
       "m09Phase8Evidence": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
-      "m09Phase8Update": "No schema or database version changes. Legacy data preserved; native migration unverified."
+      "m09Phase8Update": "No schema or database version changes. Legacy data preserved; native migration unverified.",
+      "m09Phase9": {
+        "criterion": "Static/code review for single authoritative functions; pure formula tests; dependency lock, schema migration, no duplicate overrides, build reproducibility.",
+        "evidence": "build,M02,M04Build",
+        "remainingGap": "Deterministic build and prior schema checks pass; complete dependency review, native migration and architecture acceptance incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-033",
@@ -612,7 +837,14 @@
       "phase3Evidence": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
       "phase3Update": "Portable retains approved identity and opening screen; real visual/print acceptance not run.",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Inspect splash, footer, report, README and distribution metadata; exact attribution/slogan; no unauthorised third-party marks.",
+        "evidence": "M03,M05,M07",
+        "remainingGap": "Existing attribution and slogan unchanged; distribution metadata and native visual/print acceptance incomplete.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     },
     {
       "requirement": "FR-034",
@@ -624,7 +856,14 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
-      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure."
+      "m09Phase8Review": "Reviewed against retained master specification and RC9 regression evidence; no formal acceptance closure.",
+      "m09Phase9": {
+        "criterion": "Test event dates vs visitor access, local time zone, unknown hours, conflicting access source; no routing outside verified/confirmed access assumptions.",
+        "evidence": "M02,M06,M07",
+        "remainingGap": "Staged event dates/time zone retained; visitor access windows and conflicting official access sources not verified.",
+        "decision": "NOT CLOSED",
+        "ownerApproval": "PENDING"
+      }
     }
   ],
   "evidenceMap": {
@@ -645,13 +884,14 @@
     "m09Phase5": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
     "m09Phase6": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
     "m09Phase7": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
-    "m09Phase8": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py"
+    "m09Phase8": "tests/m09-phase8-foundation-results.json; tests/m09-phase8-ui-regression-results.json; tests/m09-phase8-hosted-results.json; tests/m09-phase8-native-attempt.json; tests/run_m09_native.py",
+    "m09Phase9": "tests/m09-phase9-foundation-results.json; tests/m09-phase9-ui-regression-results.json; tests/m09-phase9-hosted-results.json; tests/m09-phase9-historical-results.json"
   },
   "release": "NO-GO",
   "browser": "NOT RUN: administrator navigation policy",
   "ownerGate": "PENDING",
   "previousTestedBase": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
-  "phase": "M09 Phase 8 — functional closure and reproducible acceptance testing",
+  "phase": "M09 Phase 9 — permitted administrative workflow completion and criterion-level audit",
   "phase2Checks": {
     "foundation": 33,
     "finalTargeted": 116,
@@ -805,6 +1045,23 @@
     "nativeStatus": "BLOCKED: browser policy rejected file and loopback navigation",
     "scope": "Executed controller, simulated DOM/timer and memory storage, generated-build and hosted candidate checks. Native runner syntax/CLI verified; synthetic local navigation probe blocked; full application native tests unexecuted.",
     "candidatePath": "review/v1-rc9/index.html",
+    "release": "NO-GO",
+    "liveVersion": "1.0.0-rc.1",
+    "protectedDataUnchanged": true,
+    "protectedFileCount": 32
+  },
+  "phase9": {
+    "testedBase": "0eb947f489d9a43ecec46b0ffa052a138b846c5c",
+    "passed": 282,
+    "failed": 0,
+    "controller": 185,
+    "interfaceBuild": 73,
+    "hosted": 24,
+    "historicalPassed": 47,
+    "historicalFailed": 0,
+    "nativeChecksPassed": 0,
+    "nativeStatus": "Not rerun; prior RC9 administrator policy block remains unresolved.",
+    "candidatePath": "review/v1-rc10/index.html",
     "release": "NO-GO",
     "liveVersion": "1.0.0-rc.1",
     "protectedDataUnchanged": true,

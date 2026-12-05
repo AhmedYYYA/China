@@ -21,6 +21,7 @@ function validateNoteRecovery(x,eventId){
  if(x.administrativeAppointmentId!==undefined&&x.administrativeAppointmentId!==null&&(typeof x.administrativeAppointmentId!=="string"||!/^ADM-[A-Za-z0-9_-]{1,90}$/.test(x.administrativeAppointmentId)))throw Error("invalid recovery appointment link");
  if(![x.title,x.summary,x.observation,x.purpose,x.administrativeOutcome,x.followUp].some(v=>v?.trim()))throw Error("unfinished note recovery is empty");return x;
 }
+function recoveryAppointmentAvailable(workspace,recovery){return !recovery.administrativeAppointmentId||workspace.records.appointments.some(a=>a.id===recovery.administrativeAppointmentId&&a.eventId===recovery.eventId&&a.participationId===null&&a.visitId===null&&a.locationId===null);}
 function inspectSnapshot(s){
  if(!s||!Number.isSafeInteger(s.revision)||s.revision<0)throw Error("invalid storage revision");
  if(s.publicPackage===null&&s.privateWorkspace===null&&s.publicBackup===null&&s.revision===0&&!s.privateRecovery&&!s.noteRecovery)return s;
@@ -77,8 +78,9 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
   recoveryInfo(){const p=checkpoint();return p?{revision:p.revision,recordCount:Object.values(p.workspace.records).reduce((n,x)=>n+x.length,0)}:null;},
   exportRecovery(){const p=checkpoint();if(!p)throw Error("no current recovery checkpoint");return JSON.stringify(p.workspace,null,2);},
   async undoPrivateReplacement(approved=false){const p=checkpoint();if(approved!==true||!p)throw Error("current checkpoint and explicit approval required");requirePackage(p.workspace,"private",active().publicPackage);return write({privateWorkspace:p.workspace});},
+  recoveryAppointmentAvailable(){const s=active();return !s.noteRecovery||recoveryAppointmentAvailable(s.privateWorkspace,s.noteRecovery);},
   noteRecoveryInfo(){return active().noteRecovery?COPY(active().noteRecovery):null;},
-  async saveNoteRecovery(form,approved=false){if(approved!==true)throw Error("explicit recovery copy approval required");const s=active(),p=validateNoteRecovery({eventId:s.publicPackage.eventId,savedAt:clock(),title:form.title,summary:form.summary,observation:form.observation,captureMode:form.captureMode,...Object.fromEntries(["purpose","administrativeOutcome","followUp","administrativeAppointmentId"].filter(k=>form[k]!==undefined).map(k=>[k,k==="administrativeAppointmentId"?(form[k]||null):form[k]]))},s.publicPackage.eventId);return write({noteRecovery:p});},
+  async saveNoteRecovery(form,approved=false){if(approved!==true)throw Error("explicit recovery copy approval required");const s=active(),p=validateNoteRecovery({eventId:s.publicPackage.eventId,savedAt:clock(),title:form.title,summary:form.summary,observation:form.observation,captureMode:form.captureMode,...Object.fromEntries(["purpose","administrativeOutcome","followUp","administrativeAppointmentId"].filter(k=>form[k]!==undefined).map(k=>[k,k==="administrativeAppointmentId"?(form[k]||null):form[k]]))},s.publicPackage.eventId);if(p.administrativeAppointmentId&&!recoveryAppointmentAvailable(s.privateWorkspace,p))throw Error("recovery appointment unavailable; choose an existing personal appointment or clear the link");return write({noteRecovery:p});},
   async discardNoteRecovery(approved=false){if(approved!==true||!active().noteRecovery)throw Error("current recovery copy and explicit approval required");return write({noteRecovery:null});},
   previewPrivate(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
    if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");

@@ -1,0 +1,70 @@
+{
+  "phase": 12,
+  "base": "bdcd97120fdb45261f376f8383e9e88202e2c6a8",
+  "scope": "Actual controller functions in V8 with source-free seed and memory adapter; static UI and build checks",
+  "checks": [
+    {
+      "name": "Baseline accepted invented recovery link",
+      "passed": true
+    },
+    {
+      "name": "Older orphaned recovery opens without blocking startup",
+      "passed": true
+    },
+    {
+      "name": "Legacy orphaned recovery persists across reload",
+      "passed": true
+    },
+    {
+      "name": "Detached recovery text can be saved as a new note while original retained",
+      "passed": true
+    },
+    {
+      "name": "Invented recovery link rejected atomically",
+      "passed": true
+    },
+    {
+      "name": "Existing personal appointment can be linked",
+      "passed": true
+    },
+    {
+      "name": "Workspace replacement safeguard retains current recovery and records",
+      "passed": true
+    },
+    {
+      "name": "Unlinked new recovery allowed",
+      "passed": true
+    },
+    {
+      "name": "UI warns and requires detachment confirmation (static)",
+      "passed": true
+    },
+    {
+      "name": "Integrated build parses and contains recovery guard",
+      "passed": true
+    },
+    {
+      "name": "Deterministic source-free build",
+      "passed": true
+    }
+  ],
+  "regression": {
+    "passed": 42,
+    "failed": 0
+  },
+  "initialTargeted": {
+    "passed": 8,
+    "failed": 2,
+    "reason": "Incorrect fixture expectation; existing restore safeguard blocks replacement while recovery exists"
+  },
+  "build": {
+    "portableCharacters": 193048,
+    "published": false
+  },
+  "acceptance": {
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0,
+    "release": "NO-GO"
+  }
+}

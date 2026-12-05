@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-05",
+  "candidate": "1.0.0-rc.10",
+  "verifiedCommit": "84beccc7a32a0852f6f38cec8efdcdc300858ac7",
+  "scope": "Independent Phase 9 verification of already committed implementation. No functional change, dataset redistribution, deployment or formal acceptance closure.",
+  "testExecution": {
+    "method": "Fetched exact committed applyAdministrativeCommand function, executed in V8 with JSON-copy adapter and synthetic personal administrative fixture; no actual public source records, browser or IndexedDB used.",
+    "checks": [
+      {
+        "name": "No explicit approval rejects and preserves state",
+        "passed": true
+      },
+      {
+        "name": "Stale revision rejects and preserves state",
+        "passed": true
+      },
+      {
+        "name": "Missing revision rejects",
+        "passed": true
+      },
+      {
+        "name": "Completed record rejects",
+        "passed": true
+      },
+      {
+        "name": "Overlapping pending record rejects",
+        "passed": true
+      },
+      {
+        "name": "Midnight overflow rejects",
+        "passed": true
+      },
+      {
+        "name": "Invalid date rejects",
+        "passed": true
+      },
+      {
+        "name": "Nonpersonal record rejects",
+        "passed": true
+      },
+      {
+        "name": "Valid approval creates revision without mutating original",
+        "passed": true
+      },
+      {
+        "name": "Repeated approval rejects after revision increments",
+        "passed": true
+      }
+    ],
+    "passed": 10,
+    "failed": 0
+  },
+  "priorArtifacts": {
+    "foundation": 97,
+    "uiRegression": 161,
+    "hosted": 24,
+    "currentTotal": 282,
+    "historical": 47,
+    "method": "Parsed committed artifacts and recounted PASS/passed values; not re-executed here."
+  },
+  "acceptance": {
+    "individualRowsVerified": 34,
+    "partial": 30,
+    "blocked": 4,
+    "missing": 0,
+    "closed": 0,
+    "blockedIds": [
+      "FR-005",
+      "FR-017",
+      "FR-024",
+      "FR-027"
+    ],
+    "ownerApproval": "PENDING"
+  },
+  "preservation": {
+    "base": "0eb947f489d9a43ecec46b0ffa052a138b846c5c",
+    "comparisonChangedFiles": 18,
+    "sourceDatasetPathsChanged": 0,
+    "mainObserved": "444bac0bca43173fefe199545185922151445db8"
+  },
+  "limitations": [
+    "Container git access failed DNS resolution; full checkout and local regression unavailable.",
+    "Native RC10 browser checks not executed; prior policy block remains unclosed.",
+    "Legacy direct-save API remains for compatibility; approval command does not establish universal enforcement.",
+    "Source redistribution rights and physical-device acceptance unresolved."
+  ],
+  "release": "NO-GO"
+}

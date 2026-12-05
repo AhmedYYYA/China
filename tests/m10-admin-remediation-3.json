@@ -1,0 +1,106 @@
+{
+  "base": "068a585cc911c94894b8a4c008a3b0e6e8c7dabb",
+  "scope": "Private backup replacement review and transaction protection; no public dataset changes",
+  "checks": [
+    {
+      "name": "Preview detects removals without exposing content",
+      "passed": true
+    },
+    {
+      "name": "Preview is read only",
+      "passed": true
+    },
+    {
+      "name": "Exact backup has zero record differences",
+      "passed": true
+    },
+    {
+      "name": "Property-order-only JSON differences ignored",
+      "passed": true
+    },
+    {
+      "name": "Same-count edited record detected",
+      "passed": true
+    },
+    {
+      "name": "Reordered existing records identified",
+      "passed": true
+    },
+    {
+      "name": "Malformed import rejected atomically",
+      "passed": true
+    },
+    {
+      "name": "Unapproved restore rejected",
+      "passed": true
+    },
+    {
+      "name": "Stale reviewed revision rejected atomically",
+      "passed": true
+    },
+    {
+      "name": "Fresh approved restore and recovery checkpoint",
+      "passed": true
+    },
+    {
+      "name": "Undo restores previous private workspace and preserves public package",
+      "passed": true
+    },
+    {
+      "name": "Unfinished recovery flagged and restore blocked",
+      "passed": true
+    },
+    {
+      "name": "Legacy restore invocation remains compatible",
+      "passed": true
+    },
+    {
+      "name": "Existing checkpoint is identified in subsequent review",
+      "passed": true
+    },
+    {
+      "name": "UI uses reviewed revision and explicit confirmation",
+      "passed": true
+    },
+    {
+      "name": "Integrated syntax and review guard",
+      "passed": true
+    },
+    {
+      "name": "Deterministic source-free build",
+      "passed": true
+    }
+  ],
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 46,
+    "failed": 0
+  },
+  "total": {
+    "passed": 105,
+    "failed": 0
+  },
+  "build": {
+    "characters": 205223,
+    "deterministic": true,
+    "generatedInMemory": true
+  },
+  "acceptance": {
+    "FR015": "Partial; private backup diff and reviewed revision protection only",
+    "FR018": "Partial; memory restore and undo verified",
+    "FR025": "Partial; private transaction protection verified; native and full public dataset acceptance open",
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0
+  },
+  "limitations": [
+    "Actual isolated JavaScript functions; memory storage; UI inspected statically",
+    "No native, full dataset or physical-device acceptance",
+    "Legacy restore without expectedRevision remains supported",
+    "Existing hosted RC10 unchanged",
+    "No deployment"
+  ]
+}

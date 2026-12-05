@@ -41,6 +41,28 @@ function searchDirectory(rows,query="",country="all"){
  const q=String(query).slice(0,500).trim().toLocaleLowerCase();
  return rows.filter(r=>(country==="all"||r.country===country)&&(!q||[r.id,r.name,r.country].some(v=>v.toLocaleLowerCase().includes(q))));
 }
+// Compare validated private JSON without exposing record contents in the review summary.
+function samePrivateJson(a,b){
+ if(a===b)return true;
+ if(!a||!b||typeof a!=="object"||typeof b!=="object"||Array.isArray(a)!==Array.isArray(b))return false;
+ if(Array.isArray(a))return a.length===b.length&&a.every((x,i)=>samePrivateJson(x,b[i]));
+ const keys=Object.keys(a);return keys.length===Object.keys(b).length&&keys.every(k=>Object.hasOwn(b,k)&&samePrivateJson(a[k],b[k]));
+}
+function summarizePrivateReplacement(current,incoming){
+ const collections={},totals={current:0,incoming:0,added:0,removed:0,changed:0,unchanged:0};
+ for(const key of Object.keys(current.records)){
+  const before=current.records[key],after=incoming.records[key],old=new Map(before.map(r=>[r.id,r])),next=new Map(after.map(r=>[r.id,r]));
+  const counts={current:before.length,incoming:after.length,added:0,removed:0,changed:0,unchanged:0};
+  for(const [id,r] of next){if(!old.has(id))counts.added++;else if(samePrivateJson(old.get(id),r))counts.unchanged++;else counts.changed++;}
+  for(const id of old.keys())if(!next.has(id))counts.removed++;
+  const orderChanged=!samePrivateJson(before.filter(r=>next.has(r.id)).map(r=>r.id),after.filter(r=>old.has(r.id)).map(r=>r.id));
+  collections[key]={...counts,orderChanged};
+  for(const k of Object.keys(totals))totals[k]+=counts[k];
+ }
+ const {records:ignoredCurrent,...currentMetadata}=current,{records:ignoredIncoming,...incomingMetadata}=incoming;
+ return {collections,totals,metadataChanged:!samePrivateJson(currentMetadata,incomingMetadata)};
+}
+
 function createFoundation(store,clock=()=>new Date().toISOString()){
  let state=null;
  const active=()=>{if(!state)throw Error("not initialized");return state;};
@@ -86,9 +108,10 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
    if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");
    if(p.records.settings.length!==1)throw Error("exactly one settings record required");
    return Object.fromEntries(Object.entries(p.records).map(([k,v])=>[k,v.length]));},
-  async restorePrivate(text,approved=false){
+  previewPrivateReplacement(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");if(p.records.settings.length!==1)throw Error("exactly one settings record required");return {expectedRevision:s.revision,unfinishedRecovery:!!s.noteRecovery,previousCheckpoint:!!checkpoint(),...summarizePrivateReplacement(s.privateWorkspace,p)};},
+  async restorePrivate(text,approved=false,expectedRevision=undefined){
    if(approved!==true)throw Error("restore requires explicit approval");
-   const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
+   const s=active();if(expectedRevision!==undefined&&expectedRevision!==s.revision)throw Error("workspace changed after review; review backup again");const p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
    if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");
    if(p.records.settings.length!==1)throw Error("exactly one settings record required");
    return replacePrivate(p);

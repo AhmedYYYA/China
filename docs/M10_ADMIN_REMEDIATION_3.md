@@ -1,0 +1,5 @@
+# M10 permitted remediation 3 — private backup review and transaction integrity
+
+Adds privacy-preserving aggregate and collection-level counts for validated private backup replacement, including added/removed/changed/unchanged, existing record order changes and metadata differences. No record contents exposed in the summary. UI confirms full replacement (not merge), displays checkpoint replacement warning, blocks pending unfinished recovery and passes the reviewed revision. Stale approvals fail without modifying storage. Legacy API retained. Public dataset update logic unchanged.
+
+17/17 targeted checks plus 88/88 existing regression checks passed in isolated JavaScript with memory storage. Deterministic integrated source-free build in memory. Regression script added but not run as complete Node entrypoint. UI inspected statically. FR-015, FR-018 and FR-025 remain partial; no native or full dataset acceptance. No application publication or deployment. Prior frozen IV&V baseline unchanged.

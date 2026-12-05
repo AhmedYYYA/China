@@ -3,7 +3,7 @@ import {migrateM01} from '../schemas/m02-contract.mjs';
 import {createMemoryStore} from '../src/services/storage.mjs';
 import {createFoundation} from '../src/core/foundation.mjs';
 import {M04_INPUTS} from '../src/core/build.mjs';
-import {localReportExport} from '../src/modules/administrative.mjs';
+import {localReportExport,reportExcerptExport} from '../src/modules/administrative.mjs';
 async function runM07(seed){
  const results=[];async function test(name,fn){try{if(await fn()!==true)throw Error("assertion false");results.push({name,passed:true});}catch(e){results.push({name,passed:false,error:e.message});}}
  const event=seed.records.exhibitions.find(x=>x.id===seed.eventId),day=event.startDate,clock=()=>day+"T10:00:00.000Z",store=createMemoryStore(),app=createFoundation(store,clock);await app.boot(seed);
@@ -37,6 +37,8 @@ async function runM07(seed){
  await test("Reference metadata can be reused without duplication",async()=>{await app.administrative({type:"saveNote",id:"ADM-REUSE",title:"Another administrative draft",captureMode:"quick",status:"draft"});const count=r().evidence.length;await k("reuseReference",{noteId:"ADM-REUSE",evidenceId:"KN-E1"});const n=r().visitRecords.find(x=>x.id==="ADM-REUSE"),e=r().evidence.find(x=>x.id==="KN-E1");return r().evidence.length===count&&n.evidenceIds.includes(e.id)&&e.linkedEntityIds.includes(n.id)&&await reject(()=>k("reuseReference",{noteId:n.id,evidenceId:e.id}));});
  await test("Reused reference and bidirectional links survive backup",async()=>{const other=createFoundation(createMemoryStore(),clock);await other.boot(seed);await other.restorePrivate(app.exportPrivate(),true);return JSON.stringify(other.snapshot().privateWorkspace)===JSON.stringify(app.snapshot().privateWorkspace);});
  await test("Long report sections split without dropping text or unlocking sources",async()=>{const summary="A".repeat(11999)+"B",observation="C".repeat(11999)+"D";await app.administrative({type:"saveNote",id:"ADM-LONG",title:"Long personal note",summary,observation,captureMode:"detailed",status:"complete"});await k("report",{id:"KN-LONG-REPORT",reportType:"final",title:"Long administrative report",language:"en"});const p=r().reports.find(x=>x.id==="KN-LONG-REPORT"),body=p.sections.filter(x=>x.title.startsWith("Personal notes")).map(x=>x.body).join("");return p.sections.every(x=>x.body.length<=12000)&&body.includes(summary+"\n"+observation)&&p.sections.at(-1).title==="Source references"&&await reject(()=>k("reportEdit",{id:p.id,index:p.sections.length-1,body:"remove"}));});
+ await test("Reviewed excerpt contains only explicit text and does not mutate report",()=>{const p=r().reports.find(x=>x.id==="KN-R-final"),before=JSON.stringify(p),j=JSON.parse(reportExcerptExport("Reviewed registration note",true));return j.text==="Reviewed registration note"&&!Object.hasOwn(j,"report")&&!Object.hasOwn(j,"sourceIds")&&!JSON.stringify(j).includes(p.id)&&JSON.stringify(p)===before;});
+ await test("Reviewed excerpt rejects blank, oversized and unconfirmed exports",()=>{const inputs=[["",true],["A".repeat(12001),true],["Example",false]];return inputs.every(([x,c])=>{try{reportExcerptExport(x,c);return false;}catch{return true;}});});
  app.close();return results;
 }
 const input=Object.fromEntries(M04_INPUTS.map(n=>[n,JSON.parse(readFileSync(new URL('../data/exhibitions/zhuhai-2026/'+n,import.meta.url),'utf8'))]));const checks=await runM07(migrateM01(input));for(const c of checks)console.log((c.passed?'PASS ':'FAIL ')+c.name+(c.error?' '+c.error:''));if(checks.some(c=>!c.passed))process.exitCode=1;

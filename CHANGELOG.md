@@ -64,3 +64,6 @@ Existing Phase 2 commit d3a3f4453f429c74b51fd1877e84d071ce7e05ca found at task s
 
 ## M08 Phase 3 — 0.4.4-knowledge
 Owner authorised private develop-only functional gap closure and portable candidate. Reusable reference metadata and long administrative report sections implemented, with source links retained. Generated actual single-file engineering candidate at review/m08-phase3/portable.html; 206/206 executed checks (146 controller, 60 UI/build) in memory/simulated document. No native browser or physical-device execution, no formal acceptance closure. No binary attachment, three additional report templates, full capture differentiation or other outstanding requirements waived. NO-GO production; no main/source-data changes or deployment. See docs/M08_PHASE3_REVIEW.md and updated acceptance register.
+
+## M09 increment 1 — 1.0.0-rc.2
+Implemented manual reviewed-excerpt export and protected section editing; 209/209 executed controller and simulated UI/build checks. Source package unchanged; publication rights unresolved. All 34 acceptance requirements remain open (29 partial, 4 blocked, 1 missing). Native browser/device tests not run. NO-GO final release. Develop only; main, gh-pages and Render unchanged. See docs/M09_ACCEPTANCE.md.

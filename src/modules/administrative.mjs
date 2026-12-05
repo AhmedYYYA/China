@@ -85,6 +85,11 @@ function reportCsv(p){
  return "\uFEFF"+rows.map(r=>r.map(cell).join(",")).join("\r\n")+"\r\n";
 }
 function reportMetadataExport(p){return JSON.stringify({type:"private-report-metadata-only",warning:"No report title, free text, personal records, source identifiers or author details included. Metadata may still be private; review before sharing.",report:{reportType:ADMIN_REPORT_TYPES.includes(p.reportType)?p.reportType:"other",status:["draft","approved"].includes(p.status)?p.status:"unknown",generatedAt:p.generatedAt,snapshotRevision:p.snapshotRevision,sectionCount:p.sections.length}},null,2);}
+// Deliberately accepts only user-reviewed text, never the underlying report object.
+function reportExcerptExport(text,confirmed=false){
+ if(confirmed!==true||typeof text!=="string"||!text.trim()||text.length>12000)throw Error("A nonempty, explicitly reviewed excerpt of at most 12000 characters is required");
+ return JSON.stringify({type:"manually-reviewed-administrative-excerpt",warning:"User-selected text only; no automatic redaction or verification. Review permissions and confidentiality before sharing.",text},null,2);
+}
 function localReportExport(p){return JSON.stringify({type:"private-administrative-report",warning:"Private report; personal statements unverified; approval is not publication or fact verification.",report:p},null,2);}
 
 
@@ -108,4 +113,4 @@ function searchPersonalHistory(records,publicRecords,filters={}){
  }).slice().sort((a,b)=>b.recordedAt.localeCompare(a.recordedAt)||a.id.localeCompare(b.id));
 }
 
-export {searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};
+export {reportExcerptExport,searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};

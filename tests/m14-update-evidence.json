@@ -1,0 +1,98 @@
+{
+  "baseline": "075d878de7eaece2e64e1e8c5998061529f73eb2",
+  "date": "2026-12-05",
+  "source": "src/core/build-apple.mjs",
+  "simulation": {
+    "passed": 17,
+    "total": 17,
+    "checks": [
+      {
+        "name": "old build complete",
+        "status": "PASS"
+      },
+      {
+        "name": "old nine assets",
+        "status": "PASS"
+      },
+      {
+        "name": "old build response",
+        "status": "PASS"
+      },
+      {
+        "name": "failed candidate rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "failed candidate cache removed",
+        "status": "PASS"
+      },
+      {
+        "name": "old cache intact after failure",
+        "status": "PASS"
+      },
+      {
+        "name": "new build complete",
+        "status": "PASS"
+      },
+      {
+        "name": "install does not activate or claim",
+        "status": "PASS"
+      },
+      {
+        "name": "old worker retains own build",
+        "status": "PASS"
+      },
+      {
+        "name": "new worker claims at activation",
+        "status": "PASS"
+      },
+      {
+        "name": "new worker serves own build",
+        "status": "PASS"
+      },
+      {
+        "name": "activation does not delete old cache",
+        "status": "PASS"
+      },
+      {
+        "name": "missing new asset reported",
+        "status": "PASS"
+      },
+      {
+        "name": "missing new asset fails without old fallback",
+        "status": "PASS"
+      },
+      {
+        "name": "old asset not modified",
+        "status": "PASS"
+      },
+      {
+        "name": "external request not intercepted",
+        "status": "PASS"
+      },
+      {
+        "name": "unknown asset not intercepted",
+        "status": "PASS"
+      }
+    ],
+    "environment": "V8 actual generated worker with stub base renderer, simulated URL, cache, request, response and lifecycle events",
+    "limitations": "No native browser, actual fetched assets, IndexedDB migration, real update activation or OS lifecycle. New Node test file not yet executed."
+  },
+  "physical": {
+    "backupRestore": "PENDING",
+    "interruptedDraftRecovery": "PENDING",
+    "updateRetention": "PENDING"
+  },
+  "previousM13Checklist": "Not submitted; next instruction does not imply test pass.",
+  "risks": [
+    "Old caches intentionally retained; repeated updates may increase storage usage.",
+    "Physical update requires separately verified source-free build on the same authorized origin; current review server pins the existing portable hash."
+  ],
+  "originalAcceptance": {
+    "partial": 32,
+    "blocked": 2,
+    "closed": 0
+  },
+  "release": "NO-GO",
+  "deployment": false
+}

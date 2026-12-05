@@ -1,0 +1,141 @@
+{
+  "milestone": "M10 IV&V entry",
+  "frozenApplicationCommit": "8f524ce2cf304a0910dd33e10a95ef36429687a0",
+  "mainAtEntry": "444bac0bca43173fefe199545185922151445db8",
+  "baselineManifest": [
+    {
+      "path": "schemas/m02-contract.mjs",
+      "gitBlobSha": "b72c6a8073c5a92cc74452da6e02c2ea0c0fb59b"
+    },
+    {
+      "path": "src/services/storage.mjs",
+      "gitBlobSha": "369abd83a86e597fd6b21589077dc2076a588cdb"
+    },
+    {
+      "path": "src/modules/administrative.mjs",
+      "gitBlobSha": "43cd2eda8b4b1ff6e41d11b83dc2f1037ee0f36d"
+    },
+    {
+      "path": "src/core/foundation.mjs",
+      "gitBlobSha": "b1423c172394d96058b41f20285c9eb26a8e29cd"
+    },
+    {
+      "path": "src/modules/exhibition.mjs",
+      "gitBlobSha": "35df9c71a4ff2641dade48717261eb1e6ae3bc0d"
+    },
+    {
+      "path": "src/components/workspaces.mjs",
+      "gitBlobSha": "84ef9a301d4eaa1d45a9d5dc35d9b58e231a8027"
+    },
+    {
+      "path": "src/core/build.mjs",
+      "gitBlobSha": "f693b6be126103840a9632a1d9da68bc7b428b3a"
+    },
+    {
+      "path": "src/core/build-m05.mjs",
+      "gitBlobSha": "1134eeaf8d34cd51340414f1f7e5a624a21b8f3c"
+    },
+    {
+      "path": "src/styles/workspaces.css",
+      "gitBlobSha": "c4481a046cbdd3de22f2b323cc1d6e9ed1f5285a"
+    },
+    {
+      "path": "review/v1-rc10/index.html",
+      "gitBlobSha": "a6c772ce10b0de49e5a5b4a6a8d4abc840f3d528"
+    },
+    {
+      "path": "tests/run-m06.mjs",
+      "gitBlobSha": "cc27d2d9b055b04776d8c1603f1513719236852c"
+    },
+    {
+      "path": "tests/run-m07.mjs",
+      "gitBlobSha": "e4181df26cf9d110ef557f340c0d51625eb41b39"
+    },
+    {
+      "path": "tests/run-m09-phase14-local.mjs",
+      "gitBlobSha": "7edc022c60d533733cadfe7c4c1c2cd06339c10a"
+    },
+    {
+      "path": "tests/fixtures/phase14-admin.mjs",
+      "gitBlobSha": "a375384864a5909a9c6f570f5b46921ffcc4367b"
+    },
+    {
+      "path": "tests/run_m09_native.py",
+      "gitBlobSha": "a4472cf723d7a0b4a5cdeddd60326794381da838"
+    },
+    {
+      "path": "tests/m09-phase14-acceptance.json",
+      "gitBlobSha": "6836d37b4847fee5cfbbe652af10c8f05ba3ef46"
+    },
+    {
+      "path": "tests/m09-phase14-results.json",
+      "gitBlobSha": "8beec0bb359b6d520c53113ea5d48dbafb687819"
+    }
+  ],
+  "environmentProbe": {
+    "node": "22.16.0",
+    "playwright": "installed",
+    "chromium": "144.0.7559.96",
+    "browserLaunch": "PASS",
+    "fileNavigation": {
+      "status": "BLOCKED",
+      "detail": "net::ERR_BLOCKED_BY_ADMINISTRATOR"
+    },
+    "loopbackHttpNavigation": {
+      "status": "BLOCKED",
+      "detail": "net::ERR_BLOCKED_BY_ADMINISTRATOR"
+    },
+    "gitCheckout": {
+      "status": "BLOCKED",
+      "detail": "Could not resolve host: github.com"
+    },
+    "scope": "Generic local QA probe only, not application native execution. No policy bypass."
+  },
+  "staticReview": {
+    "passed": 7,
+    "failed": 0,
+    "checks": [
+      "Frozen Git object manifest populated",
+      "Source-free tracked seed contains no source rows, companies, or maps",
+      "Reusable M06 and M07 exports present",
+      "Phase 14 runner consumes synthetic fixture for M07 but original preview seed for build",
+      "Native runner records portable SHA256",
+      "Native runner and source status version match",
+      "34 unique unresolved acceptance rows"
+    ],
+    "criteriaComparison": {
+      "matched": 34,
+      "total": 34,
+      "statusesUnchanged": true,
+      "ownerApprovalPending": true
+    }
+  },
+  "priorEngineeringEvidence": {
+    "passed": 103,
+    "failed": 0,
+    "rerunInM10": false,
+    "scope": "Phase 14 isolated V8 execution, not complete Node or native application test"
+  },
+  "applicationNativeTests": {
+    "executed": 0,
+    "status": "BLOCKED"
+  },
+  "physicalDeviceTests": {
+    "executed": 0,
+    "status": "NOT RUN"
+  },
+  "acceptance": {
+    "total": 34,
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0,
+    "release": "NO-GO",
+    "ownerApproval": "PENDING"
+  },
+  "releasePermissions": {
+    "sourceRedistribution": "NOT VERIFIED",
+    "ownerApproval": "PENDING",
+    "deployment": "NOT AUTHORIZED"
+  },
+  "disposition": "IV&V entry recorded; independent reviewer and authorized test environment required; NO-GO"
+}

@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 import {readFileSync} from 'node:fs';
 import {migrateM01,attachmentHex,attachmentSha256,validateAttachmentRecord} from '../schemas/m02-contract.mjs';
 import {createMemoryStore} from '../src/services/storage.mjs';
@@ -58,4 +59,8 @@ async function runM07(seed){
  await test("Meeting report contains linked administrative note but excludes unrelated notes",async()=>{await k("report",{id:"KN-RC9-MEETING",title:"Meeting records",reportType:"meeting",language:"en"});const p=r().reports.find(x=>x.id==="KN-RC9-MEETING"),section=p.sections.find(x=>x.title==="Personal notes — unverified");return !!section&&section.body.includes("ADM-RC8-N")&&section.body.includes("ADM-RC8-AP")&&!section.body.includes("ADM-RC7-REPORT");});
  app.close();return results;
 }
+export {runM07};
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+
 const input=Object.fromEntries(M04_INPUTS.map(n=>[n,JSON.parse(readFileSync(new URL('../data/exhibitions/zhuhai-2026/'+n,import.meta.url),'utf8'))]));const checks=await runM07(migrateM01(input));for(const c of checks)console.log((c.passed?'PASS ':'FAIL ')+c.name+(c.error?' '+c.error:''));if(checks.some(c=>!c.passed))process.exitCode=1;
+}

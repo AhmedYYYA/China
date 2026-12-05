@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 import {readFileSync} from 'node:fs';
 import {migrateM01,validatePackage} from '../schemas/m02-contract.mjs';
 import {createMemoryStore} from '../src/services/storage.mjs';
@@ -59,4 +60,8 @@ async function runM06(seed){
  return results;
 }
 
+export {runM06};
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+
 const input=Object.fromEntries(M04_INPUTS.map(n=>[n,JSON.parse(readFileSync(new URL('../data/exhibitions/zhuhai-2026/'+n,import.meta.url),'utf8'))]));const checks=await runM06(migrateM01(input));for(const c of checks)console.log((c.passed?'PASS ':'FAIL ')+c.name+(c.error?' '+c.error:''));if(checks.some(c=>!c.passed))process.exitCode=1;
+}

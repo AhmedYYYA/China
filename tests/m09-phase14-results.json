@@ -1,0 +1,99 @@
+{
+  "phase": 14,
+  "base": "b94e0880cde55ff693e72dee837cafad9acafcab",
+  "scope": "Actual extracted current modules and M06/M07 functions in V8; source-free and schema-valid fictitious stationery fixture, memory storage; static UI and build checks",
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 46,
+    "failed": 0,
+    "fixture": "Fictional stationery example only; not real source validation"
+  },
+  "targeted": {
+    "passed": 15,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "Current appointment status changes with revision",
+        "passed": true
+      },
+      {
+        "name": "Stale appointment status update is rejected atomically",
+        "passed": true
+      },
+      {
+        "name": "Current checklist command explicitly sets completion",
+        "passed": true
+      },
+      {
+        "name": "Duplicate checklist completion rejects without reversing status",
+        "passed": true
+      },
+      {
+        "name": "Unchanged explicit completion rejects without writing",
+        "passed": true
+      },
+      {
+        "name": "Nonboolean explicit status rejects",
+        "passed": true
+      },
+      {
+        "name": "Fresh explicit reopen succeeds",
+        "passed": true
+      },
+      {
+        "name": "Legacy toggle remains compatible",
+        "passed": true
+      },
+      {
+        "name": "Input package unchanged",
+        "passed": true
+      },
+      {
+        "name": "Synthetic test fixture validates",
+        "passed": true
+      },
+      {
+        "name": "Source-free build excludes synthetic supplier and records",
+        "passed": true
+      },
+      {
+        "name": "Deterministic build",
+        "passed": true
+      },
+      {
+        "name": "Prior correction guards and new status guards bundled",
+        "passed": true
+      },
+      {
+        "name": "UI status commands carry revision and explicit completion",
+        "passed": true
+      },
+      {
+        "name": "Web bundle syntax",
+        "passed": true
+      }
+    ]
+  },
+  "total": {
+    "passed": 103,
+    "failed": 0
+  },
+  "build": {
+    "portableCharacters": 194878,
+    "deterministic": true,
+    "syntax": true,
+    "sourceRows": 0,
+    "syntheticFixtureExcluded": true,
+    "published": false
+  },
+  "limitations": [
+    "No native browser or IndexedDB execution",
+    "No full staged-dataset regression",
+    "Node runner assembled from executed isolated functions, not executed as a Node module",
+    "Tracked RC10 unchanged",
+    "Legacy commands without revision remain compatible; no universal guard claim"
+  ]
+}

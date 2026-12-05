@@ -1,0 +1,7 @@
+# M09 Phase 14 — final permitted local engineering baseline
+
+Base b94e0880cde55ff693e72dee837cafad9acafcab. Develop only. Personal administrative status commands now accept expected revisions; checklist UI sends explicit completion state rather than blind toggles. Stale or duplicate supplied status changes reject atomically. Legacy commands without guards remain compatible. No scheduling, operational or source association expansion.
+
+Resolved Phase 13 fixture limitation: isolated, schema-valid fictional stationery example, never used in build. Executed actual extracted M06 (42/42), M07 (46/46), and 15 targeted checks in V8, 103/103 total. No real source-dependent acceptance claim. Deterministic source-free portable build generated in memory (194878 characters), seven web components, syntax checked; previous corrections included. No tracked RC10 artifact rebuild. New test runner imports reusable existing suites without changing their direct invocation input; complete Node entrypoint not run in this environment. UI wiring inspected statically. No native IndexedDB, physical devices, full staged dataset or complete acceptance.
+
+Reproduce: node tests/run-m09-phase14-local.mjs [outside-repo/new.html]. Optional output is a new private local file only. No fixture in output. Individual reassessment in tests/m09-phase14-acceptance.json: 30 partial, 4 blocked, 0 closed. No approved requirements, design or dataset changes; redistribution and owner approvals remain open. No deployment. Production NO-GO.

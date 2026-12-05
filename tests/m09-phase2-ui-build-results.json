@@ -1,0 +1,264 @@
+{
+  "testedBase": "e812307e3f7eb50d3f8181edac495ff63d749bda",
+  "version": "1.0.0-rc.3",
+  "execution": "V8 simulated document and memory storage; generated builds not published; no native browser",
+  "suites": {
+    "M05": [
+      {
+        "name": "Integrated startup validates actual data",
+        "passed": true
+      },
+      {
+        "name": "Memory fallback clearly visible",
+        "passed": true
+      },
+      {
+        "name": "Opening screen appears only after boot",
+        "passed": true
+      },
+      {
+        "name": "Six-second timer and skip",
+        "passed": true
+      },
+      {
+        "name": "Actual source row conservation",
+        "passed": true
+      },
+      {
+        "name": "All six workspace renderers",
+        "passed": true
+      },
+      {
+        "name": "All six mobile navigation entries",
+        "passed": true
+      },
+      {
+        "name": "General directory search via global form",
+        "passed": true
+      },
+      {
+        "name": "Country filter and empty state",
+        "passed": true
+      },
+      {
+        "name": "Card and table views",
+        "passed": true
+      },
+      {
+        "name": "Pagination bounds",
+        "passed": true
+      },
+      {
+        "name": "Source profile provenance",
+        "passed": true
+      },
+      {
+        "name": "Profile location remains under review",
+        "passed": true
+      },
+      {
+        "name": "Language persists through foundation transaction",
+        "passed": true
+      },
+      {
+        "name": "Context preference persists without hiding workspaces",
+        "passed": true
+      },
+      {
+        "name": "Governance shows real issues and unknown official total",
+        "passed": true
+      },
+      {
+        "name": "Invalid local backup rejected without mutation",
+        "passed": true
+      },
+      {
+        "name": "Valid private restore uses controller",
+        "passed": true
+      },
+      {
+        "name": "Public update retains private preferences and rollback",
+        "passed": true
+      },
+      {
+        "name": "No source association promoted by UI",
+        "passed": true
+      },
+      {
+        "name": "Both editions generated and same bundle",
+        "passed": true
+      },
+      {
+        "name": "Generated code parses",
+        "passed": true
+      },
+      {
+        "name": "Portable no remote runtime dependency",
+        "passed": true
+      },
+      {
+        "name": "Generated seed conserved exactly",
+        "passed": true
+      },
+      {
+        "name": "Build retains approved identity and fallback",
+        "passed": true
+      }
+    ],
+    "M06UI": [
+      {
+        "name": "Both editions compile with administrative module",
+        "passed": true
+      },
+      {
+        "name": "Portable has no external runtime dependencies",
+        "passed": true
+      },
+      {
+        "name": "Actual staged source package preserved in both editions",
+        "passed": true
+      },
+      {
+        "name": "Planner and note forms render",
+        "passed": true
+      },
+      {
+        "name": "All six workspaces remain accessible",
+        "passed": true
+      },
+      {
+        "name": "Unsaved note survives navigation and explicit save",
+        "passed": true
+      },
+      {
+        "name": "Draft revision and completion through UI",
+        "passed": true
+      },
+      {
+        "name": "Language change and directory retained",
+        "passed": true
+      },
+      {
+        "name": "Unsaved note not overwritten when confirmation declined",
+        "passed": true
+      },
+      {
+        "name": "Saved draft is normalised and remains editable",
+        "passed": true
+      },
+      {
+        "name": "Declined switch to another draft preserves unsaved text",
+        "passed": true
+      }
+    ],
+    "M07UI": [
+      {
+        "name": "Six knowledge tabs and original capture form render",
+        "passed": true
+      },
+      {
+        "name": "Create local draft from existing capture workflow",
+        "passed": true
+      },
+      {
+        "name": "Question input survives tab switch and saves",
+        "passed": true
+      },
+      {
+        "name": "Independent answer saves with source",
+        "passed": true
+      },
+      {
+        "name": "Reference links to draft note",
+        "passed": true
+      },
+      {
+        "name": "Gap and linked follow-up creation",
+        "passed": true
+      },
+      {
+        "name": "History search shows escaped note and excludes nonmatching query",
+        "passed": true
+      },
+      {
+        "name": "History status, source and date filters combine without modifying notes",
+        "passed": true
+      },
+      {
+        "name": "Generate and edit saved report",
+        "passed": true
+      },
+      {
+        "name": "Dirty report blocks export and print until saved or explicitly discarded",
+        "passed": true
+      },
+      {
+        "name": "Report view uses CSP-compatible classes, not inline style attributes",
+        "passed": true
+      },
+      {
+        "name": "Declined approval leaves report draft",
+        "passed": true
+      },
+      {
+        "name": "Approved local report and explicit export",
+        "passed": true
+      },
+      {
+        "name": "Manual excerpt review and local export omit original report metadata",
+        "passed": true
+      },
+      {
+        "name": "Print contains selected report only",
+        "passed": true
+      },
+      {
+        "name": "Private CSV protects formulas and metadata-only export omits title and text",
+        "passed": true
+      },
+      {
+        "name": "Reload declined preserves unsaved note",
+        "passed": true
+      },
+      {
+        "name": "Reset with wrong backup is rejected; matching backup requires confirmation and restores cleanly",
+        "passed": true
+      },
+      {
+        "name": "Existing reference can be reused from the bilingual interface",
+        "passed": true
+      },
+      {
+        "name": "Attach, reuse and download a private file through interface",
+        "passed": true
+      },
+      {
+        "name": "Language toggle and all six workspaces retained",
+        "passed": true
+      }
+    ],
+    "build": [
+      {
+        "name": "Shared compiled JS",
+        "passed": true
+      },
+      {
+        "name": "No external executable resources",
+        "passed": true
+      },
+      {
+        "name": "Source fixture conserved",
+        "passed": true
+      },
+      {
+        "name": "Deterministic build",
+        "passed": true
+      },
+      {
+        "name": "Private records and asset bytes not embedded",
+        "passed": true
+      }
+    ]
+  },
+  "portableCharacters": 1182904
+}

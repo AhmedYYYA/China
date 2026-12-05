@@ -68,3 +68,6 @@ Owner authorised private develop-only functional gap closure and portable candid
 
 ## M09 increment 1 — 1.0.0-rc.2
 Implemented manual reviewed-excerpt export and protected section editing; 209/209 executed controller and simulated UI/build checks. Source package unchanged; publication rights unresolved. All 34 acceptance requirements remain open (29 partial, 4 blocked, 1 missing). Native browser/device tests not run. NO-GO final release. Develop only; main, gh-pages and Render unchanged. See docs/M09_ACCEPTANCE.md.
+
+## M09 Phase 2 — 1.0.0-rc.3
+Private PDF/PNG/JPEG attachments, byte validation, reuse, local download and backup/restore implemented; manual excerpt export and prior hosted local import/resume integrated. 232/232 executed controller, simulated UI/build and hosted checks. No new source data or private files embedded. 34 acceptance requirements retained, 29 partial, 4 blocked, 1 missing, 0 closed. Native browser/device/offline and full acceptance outstanding. Develop only; main, gh-pages and Render unchanged. See docs/M09_PHASE2_FUNCTIONAL.md.

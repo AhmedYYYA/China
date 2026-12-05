@@ -1178,14 +1178,16 @@
                 ]
               },
               "mime": {
-                "type": "string",
-                "minLength": 1,
-                "maxLength": 100
+                "enum": [
+                  "application/pdf",
+                  "image/png",
+                  "image/jpeg"
+                ]
               },
               "byteLength": {
                 "type": "integer",
-                "minimum": 0,
-                "maximum": 1000000000
+                "minimum": 1,
+                "maximum": 2097152
               },
               "sha256": {
                 "type": "string",
@@ -1205,6 +1207,16 @@
               },
               "storageScope": {
                 "const": "private"
+              },
+              "dataChunks": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 2,
+                  "maxLength": 8192,
+                  "pattern": "^[0-9a-f]+$"
+                },
+                "maxItems": 512
               }
             },
             "required": [
@@ -1214,9 +1226,11 @@
               "updatedAt",
               "mime",
               "byteLength",
+              "sha256",
               "originalFilename",
               "rightsStatus",
-              "storageScope"
+              "storageScope",
+              "dataChunks"
             ],
             "additionalProperties": false
           },

@@ -6,8 +6,7 @@ const FOUNDATION_VERSION="0.1.3-foundation";
 function requirePackage(p,type,context=null){
  if(!p||p.packageType!==type)throw Error("incorrect package scope");
  const v=validatePackage(p,context);if(!v.ok)throw Error(v.errors.slice(0,8).join("; "));
- const assets=type==="public"?p.records.publicAssets:p.records.assets;
- if(assets.length||p.manifest.assetIds.length)throw Error("binary assets are not supported in this foundation; preserve original package");
+ if(type==="public"&&(p.records.publicAssets.length||p.manifest.assetIds.length))throw Error("public binary assets are not supported; preserve original package");
  return p;
 }
 function newWorkspace(pub,now){

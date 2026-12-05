@@ -1,0 +1,71 @@
+{
+  "testedBase": "e812307e3f7eb50d3f8181edac495ff63d749bda",
+  "version": "1.0.0-rc.3",
+  "execution": "V8 simulated hosted UI/memory adapter, static worker syntax; not deployed and not native browser",
+  "checks": [
+    {
+      "name": "Only empty public preview dataset embedded",
+      "passed": true
+    },
+    {
+      "name": "CSP network blocked and worker permitted",
+      "passed": true
+    },
+    {
+      "name": "Public preview boots with zero directory records",
+      "passed": true
+    },
+    {
+      "name": "Hosted local dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "Hosted local directory renders",
+      "passed": true
+    },
+    {
+      "name": "Hosted local library renders",
+      "passed": true
+    },
+    {
+      "name": "Hosted local explorer renders",
+      "passed": true
+    },
+    {
+      "name": "Hosted local planner renders",
+      "passed": true
+    },
+    {
+      "name": "Hosted local knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "Hosted local governance renders",
+      "passed": true
+    },
+    {
+      "name": "Full local staged source rows preserved",
+      "passed": true
+    },
+    {
+      "name": "Hosted attachment creates private bytes",
+      "passed": true
+    },
+    {
+      "name": "Hosted attachment download bytes retained",
+      "passed": true
+    },
+    {
+      "name": "Hosted backup and saved-workspace read preserve attachments",
+      "passed": true
+    },
+    {
+      "name": "Public export excludes private attachments",
+      "passed": true
+    },
+    {
+      "name": "Scoped worker version updated",
+      "passed": true
+    }
+  ]
+}

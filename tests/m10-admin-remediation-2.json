@@ -1,0 +1,97 @@
+{
+  "base": "8eca73a5e3d773e110c12a344808265aceffd1a5",
+  "scope": "Generic personal administrative corrections only; source claim correction not implemented",
+  "checks": [
+    {
+      "name": "Unapproved correction rejected atomically",
+      "passed": true
+    },
+    {
+      "name": "Missing correction rationale rejected",
+      "passed": true
+    },
+    {
+      "name": "Invalid due date rejected",
+      "passed": true
+    },
+    {
+      "name": "Gap corrected with revision and reason",
+      "passed": true
+    },
+    {
+      "name": "Stale gap correction rejected",
+      "passed": true
+    },
+    {
+      "name": "Unchanged gap correction rejected",
+      "passed": true
+    },
+    {
+      "name": "Follow-up cannot change linked gap",
+      "passed": true
+    },
+    {
+      "name": "Follow-up corrected with link intact and audit",
+      "passed": true
+    },
+    {
+      "name": "Stale follow-up correction rejected",
+      "passed": true
+    },
+    {
+      "name": "Closed gap locked",
+      "passed": true
+    },
+    {
+      "name": "Cancelled follow-up locked",
+      "passed": true
+    },
+    {
+      "name": "Source-free seed preserved",
+      "passed": true
+    },
+    {
+      "name": "UI correction selection, approval and revision wired statically",
+      "passed": true
+    },
+    {
+      "name": "Integrated bundle parses and includes corrections",
+      "passed": true
+    },
+    {
+      "name": "Deterministic source-free build",
+      "passed": true
+    }
+  ],
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 46,
+    "failed": 0
+  },
+  "total": {
+    "passed": 103,
+    "failed": 0
+  },
+  "build": {
+    "characters": 201822,
+    "deterministic": true,
+    "generatedInMemory": true
+  },
+  "acceptance": {
+    "FR012": "Partial; private administrative correction rationale and revisions only",
+    "FR013": "Partial; local correction and filters, cross-event and native acceptance open",
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0
+  },
+  "limitations": [
+    "Actual isolated JavaScript functions, simulated memory store; static UI inspection only",
+    "No full native or staged dataset regression",
+    "No independent reviewer approval",
+    "Existing hosted RC10 not rebuilt",
+    "No deployment"
+  ]
+}

@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {applyKnowledgeCommand as apply} from '../src/modules/administrative.mjs';
+const now='2026-12-05T06:31:00Z',pub={eventId:'TEST',records:{exhibitions:[{id:'TEST'}]}};
+const initial={records:{gaps:[],followUps:[],workspaceRevisions:[]}};
+const run=(w,type,x)=>apply(w,pub,{type,...x},now,1);
+let w=run(initial,'gap',{id:'KN-G',subject:'Receipt',priority:'medium'});
+w=run(w,'followUp',{id:'KN-F',gapId:'KN-G',action:'File receipt'});
+const g={id:'KN-G',subject:'Corrected receipt',priority:'low',correctionReason:'Typing error',expectedRevision:1,confirmed:true};
+assert.throws(()=>run(w,'gapEdit',{...g,confirmed:false}),/approval/);
+assert.throws(()=>run(w,'gapEdit',{...g,correctionReason:' '}),/invalid text/);
+w=run(w,'gapEdit',g);assert.equal(w.records.gaps[0].revision,2);
+assert.throws(()=>run(w,'gapEdit',g),/revision/);
+const f={id:'KN-F',action:'File corrected receipt',gapId:'KN-G',correctionReason:'Clarified wording',expectedRevision:1,confirmed:true};
+assert.throws(()=>run(w,'followEdit',{...f,gapId:''}),/locked/);
+w=run(w,'followEdit',f);assert.equal(w.records.followUps[0].gapId,'KN-G');
+assert.equal(w.records.followUps[0].revision,2);assert.ok(w.records.workspaceRevisions.some(x=>x.reason.includes('Clarified wording')));
+console.log('PASS: personal administrative corrections');

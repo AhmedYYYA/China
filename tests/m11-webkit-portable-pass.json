@@ -1,0 +1,59 @@
+{
+  "source": "User-provided MacBook Terminal output; not independently reproduced by assistant",
+  "applicationSourceCommit": "537f60a9c2e3999d7ddc548e1b21e995bed9cd17",
+  "candidateCheckout": "a607972754876c500bf86fafdf0ba2766d4dcab0",
+  "diagnosticCommit": "8308f1055612bb364f271d33db708f8dea231cc5",
+  "portableSha256": "59b69e0816c319f5fa0c8bd2bac0204e8389b199798bdb0b906836f843ffa950",
+  "engine": "webkit",
+  "targetMode": "portable",
+  "keyboardMode": "tab",
+  "checks": [
+    {
+      "name": "Native startup and opening-screen keyboard skip",
+      "status": "PASS"
+    },
+    {
+      "name": "Keyboard-only navigation to planner and focus restoration",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation group Home/End/arrow keys and activation",
+      "status": "PASS"
+    },
+    {
+      "name": "Native IndexedDB note save",
+      "status": "PASS"
+    },
+    {
+      "name": "Responsive widths, touch target heights and RTL/LTR",
+      "status": "PASS"
+    },
+    {
+      "name": "Offline cold reopen",
+      "status": "PASS"
+    },
+    {
+      "name": "IndexedDB persists saved note across browser restart offline",
+      "status": "PASS"
+    },
+    {
+      "name": "No observed external HTTP requests or page exceptions",
+      "status": "PASS"
+    }
+  ],
+  "previousFailure": "Tab traversal failure not reproduced; test setup changed to establish dashboard view before focus traversal; root cause not isolated",
+  "engineering": {
+    "sixTopLevelSuites": "PASS",
+    "exitCode": 0
+  },
+  "limitations": [
+    "Synthetic administrative fixture only",
+    "Playwright WebKit, not actual Safari application or installed PWA",
+    "Simulated offline network state, not physical airplane mode",
+    "No iPhone or iPad test, screen reader, contrast, full dataset, source rights or formal acceptance",
+    "OS/browser version not included in supplied output"
+  ],
+  "acceptance": "OPEN",
+  "release": "NO-GO",
+  "deployment": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "nativeChecksCompleted": 0,
+  "environment": "Chromium headless via Playwright, local loopback HTTP synthetic fixture",
+  "attempt": "Browser launched; initial page.goto to 127.0.0.1 failed with net::ERR_BLOCKED_BY_ADMINISTRATOR.",
+  "repositoryClone": "DNS resolution failed",
+  "storageBlob": "369abd83a86e597fd6b21589077dc2076a588cdb",
+  "storageHashMatched": true,
+  "limitations": "No native transaction, restart, worker, file:// or device checks completed. No policy bypass attempted."
+}

@@ -4,10 +4,10 @@ const STORE_NAMES=["meta","publicPackages","privateWorkspaces","publicBackups"];
 const COPY=x=>JSON.parse(JSON.stringify(x));
 const emptySnapshot=()=>({revision:0,publicPackage:null,privateWorkspace:null,publicBackup:null});
 function assertRevision(expected,actual){if(!Number.isSafeInteger(expected)||expected<0||!Number.isSafeInteger(actual)||actual<0||expected!==actual){const e=Error("revision conflict; reload before saving");e.code="REVISION_CONFLICT";throw e;}if(actual===Number.MAX_SAFE_INTEGER)throw Error("revision limit reached");}
-function copyStoragePatch(patch){if(!patch||Object.getPrototypeOf(patch)!==Object.prototype||!Object.keys(patch).length||Object.keys(patch).some(k=>!["publicPackage","privateWorkspace","publicBackup"].includes(k)||patch[k]===undefined))throw Error("invalid storage patch");return COPY(patch);}
+function copyStoragePatch(patch){if(!patch||Object.getPrototypeOf(patch)!==Object.prototype||!Object.keys(patch).length||Object.keys(patch).some(k=>!["publicPackage","privateWorkspace","publicBackup","privateRecovery","noteRecovery"].includes(k)||patch[k]===undefined))throw Error("invalid storage patch");return COPY(patch);}
 function applyPatch(snapshot,expected,patch){
  assertRevision(expected,snapshot.revision);
- return {...snapshot,...copyStoragePatch(patch),revision:snapshot.revision+1};
+ const next={...snapshot,...copyStoragePatch(patch),revision:snapshot.revision+1};for(const k of ["privateRecovery","noteRecovery"])if(next[k]===null)delete next[k];return next;
 }
 function createMemoryStore(initial=emptySnapshot()){
  let snapshot=COPY(initial),closed=false;
@@ -29,8 +29,8 @@ function openIndexedStore(factory,name=DB_NAME,onInvalidated=()=>{}){
    const store={kind:"indexeddb",close,read(){return new Promise((ok,bad)=>{
     if(closed){bad(Error("storage closed"));return;}
     let tx;try{tx=db.transaction(STORE_NAMES,"readonly");}catch(e){bad(e);return;}
-    const reads=STORE_NAMES.map(n=>tx.objectStore(n).get("active"));
-    tx.oncomplete=()=>{const [revision,publicPackage,privateWorkspace,publicBackup]=reads.map(x=>x.result);ok({revision:revision??0,publicPackage:publicPackage??null,privateWorkspace:privateWorkspace??null,publicBackup:publicBackup??null});};
+    const reads=STORE_NAMES.map(n=>tx.objectStore(n).get("active"));reads.push(tx.objectStore("meta").get("privateRecovery"),tx.objectStore("meta").get("noteRecovery"));
+    tx.oncomplete=()=>{const [revision,publicPackage,privateWorkspace,publicBackup,privateRecovery,noteRecovery]=reads.map(x=>x.result);ok({revision:revision??0,publicPackage:publicPackage??null,privateWorkspace:privateWorkspace??null,publicBackup:publicBackup??null,...(privateRecovery==null?{}:{privateRecovery}),...(noteRecovery==null?{}:{noteRecovery})});};
     tx.onabort=()=>bad(tx.error||Error("read aborted"));tx.onerror=()=>{};
    });},commit(expected,patch){return new Promise((ok,bad)=>{
     if(closed){bad(Error("storage closed"));return;}
@@ -39,7 +39,7 @@ function openIndexedStore(factory,name=DB_NAME,onInvalidated=()=>{}){
     read.onsuccess=()=>{try{
      const revision=read.result??0;assertRevision(expected,revision);nextRevision=revision+1;
      const names={publicPackage:"publicPackages",privateWorkspace:"privateWorkspaces",publicBackup:"publicBackups"};
-     for(const [k,v] of Object.entries(safePatch))tx.objectStore(names[k]).put(v,"active");
+     for(const [k,v] of Object.entries(safePatch)){if(k==="privateRecovery"||k==="noteRecovery"){if(v===null)meta.delete(k);else meta.put(v,k);}else tx.objectStore(names[k]).put(v,"active");}
      meta.put(nextRevision,"active");
     }catch(e){error=e;try{tx.abort();}catch{}}};
     tx.oncomplete=()=>ok(nextRevision);tx.onabort=()=>bad(error||tx.error||Error("transaction aborted"));tx.onerror=()=>{};

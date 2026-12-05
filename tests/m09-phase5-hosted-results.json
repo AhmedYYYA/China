@@ -1,0 +1,87 @@
+{
+  "base": "515c646ec6cb697e0fcb119f5ece6a04a4fdef08",
+  "version": "1.0.0-rc.6",
+  "execution": "V8 simulated hosted UI and memory storage; static worker check; native browser not executed",
+  "checks": [
+    {
+      "name": "Hosted shell retains empty source seed",
+      "passed": true
+    },
+    {
+      "name": "CSP and worker version",
+      "passed": true
+    },
+    {
+      "name": "Public shell boots",
+      "passed": true
+    },
+    {
+      "name": "dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "directory renders",
+      "passed": true
+    },
+    {
+      "name": "library renders",
+      "passed": true
+    },
+    {
+      "name": "explorer renders",
+      "passed": true
+    },
+    {
+      "name": "planner renders",
+      "passed": true
+    },
+    {
+      "name": "knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "governance renders",
+      "passed": true
+    },
+    {
+      "name": "Original local rows retained",
+      "passed": true
+    },
+    {
+      "name": "Hosted unfinished copy stored separately",
+      "passed": true
+    },
+    {
+      "name": "Hosted unfinished copy opens new form",
+      "passed": true
+    },
+    {
+      "name": "Hosted unfinished recovery export",
+      "passed": true
+    },
+    {
+      "name": "Hosted discard clears recovery key",
+      "passed": true
+    },
+    {
+      "name": "Hosted reset atomically saves prior workspace",
+      "passed": true
+    },
+    {
+      "name": "Checkpoint survives reload",
+      "passed": true
+    },
+    {
+      "name": "Hosted undo restores prior workspace",
+      "passed": true
+    },
+    {
+      "name": "Hosted advanced filter controls",
+      "passed": true
+    },
+    {
+      "name": "Public data unchanged",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "testedBase": "515c646ec6cb697e0fcb119f5ece6a04a4fdef08",
+  "version": "1.0.0-rc.6",
+  "scope": "Executed schema/memory controller and fault injection tests",
+  "suites": {
+    "M02": [
+      {
+        "name": "M01 migration validates",
+        "result": "PASS"
+      },
+      {
+        "name": "All source rows retained",
+        "result": "PASS"
+      },
+      {
+        "name": "All source locations retained in exact order",
+        "result": "PASS"
+      },
+      {
+        "name": "All comparisons retained",
+        "result": "PASS"
+      },
+      {
+        "name": "Prior master records retained",
+        "result": "PASS"
+      },
+      {
+        "name": "References and assertions retained",
+        "result": "PASS"
+      },
+      {
+        "name": "30 crosswalk candidates and six issues",
+        "result": "PASS"
+      },
+      {
+        "name": "No canonical promotion",
+        "result": "PASS"
+      },
+      {
+        "name": "Deterministic repeated migration",
+        "result": "PASS"
+      },
+      {
+        "name": "Input not mutated",
+        "result": "PASS"
+      },
+      {
+        "name": "Mismatched comparison rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Unsupported schema rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Duplicate ID rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Orphan source reference rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Missing location rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Duplicate ordinal rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "False canonical assignment rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "False association verification rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Missing map observation rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Map label mismatch rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Public/private leakage rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Unknown fields rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Invalid date rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Invalid timezone rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Invalid time order rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Verified access without hours rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Taxonomy order protected",
+        "result": "PASS"
+      },
+      {
+        "name": "Parent cycle rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Invalid participation link rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Unsupported source assertion rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "False publication and routing flags rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Unsafe JSON keys rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Nonfinite numbers rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Valid empty private package",
+        "result": "PASS"
+      },
+      {
+        "name": "Private package needs public context",
+        "result": "PASS"
+      },
+      {
+        "name": "Private data not overwritten",
+        "result": "PASS"
+      },
+      {
+        "name": "Unapproved change blocked",
+        "result": "PASS"
+      },
+      {
+        "name": "Changed record requires review",
+        "result": "PASS"
+      },
+      {
+        "name": "Failed update leaves originals intact",
+        "result": "PASS"
+      },
+      {
+        "name": "Source location label conservation",
+        "result": "PASS"
+      },
+      {
+        "name": "Actual location status totals preserved",
+        "result": "PASS"
+      },
+      {
+        "name": "Shared count falsification rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Invalid normalised label rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Unresolved private evidence link rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Private revision is not a public record",
+        "result": "PASS"
+      },
+      {
+        "name": "Legacy backup preserved and not applied",
+        "result": "PASS"
+      },
+      {
+        "name": "JSON parser rejects invalid and oversized inputs",
+        "result": "PASS"
+      },
+      {
+        "name": "Valid bounded JSON round trip",
+        "result": "PASS"
+      },
+      {
+        "name": "Generic many-to-many shared booth valid",
+        "result": "PASS"
+      },
+      {
+        "name": "Orphan map node rejected",
+        "result": "PASS"
+      },
+      {
+        "name": "Generic stress dataset 10k companies and 50k products",
+        "result": "PASS"
+      }
+    ],
+    "M04": [
+      {
+        "name": "Real M01 seed validated and staged",
+        "passed": true
+      },
+      {
+        "name": "Initial state contains one private setting and no fabricated records",
+        "passed": true
+      },
+      {
+        "name": "Seed reload is idempotent and preserves settings",
+        "passed": true
+      },
+      {
+        "name": "Public snapshot unchanged by private preference",
+        "passed": true
+      },
+      {
+        "name": "Invalid setting rejected without write",
+        "passed": true
+      },
+      {
+        "name": "Stale concurrent writer rejected",
+        "passed": true
+      },
+      {
+        "name": "Reload permits reviewed retry",
+        "passed": true
+      },
+      {
+        "name": "Malformed seed is rejected before writes",
+        "passed": true
+      },
+      {
+        "name": "Corrupt stored snapshot is not overwritten",
+        "passed": true
+      },
+      {
+        "name": "Storage absence explicitly selects memory fallback",
+        "passed": true
+      },
+      {
+        "name": "Storage patch invalid scope rejected",
+        "passed": true
+      },
+      {
+        "name": "Public update requires approval",
+        "passed": true
+      },
+      {
+        "name": "Reviewed unchanged public update retains private state and backup",
+        "passed": true
+      },
+      {
+        "name": "Public conflicting record change blocked",
+        "passed": true
+      },
+      {
+        "name": "Public rollback retains private records",
+        "passed": true
+      },
+      {
+        "name": "Private export roundtrip and confirmation",
+        "passed": true
+      },
+      {
+        "name": "Malformed private backup rejected",
+        "passed": true
+      },
+      {
+        "name": "Private import cannot accept public data",
+        "passed": true
+      },
+      {
+        "name": "Public export excludes private settings",
+        "passed": true
+      },
+      {
+        "name": "Directory projection preserves all original names, countries and pages",
+        "passed": true
+      },
+      {
+        "name": "Directory search and filter",
+        "passed": true
+      },
+      {
+        "name": "Returned snapshot mutation cannot alter persistent state",
+        "passed": true
+      },
+      {
+        "name": "Failed write does not report success or change controller state",
+        "passed": true
+      },
+      {
+        "name": "Concurrent empty-store boot safely adopts winning initialization",
+        "passed": true
+      },
+      {
+        "name": "Invalid zero revision nonempty snapshot is preserved",
+        "passed": true
+      },
+      {
+        "name": "Missing settings in stored workspace blocks boot without overwrite",
+        "passed": true
+      },
+      {
+        "name": "Private backup preview rejects missing settings before confirmation",
+        "passed": true
+      },
+      {
+        "name": "Undefined and nonplain storage patches rejected",
+        "passed": true
+      },
+      {
+        "name": "Revision overflow rejected before write",
+        "passed": true
+      },
+      {
+        "name": "Committed write does not depend on a subsequent read",
+        "passed": true
+      },
+      {
+        "name": "Private reset requires approval and exact matching current backup",
+        "passed": true
+      },
+      {
+        "name": "Scoped reset and restore preserve public data and rollback",
+        "passed": true
+      },
+      {
+        "name": "Reset rejects stale concurrent revision",
+        "passed": true
+      },
+      {
+        "name": "Initial read failure never seeds or overwrites storage",
+        "passed": true
+      },
+      {
+        "name": "Successful first boot does not require redundant read",
+        "passed": true
+      },
+      {
+        "name": "Existing workspace boot reads once and preserves private state",
+        "passed": true
+      },
+      {
+        "name": "Private replacement checkpoint supports exact undo without touching public data",
+        "passed": true
+      },
+      {
+        "name": "Successful later save invalidates session checkpoint; failed save retains it",
+        "passed": true
+      },
+      {
+        "name": "Failed restore preserves current data and prior checkpoint; stale undo rejected",
+        "passed": true
+      },
+      {
+        "name": "Checkpoint survives a second controller and storage reload",
+        "passed": true
+      },
+      {
+        "name": "Legacy snapshot without recovery keys opens unchanged",
+        "passed": true
+      },
+      {
+        "name": "Replacement and checkpoint are one atomic patch",
+        "passed": true
+      },
+      {
+        "name": "Old writer makes checkpoint stale, no undo permitted",
+        "passed": true
+      },
+      {
+        "name": "Unfinished note text without title survives restart and cannot overwrite committed notes",
+        "passed": true
+      },
+      {
+        "name": "Malformed recovery form and unapproved replacement rejected without writes",
+        "passed": true
+      }
+    ]
+  }
+}

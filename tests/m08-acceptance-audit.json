@@ -1,6 +1,6 @@
 {
   "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
-  "candidate": "1.0.0-rc.5",
+  "candidate": "1.0.0-rc.6",
   "date": "2026-12-04",
   "dataset": "0.5.0-staging",
   "statuses": {
@@ -112,7 +112,9 @@
       "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
       "m09Phase3Update": "Attachment links may be removed from standalone saved notes. Completed attachment-only note cannot lose last content. Full capture and native tests remain open.",
       "m09Phase4Evidence": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
-      "m09Phase4Update": "Completed standalone notes reopen explicitly with revision audit; unlinked draft deletion is guarded and confirmed. Linked capture, native reopen and full acceptance remain open."
+      "m09Phase4Update": "Completed standalone notes reopen explicitly with revision audit; unlinked draft deletion is guarded and confirmed. Linked capture, native reopen and full acceptance remain open.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "Explicit unfinished standalone note recovery copy can be saved even without title, exported, opened as a new unsaved form or discarded. No automatic keystroke journaling; linked capture and native acceptance open."
     },
     {
       "requirement": "FR-010",
@@ -216,7 +218,9 @@
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
       "continuationUpdate": "First boot now adopts validated successful commit without redundant post-commit read. Failed initial reads do not seed or overwrite; native browser/offline acceptance remains blocked.",
       "rc1Evidence": "tests/v1-rc1-results.json",
-      "rc1Update": "Scoped service worker shell cache implemented and simulated; real offline/browser/physical tests not run."
+      "rc1Update": "Scoped service worker shell cache implemented and simulated; real offline/browser/physical tests not run.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "Hosted RC6 retains scoped service worker and versioned cache; native Chromium navigation blocked by administrator before offline tests. No native acceptance claim."
     },
     {
       "requirement": "FR-018",
@@ -236,7 +240,9 @@
       "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
       "m09Phase3Update": "Backup before and after deletion tested in memory, including restoration of deleted bytes from older backup; native restore and migration acceptance remain open.",
       "m09Phase4Evidence": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
-      "m09Phase4Update": "Session-only previous workspace checkpoint available after successful reset/restore. Export or undo before next successful write/reload/close. Reset still requires exact current backup. Native storage and migration acceptance remain open."
+      "m09Phase4Update": "Session-only previous workspace checkpoint available after successful reset/restore. Export or undo before next successful write/reload/close. Reset still requires exact current backup. Native storage and migration acceptance remain open.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "Prior workspace is committed in same transaction as restore/reset via optional v1 meta key; controller restart/reload and compatibility tests passed. One checkpoint, cleared by next successful write. Native IDB and full migration acceptance open."
     },
     {
       "requirement": "FR-019",
@@ -322,7 +328,9 @@
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
       "m09Phase2Update": "Existing public-update/rollback regression rerun; actual seed unchanged and private attachments never part of public export. Native storage acceptance remains open.",
       "m09Phase4Evidence": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
-      "m09Phase4Update": "Fault injection verified failed writes and stale undo do not overwrite committed records. Public package preserved. Native IndexedDB transaction acceptance remains open."
+      "m09Phase4Update": "Fault injection verified failed writes and stale undo do not overwrite committed records. Public package preserved. Native IndexedDB transaction acceptance remains open.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "Atomic patch and injected failure tests passed; native transaction verification blocked. Exhibition data unchanged."
     },
     {
       "requirement": "FR-026",
@@ -374,7 +382,9 @@
       "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
       "m09Phase3Update": "240 checks executed in this increment; no formal AT closure.",
       "m09Phase4Evidence": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
-      "m09Phase4Update": "248/248 current executed checks; no formal acceptance closed."
+      "m09Phase4Update": "248/248 current executed checks; no formal acceptance closed.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "259 current checks passed; native testing blocked, no formal AT closure."
     },
     {
       "requirement": "FR-029",
@@ -404,7 +414,9 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
-      "continuationUpdate": "Standalone personal notes now searchable by text, event/date, linked source identifier/title and status, with event-local date range and pagination. Full cross-entity/company/product/category search remains outstanding."
+      "continuationUpdate": "Standalone personal notes now searchable by text, event/date, linked source identifier/title and status, with event-local date range and pagination. Full cross-entity/company/product/category search remains outstanding.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "Capture-mode and evidence-kind filters added to standalone history, searchable linked evidence metadata and answers/questions; broad cross-entity search and native accessibility remain open."
     },
     {
       "requirement": "FR-031",
@@ -426,7 +438,9 @@
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
       "m09Phase2Update": "Attachment bytes and metadata committed in same existing workspace transaction; invalid backup rejected; storage size bounded. Native quota/performance/interruption and recovery tests outstanding.",
       "m09Phase4Evidence": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
-      "m09Phase4Update": "Failed writes retain session recovery checkpoint, successful writes and reload invalidate it. Exportable checkpoint and guarded undo implemented. No persistent crash recovery or actual quota/native tests; unsaved edits still session-only."
+      "m09Phase4Update": "Failed writes retain session recovery checkpoint, successful writes and reload invalidate it. Exportable checkpoint and guarded undo implemented. No persistent crash recovery or actual quota/native tests; unsaved edits still session-only.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "Committed previous workspace and explicit unfinished note recovery copy now stored via IndexedDB meta keys when native storage available; memory fallback only persists within session. Controller restart/reload tested. Abrupt loss of unsaved text and native browser persistence still unverified."
     },
     {
       "requirement": "FR-032",
@@ -444,7 +458,9 @@
       "phase3Evidence": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
       "phase3Update": "Portable and web editions generated from the same updated modules; deterministic output check passed. Node wrapper and browser compatibility remain open.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Private contract and checked-in private JSON schema updated; shared controller/UI used in generated and hosted candidate, build reproducibility tested. Native performance and full schema migration audit remain open."
+      "m09Phase2Update": "Private contract and checked-in private JSON schema updated; shared controller/UI used in generated and hosted candidate, build reproducibility tested. Native performance and full schema migration audit remain open.",
+      "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
+      "m09Phase5Update": "Existing version-1 DB structure retained using optional metadata keys, older snapshots handled without migration rewrite; old writer advances revision making checkpoint unusable. Native browser migration not tested."
     },
     {
       "requirement": "FR-033",
@@ -483,13 +499,14 @@
     "m09": "tests/m09-controller-results.json; tests/m09-ui-build-results.json",
     "m09Phase2": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
     "m09Phase3": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
-    "m09Phase4": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json"
+    "m09Phase4": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
+    "m09Phase5": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json"
   },
   "release": "NO-GO",
   "browser": "NOT RUN: administrator navigation policy",
   "ownerGate": "PENDING",
   "previousTestedBase": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
-  "phase": "M09 Phase 4 — record lifecycle and session recovery",
+  "phase": "M09 Phase 5 — persistent recovery and advanced record management",
   "phase2Checks": {
     "foundation": 33,
     "finalTargeted": 116,
@@ -592,6 +609,18 @@
     "hosted": 17,
     "scope": "Actual V8 controller and simulated interface/memory storage tests; injected storage failures; static worker and in-memory build; no native browser/device/offline acceptance",
     "candidatePath": "review/v1-rc5/index.html",
+    "release": "NO-GO",
+    "liveVersion": "1.0.0-rc.1"
+  },
+  "phase5": {
+    "testedBase": "515c646ec6cb697e0fcb119f5ece6a04a4fdef08",
+    "passed": 259,
+    "failed": 0,
+    "controller": 172,
+    "interfaceBuild": 67,
+    "hosted": 20,
+    "scope": "Actual V8 controller and simulated interface/memory storage tests; injected failure tests; static worker and in-memory build. Native Chromium navigation blocked by administrator; no native IndexedDB or offline acceptance.",
+    "candidatePath": "review/v1-rc6/index.html",
     "release": "NO-GO",
     "liveVersion": "1.0.0-rc.1"
   }

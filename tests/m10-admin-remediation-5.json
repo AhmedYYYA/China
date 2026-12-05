@@ -1,0 +1,95 @@
+{
+  "base": "bef30ae1eec9f0208f02d97d88b4d26beb5c9a90",
+  "scope": "Personal office checklist and documentation counts only; no attendance or operational metrics",
+  "checks": [
+    {
+      "name": "Empty denominator represented by null, not zero percent",
+      "passed": true
+    },
+    {
+      "name": "Draft note total and zero completion distinguished",
+      "passed": true
+    },
+    {
+      "name": "Completed note counted once",
+      "passed": true
+    },
+    {
+      "name": "Completed office task counted",
+      "passed": true
+    },
+    {
+      "name": "Date filter uses local note date and plan date",
+      "passed": true
+    },
+    {
+      "name": "No records on other date",
+      "passed": true
+    },
+    {
+      "name": "Impossible calendar date rejected",
+      "passed": true
+    },
+    {
+      "name": "Nonpersonal notes and other-event plans excluded",
+      "passed": true
+    },
+    {
+      "name": "Read-only calculations preserve workspace",
+      "passed": true
+    },
+    {
+      "name": "Personal counts stable in prepare context",
+      "passed": true
+    },
+    {
+      "name": "Personal counts stable in explore context",
+      "passed": true
+    },
+    {
+      "name": "Personal counts stable in consolidate context",
+      "passed": true
+    },
+    {
+      "name": "Static UI date and null handling",
+      "passed": true
+    },
+    {
+      "name": "Integrated bundle parses and contains local metrics",
+      "passed": true
+    },
+    {
+      "name": "Deterministic source-free build",
+      "passed": true
+    }
+  ],
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 46,
+    "failed": 0
+  },
+  "total": {
+    "passed": 103,
+    "failed": 0
+  },
+  "build": {
+    "characters": 210596,
+    "deterministic": true,
+    "generatedInMemory": true
+  },
+  "acceptance": {
+    "FR022": "Partial: local personal checklist and note denominators and date filtering implemented; full original criterion and native acceptance not closed",
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0
+  },
+  "limitations": [
+    "Actual isolated JavaScript functions and memory storage; static UI inspection",
+    "New Node regression script not executed as full entrypoint",
+    "No native browser/device or full staged dataset acceptance",
+    "Hosted RC10 unchanged; no deployment"
+  ]
+}

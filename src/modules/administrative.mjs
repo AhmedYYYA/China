@@ -209,4 +209,16 @@ function personalNoteRevisions(records,eventId,noteId=null,query=""){
  return records.workspaceRevisions.filter(x=>x.entityType==="visitRecords"&&notes.has(x.entityId)&&(!text||[x.entityId,x.reason,x.changedAt,notes.get(x.entityId).title].some(v=>String(v??"").toLocaleLowerCase().includes(text)))).map(x=>({id:x.id,entityId:x.entityId,title:notes.get(x.entityId).title,changedAt:x.changedAt,reason:x.reason,previousRevision:x.previousRevision,newRevision:x.newRevision})).sort((a,b)=>b.changedAt.localeCompare(a.changedAt)||b.newRevision-a.newRevision||a.id.localeCompare(b.id));
 }
 
-export {personalNoteRevisions,filterAdministrativeFollowUps,reportExcerptExport,searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};
+// Personal local documentation and office checklist metrics, not exhibition coverage.
+function personalAdministrativeMetrics(records,publicRecords,eventId,day=""){
+ const event=publicRecords.exhibitions.find(x=>x.id===eventId);
+ if(!event)throw Error("unknown metric event");
+ if(day&&(typeof day!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(day)||!Number.isFinite(Date.parse(day+"T00:00:00Z"))||new Date(day+"T00:00:00Z").toISOString().slice(0,10)!==day))throw Error("invalid metric date");
+ const within=x=>x.eventId===eventId&&(!day||x.date===day);
+ const tasks=records.dayPlans.filter(within).flatMap(x=>x.administrativeChecklist??[]);
+ const notes=searchPersonalHistory(records,publicRecords,{eventId,from:day,to:day});
+ const ratio=(done,total)=>({done,total,percent:total===0?null:Math.round(done/total*1000)/10});
+ return {tasks:ratio(tasks.filter(x=>x.completed===true).length,tasks.length),notes:ratio(notes.filter(x=>x.status==="complete").length,notes.length)};
+}
+
+export {personalAdministrativeMetrics,personalNoteRevisions,filterAdministrativeFollowUps,reportExcerptExport,searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};

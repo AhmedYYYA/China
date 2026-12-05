@@ -1,0 +1,3 @@
+# M10 permitted remediation 5 — personal dashboard data accuracy
+
+Implemented local office checklist and saved note counts, date filtering, explicit denominator and N/A for empty collections. Notes use event-local recording date; checklist items use saved plan date. Replaced the unscoped personal counts with explicitly scoped measures; no attendance or operational metrics added. Existing source and context controls retained. 15/15 targeted checks plus 88/88 existing regression checks passed in isolated V8. Deterministic source-free build in memory. Native UI and device acceptance not established. FR-022 remains partial; no deployment or formal closure. Prior frozen IV&V baseline preserved.

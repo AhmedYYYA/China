@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {personalAdministrativeMetrics as metrics} from '../src/modules/administrative.mjs';
+const pub={exhibitions:[{id:'E',timeZone:'Asia/Shanghai'}],references:[]};
+const r={dayPlans:[{eventId:'E',date:'2026-12-05',administrativeChecklist:[{completed:true},{completed:false}]}],visitRecords:[{id:'N',eventId:'E',visitId:null,participationId:null,status:'complete',captureMode:'quick',recordedAt:'2026-12-04T18:00:00Z',evidenceIds:[],questionAnswerIds:[]}],evidence:[],answers:[],appointments:[],questions:[]};
+const before=JSON.stringify(r);
+assert.deepEqual(metrics(r,pub,'E','2026-12-05').tasks,{done:1,total:2,percent:50});
+assert.deepEqual(metrics(r,pub,'E','2026-12-05').notes,{done:1,total:1,percent:100});
+assert.equal(metrics(r,pub,'E','2026-12-04').notes.percent,null);
+assert.throws(()=>metrics(r,pub,'E','2026-02-30'));
+assert.equal(JSON.stringify(r),before);
+console.log('PASS: personal dashboard metric denominators');

@@ -1,0 +1,20 @@
+{
+  "sourceCommit": "b6db04813287a2334c0ae2ba8b4d346262b23a8d",
+  "execution": "Extracted test bodies with equivalent assertion adapter and actual application functions, not native Node subprocesses.",
+  "priorPhase1Checks": 104,
+  "additional": {
+    "storedRemediationAssertions": 48,
+    "storedM11FocusAssertions": 13,
+    "integratedScenarioChecks": 9,
+    "failed": 0
+  },
+  "nativeEnvironmentProbe": {
+    "chromiumExecutable": "/usr/bin/chromium",
+    "playwright": true,
+    "webkitBinaryAvailable": false,
+    "localFileNavigation": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "candidateNativeRetest": "not executed"
+  },
+  "acceptance": "No formal requirement closure; user-reported M10 Chromium evidence applies to earlier fingerprint only.",
+  "deployment": false
+}

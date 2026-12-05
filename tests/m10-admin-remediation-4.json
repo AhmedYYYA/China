@@ -1,0 +1,100 @@
+{
+  "base": "d591947875bb73f2fd9ab310a1eb6e8db4a33c85",
+  "scope": "Standalone personal documentation and note-specific revision audit only",
+  "checks": [
+    {
+      "name": "Personal revisions include both current notes only",
+      "passed": true
+    },
+    {
+      "name": "Selected note limits revision list",
+      "passed": true
+    },
+    {
+      "name": "Revision numbers and audit reason retained",
+      "passed": true
+    },
+    {
+      "name": "Query matches case-insensitive note title",
+      "passed": true
+    },
+    {
+      "name": "Query matches revision reason",
+      "passed": true
+    },
+    {
+      "name": "Unknown note selection returns empty",
+      "passed": true
+    },
+    {
+      "name": "Other event excluded from revisions",
+      "passed": true
+    },
+    {
+      "name": "Nonpersonal note revisions excluded",
+      "passed": true
+    },
+    {
+      "name": "Event-scoped history search matches both notes",
+      "passed": true
+    },
+    {
+      "name": "Unknown event filter rejected",
+      "passed": true
+    },
+    {
+      "name": "Valid alternate event excludes original notes",
+      "passed": true
+    },
+    {
+      "name": "Audit output does not expose note body",
+      "passed": true
+    },
+    {
+      "name": "Read-only revision search does not mutate records",
+      "passed": true
+    },
+    {
+      "name": "Static UI selection, query, pagination wiring",
+      "passed": true
+    },
+    {
+      "name": "Integrated bundle syntax and local history function",
+      "passed": true
+    },
+    {
+      "name": "Deterministic source-free build",
+      "passed": true
+    }
+  ],
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 46,
+    "failed": 0
+  },
+  "total": {
+    "passed": 104,
+    "failed": 0
+  },
+  "build": {
+    "characters": 208392,
+    "deterministic": true,
+    "generatedInMemory": true
+  },
+  "acceptance": {
+    "FR030": "Partial: event-scoped personal note and revision retrieval implemented; full cross-entity acceptance remains open",
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0
+  },
+  "limitations": [
+    "Actual isolated JavaScript functions and memory storage; UI inspected statically",
+    "Revision events, not prior document versions; current title shown",
+    "No full staged dataset or native device acceptance",
+    "Regression script added but not run as complete Node entrypoint",
+    "Existing hosted RC10 unchanged; no deployment"
+  ]
+}

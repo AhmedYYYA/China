@@ -168,10 +168,11 @@ function searchPersonalHistory(records,publicRecords,filters={}){
  if(!["all","draft","complete"].includes(status))throw Error("invalid history status");
  const events=new Map(publicRecords.exhibitions.map(x=>[x.id,x])),evidence=new Map(records.evidence.map(x=>[x.id,x])),answers=new Map(records.answers.map(x=>[x.id,x]));
  const refs=new Map(publicRecords.references.map(x=>[x.id,x])),formatters=new Map(),appointments=new Map(records.appointments.map(x=>[x.id,x]));
+ const eventId=filters.eventId??null;if(eventId!==null&&!events.has(eventId))throw Error("unknown history event");
  if(source!=="all"&&!refs.has(source))throw Error("unknown history source");
  function dateFor(n){const event=events.get(n.eventId);if(!event)return null;let fmt=formatters.get(event.timeZone);if(!fmt){fmt=new Intl.DateTimeFormat("en-CA",{timeZone:event.timeZone,year:"numeric",month:"2-digit",day:"2-digit"});formatters.set(event.timeZone,fmt);}const p=fmt.formatToParts(new Date(n.recordedAt));return ["year","month","day"].map(k=>p.find(x=>x.type===k).value).join("-");}
  return records.visitRecords.filter(n=>{
-  if(n.visitId!==null||n.participationId!==null||status!=="all"&&n.status!==status||mode!=="all"&&n.captureMode!==mode)return false;
+  if(eventId!==null&&n.eventId!==eventId||n.visitId!==null||n.participationId!==null||status!=="all"&&n.status!==status||mode!=="all"&&n.captureMode!==mode)return false;
   const ap=appointments.get(n.administrativeAppointmentId),personalAppointment=!!ap&&ap.eventId===n.eventId&&ap.participationId===null&&ap.visitId===null&&ap.locationId===null;
   if(appointmentLink==="linked"&&!personalAppointment||appointmentLink==="unlinked"&&personalAppointment)return false;
   const es=n.evidenceIds.map(id=>evidence.get(id)).filter(Boolean),as=n.questionAnswerIds.map(id=>answers.get(id)).filter(Boolean);
@@ -201,4 +202,11 @@ function filterAdministrativeFollowUps(records,filters={}){
  return {gaps:gaps.filter(g=>matches(g,[g.id,g.subject,g.reason,g.owner,g.closureReason])),followUps:followUps.filter(f=>matches(f,[f.id,f.action,f.owner,f.notes]))};
 }
 
-export {filterAdministrativeFollowUps,reportExcerptExport,searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};
+// Local revision traceability for existing standalone personal notes only.
+function personalNoteRevisions(records,eventId,noteId=null,query=""){
+ const text=String(query??"").trim().slice(0,500).toLocaleLowerCase();
+ const notes=new Map(records.visitRecords.filter(n=>n.eventId===eventId&&n.visitId===null&&n.participationId===null&&(noteId===null||n.id===noteId)).map(n=>[n.id,n]));
+ return records.workspaceRevisions.filter(x=>x.entityType==="visitRecords"&&notes.has(x.entityId)&&(!text||[x.entityId,x.reason,x.changedAt,notes.get(x.entityId).title].some(v=>String(v??"").toLocaleLowerCase().includes(text)))).map(x=>({id:x.id,entityId:x.entityId,title:notes.get(x.entityId).title,changedAt:x.changedAt,reason:x.reason,previousRevision:x.previousRevision,newRevision:x.newRevision})).sort((a,b)=>b.changedAt.localeCompare(a.changedAt)||b.newRevision-a.newRevision||a.id.localeCompare(b.id));
+}
+
+export {personalNoteRevisions,filterAdministrativeFollowUps,reportExcerptExport,searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};

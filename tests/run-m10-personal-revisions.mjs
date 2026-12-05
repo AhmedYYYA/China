@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {personalNoteRevisions,searchPersonalHistory} from '../src/modules/administrative.mjs';
+const notes=[{id:'A',title:'Receipt',eventId:'E',visitId:null,participationId:null},{id:'B',title:'Other',eventId:'F',visitId:null,participationId:null},{id:'C',title:'Excluded',eventId:'E',visitId:null,participationId:'EXCLUDED'}];
+const rev=(id,entityId,newRevision)=>({id,entityId,entityType:'visitRecords',changedAt:'2026-12-05T06:31:00Z',reason:'Office correction',previousRevision:newRevision-1||null,newRevision});
+const r={visitRecords:notes,workspaceRevisions:[rev('R1','A',1),rev('R2','A',2),rev('R3','B',1),rev('R4','C',1)]},before=JSON.stringify(r);
+assert.deepEqual(personalNoteRevisions(r,'E').map(x=>x.id),['R2','R1']);
+assert.equal(personalNoteRevisions(r,'E','A','RECEIPT').length,2);
+assert.equal(personalNoteRevisions(r,'E','C').length,0);
+assert.equal(personalNoteRevisions(r,'E',null,'missing').length,0);
+assert.equal(JSON.stringify(r),before);
+console.log('PASS: personal note revision scope and retrieval');

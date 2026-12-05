@@ -1,0 +1,74 @@
+{
+  "base": "02456692a7cc777893bbc7af26b98e80daf888aa",
+  "checks": [
+    {
+      "name": "Public seed remains empty of source records",
+      "passed": true
+    },
+    {
+      "name": "No private directory names embedded",
+      "passed": true
+    },
+    {
+      "name": "Public preview boots",
+      "passed": true
+    },
+    {
+      "name": "Wrong package rejected",
+      "passed": true
+    },
+    {
+      "name": "Local package schema and record count",
+      "passed": true
+    },
+    {
+      "name": "Local directory all 1097 rows available",
+      "passed": true
+    },
+    {
+      "name": "Local directory first record displayed",
+      "passed": true
+    },
+    {
+      "name": "Local dashboard rendered",
+      "passed": true
+    },
+    {
+      "name": "Local library rendered",
+      "passed": true
+    },
+    {
+      "name": "Local explorer rendered",
+      "passed": true
+    },
+    {
+      "name": "Local planner rendered",
+      "passed": true
+    },
+    {
+      "name": "Local knowledge rendered",
+      "passed": true
+    },
+    {
+      "name": "Local governance rendered",
+      "passed": true
+    },
+    {
+      "name": "Local note saves",
+      "passed": true
+    },
+    {
+      "name": "Different local package cannot silently overwrite existing data",
+      "passed": true
+    },
+    {
+      "name": "Isolated storage namespace",
+      "passed": true
+    },
+    {
+      "name": "No external executable resources / CSP connect none",
+      "passed": true
+    }
+  ],
+  "scope": "V8 simulated document and memory storage; no native browser or actual upload/network inspection"
+}

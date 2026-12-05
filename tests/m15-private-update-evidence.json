@@ -1,0 +1,118 @@
+{
+  "baseline": "0d84148b588575113119a0c3a08b623922ea49a2",
+  "date": "2026-12-05",
+  "pins": {
+    "original": {
+      "buildId": "m11-8aca4c320a0909eb122d98f2a0cc7f0cbf0461ac72ffb05e8191c74bd9d2f462",
+      "files": {
+        "portable.html": "59b69e0816c319f5fa0c8bd2bac0204e8389b199798bdb0b906836f843ffa950",
+        "web/index.html": "66365e22545790da1e06bc73877a7ef45f37eb7fd763d2fa61b5ad5471c6b80c",
+        "web/app.js": "a2fe9ca0667a04b913744b6226d7a42901d2c20406fd55b9d40c2e17dc567c33",
+        "web/app.css": "1391eabf8c2671506703a889e8ac9f14f6f09b21d5481a598b8cbcdafe1e7636",
+        "web/web-offline.js": "d88c49ff76075a441511be34cc51a192ea4f6fa59d2daacdaed813d0260f90a6",
+        "web/sw.js": "926e9883c5c295eb1af720d8062d8001402b506f0714798abbcdd87c1ad1910d",
+        "web/manifest.webmanifest": "c368c2f664bc42cc51713aef876fdc813fa7d7d2dfbed4cfea70f7bab2f73198",
+        "web/icon.svg": "4b3d937b5b21a30cb87bae74ae2bd2c578dc4b5c2aac42130342312c50d71c08",
+        "web/apple-touch-icon.png": "d2996914b199189b6f8333b0bc64edc92d3b11251ac33f7eee785d75af196e06",
+        "web/icon-192.png": "ab079cc6a965100b9947030bf3571767af42440897ced3ccedf2282dfa38fda9",
+        "web/icon-512.png": "32f394e182936dd8cfc8c1372f77aec467db34caaf87f5b6220af7adde41b0e8"
+      },
+      "published": false
+    },
+    "update": {
+      "buildId": "m11-cc715c535efd69f7949ed382f50281e7e5782b88dd56eace9e331bc166ea6bf9",
+      "files": {
+        "portable.html": "59b69e0816c319f5fa0c8bd2bac0204e8389b199798bdb0b906836f843ffa950",
+        "web/index.html": "66365e22545790da1e06bc73877a7ef45f37eb7fd763d2fa61b5ad5471c6b80c",
+        "web/app.js": "a2fe9ca0667a04b913744b6226d7a42901d2c20406fd55b9d40c2e17dc567c33",
+        "web/app.css": "1391eabf8c2671506703a889e8ac9f14f6f09b21d5481a598b8cbcdafe1e7636",
+        "web/web-offline.js": "07bc6bc35ad7df7059f95da8cae725822d689fbbeec69f997ece58cf17465d35",
+        "web/sw.js": "5e40bc0b9707d8e8479802a26884881e4aa82312c51f40aa467fa9cea4e0477c",
+        "web/manifest.webmanifest": "c368c2f664bc42cc51713aef876fdc813fa7d7d2dfbed4cfea70f7bab2f73198",
+        "web/icon.svg": "4b3d937b5b21a30cb87bae74ae2bd2c578dc4b5c2aac42130342312c50d71c08",
+        "web/apple-touch-icon.png": "d2996914b199189b6f8333b0bc64edc92d3b11251ac33f7eee785d75af196e06",
+        "web/icon-192.png": "ab079cc6a965100b9947030bf3571767af42440897ced3ccedf2282dfa38fda9",
+        "web/icon-512.png": "32f394e182936dd8cfc8c1372f77aec467db34caaf87f5b6220af7adde41b0e8"
+      },
+      "published": false
+    }
+  },
+  "checks": [
+    {
+      "name": "SHA256 known vector",
+      "status": "PASS"
+    },
+    {
+      "name": "source-free seed",
+      "status": "PASS"
+    },
+    {
+      "name": "reproduced accepted portable hash",
+      "status": "PASS"
+    },
+    {
+      "name": "new content-derived cache ID",
+      "status": "PASS"
+    },
+    {
+      "name": "11 original assets",
+      "status": "PASS"
+    },
+    {
+      "name": "only two permitted asset changes",
+      "status": "PASS"
+    },
+    {
+      "name": "portable unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "application logic unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "seed and HTML unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "manifest identity unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "visible confirmation marker",
+      "status": "PASS"
+    },
+    {
+      "name": "worker build identity",
+      "status": "PASS"
+    },
+    {
+      "name": "updated scripts parse",
+      "status": "PASS"
+    },
+    {
+      "name": "deterministic update",
+      "status": "PASS"
+    },
+    {
+      "name": "malformed baseline rejected",
+      "status": "PASS"
+    }
+  ],
+  "passed": 15,
+  "method": "Actual frozen renderer in V8 with source-free validation shim replacing requirePackage; SHA256 known vector and prior portable SHA match. Node runner uses native crypto and pins all original and updated assets. Initial reconstruction missing requirePackage resolved by scoped shim. Initial syntax check rejected import.meta in script mode; corrected import-stripped check substitutes inert URL. Local Node execution pending.",
+  "priorM14": "17/17 user-reported local simulated cache checks",
+  "physical": {
+    "backupRestore": "PENDING",
+    "interruptedDraftRecovery": "PENDING",
+    "nativeUpdateRetention": "PENDING"
+  },
+  "limitations": [
+    "No native update executed",
+    "Only cache and verification marker change, not schema migration",
+    "Existing records are not accessed or modified by preparation; actual update preservation unverified",
+    "No server launch"
+  ],
+  "release": "NO-GO",
+  "deployment": false
+}

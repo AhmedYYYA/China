@@ -1,0 +1,75 @@
+{
+  "base": "d4d90f24bed0b72d44519c8d3554b176233f459a",
+  "version": "1.0.0-rc.5",
+  "execution": "V8 simulated hosted UI and memory storage; static worker check; native browser not executed",
+  "checks": [
+    {
+      "name": "Hosted shell retains empty source seed",
+      "passed": true
+    },
+    {
+      "name": "CSP and worker version",
+      "passed": true
+    },
+    {
+      "name": "Public shell boots",
+      "passed": true
+    },
+    {
+      "name": "dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "directory renders",
+      "passed": true
+    },
+    {
+      "name": "library renders",
+      "passed": true
+    },
+    {
+      "name": "explorer renders",
+      "passed": true
+    },
+    {
+      "name": "planner renders",
+      "passed": true
+    },
+    {
+      "name": "knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "governance renders",
+      "passed": true
+    },
+    {
+      "name": "Original local rows retained",
+      "passed": true
+    },
+    {
+      "name": "Hosted reopen works",
+      "passed": true
+    },
+    {
+      "name": "Hosted draft delete works",
+      "passed": true
+    },
+    {
+      "name": "Hosted reset creates recovery checkpoint",
+      "passed": true
+    },
+    {
+      "name": "Hosted recovery export exact",
+      "passed": true
+    },
+    {
+      "name": "Hosted recovery undo exact",
+      "passed": true
+    },
+    {
+      "name": "Public data unchanged",
+      "passed": true
+    }
+  ]
+}

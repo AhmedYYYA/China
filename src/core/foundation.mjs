@@ -32,16 +32,18 @@ function searchDirectory(rows,query="",country="all"){
  return rows.filter(r=>(country==="all"||r.country===country)&&(!q||[r.id,r.name,r.country].some(v=>v.toLocaleLowerCase().includes(q))));
 }
 function createFoundation(store,clock=()=>new Date().toISOString()){
- let state=null;
+ let state=null,recovery=null;
  const active=()=>{if(!state)throw Error("not initialized");return state;};
- async function reload(){const raw=await store.read();const checked=inspectSnapshot(raw);state=checked;return COPY(state);}
+ async function reload(){const raw=await store.read();const checked=inspectSnapshot(raw);state=checked;recovery=null;return COPY(state);}
  async function boot(seed){
   requirePackage(seed,"public");
   const raw=await store.read();inspectSnapshot(raw);
   if(raw.revision===0){const pub=COPY(seed),workspace=newWorkspace(pub,clock());const next=inspectSnapshot({revision:1,publicPackage:pub,privateWorkspace:workspace,publicBackup:null});try{const committed=await store.commit(0,{publicPackage:pub,privateWorkspace:workspace});if(committed!==1)throw Error("unexpected initial revision; reopen storage");state=next;return COPY(state);}catch(e){if(e.code!=="REVISION_CONFLICT")throw e;const winner=inspectSnapshot(await store.read());if(winner.revision===0||winner.publicPackage.eventId!==pub.eventId)throw e;state=winner;return COPY(state);}}
   if(raw.publicPackage.eventId!==seed.eventId){state=null;throw Error("stored event differs from embedded event; preserve storage and use the matching edition");}state=raw;return COPY(state);
  }
- async function write(patch){const s=active(),next=inspectSnapshot({...s,...COPY(patch),revision:s.revision+1});const revision=await store.commit(s.revision,patch);if(revision!==next.revision)throw Error("unexpected committed revision; reload storage before retrying");state=next;return COPY(state);}
+ async function write(patch){const s=active(),next=inspectSnapshot({...s,...COPY(patch),revision:s.revision+1});const revision=await store.commit(s.revision,patch);if(revision!==next.revision)throw Error("unexpected committed revision; reload storage before retrying");state=next;recovery=null;return COPY(state);}
+ // Session-only checkpoint. Kept only after a successful replacement, never after an ordinary subsequent save.
+ async function replacePrivate(p){const previous=active().privateWorkspace;const result=await write({privateWorkspace:p});recovery={workspace:previous,revision:result.revision};return result;}
 
  return {kind:store.kind,boot,reload,snapshot:()=>COPY(active()),
   async setPreference(key,value){
@@ -62,26 +64,29 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
   },
   exportPrivate(){const s=active();return JSON.stringify(s.privateWorkspace,null,2);},
   exportPublic(){return JSON.stringify(active().publicPackage,null,2);},
+  recoveryInfo(){return recovery&&active().revision===recovery.revision?{revision:recovery.revision,recordCount:Object.values(recovery.workspace.records).reduce((n,x)=>n+x.length,0)}:null;},
+  exportRecovery(){if(!recovery||active().revision!==recovery.revision)throw Error("no current session recovery checkpoint");return JSON.stringify(recovery.workspace,null,2);},
+  async undoPrivateReplacement(approved=false){if(approved!==true||!recovery||active().revision!==recovery.revision)throw Error("current checkpoint and explicit approval required");const previous=recovery.workspace;requirePackage(previous,"private",active().publicPackage);return write({privateWorkspace:previous});},
   previewPrivate(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
    if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");
    if(p.records.settings.length!==1)throw Error("exactly one settings record required");
    return Object.fromEntries(Object.entries(p.records).map(([k,v])=>[k,v.length]));},
   async restorePrivate(text,approved=false){
-   if(!approved)throw Error("restore requires explicit approval");
+   if(approved!==true)throw Error("restore requires explicit approval");
    const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
    if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");
    if(p.records.settings.length!==1)throw Error("exactly one settings record required");
-   return write({privateWorkspace:p});
+   return replacePrivate(p);
   },
   verifyResetBackup(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(JSON.stringify(p)!==JSON.stringify(s.privateWorkspace))throw Error("reset requires an exact current private JSON backup; export again");return true;},
-  async resetPrivate(text,approved=false){if(approved!==true)throw Error("reset requires explicit approval");const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(JSON.stringify(p)!==JSON.stringify(s.privateWorkspace))throw Error("reset requires an exact current private JSON backup; export again");return write({privateWorkspace:newWorkspace(s.publicPackage,clock())});},
+  async resetPrivate(text,approved=false){if(approved!==true)throw Error("reset requires explicit approval");const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(JSON.stringify(p)!==JSON.stringify(s.privateWorkspace))throw Error("reset requires an exact current private JSON backup; export again");return replacePrivate(newWorkspace(s.publicPackage,clock()));},
   async rollbackPublic(approved=false){
    if(!approved)throw Error("rollback requires explicit approval");
    const s=active();if(!s.publicBackup)throw Error("no previous public snapshot");
    requirePackage(s.publicBackup,"public");requirePackage(s.privateWorkspace,"private",s.publicBackup);
    if(s.publicBackup.eventId!==s.publicPackage.eventId)throw Error("backup event mismatch");
    return write({publicPackage:s.publicBackup,publicBackup:s.publicPackage});
-  },close(){store.close();}
+  },close(){recovery=null;store.close();}
  };
 }
 export {FOUNDATION_VERSION,requirePackage,newWorkspace,inspectSnapshot,directoryProjection,searchDirectory,createFoundation};

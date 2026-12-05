@@ -105,3 +105,6 @@ Private PDF/PNG/JPEG attachments, byte validation, reuse, local download and bac
 
 ## M09 functional gap closure — 1.0.0-rc.4
 Selective attachment unlink/delete with shared-file retention, and all eight local report template entry points implemented. 240/240 executed checks (160 controller, 63 simulated interface/build, 17 hosted candidate); native browser and formal acceptance pending. No new source data embedded in hosted shell, no inferred product or classification records. 29 partial, 4 blocked, 1 missing; 0 formal AT closed. Main, gh-pages and Render unchanged. See docs/M09_PHASE3_FUNCTIONAL.md.
+
+## M09 Phase 4 — 1.0.0-rc.5
+Completed note reopen, confirmed unlinked draft deletion, previous private workspace session checkpoint/export/undo. 248/248 executed checks: 166 controllers, 65 simulated interface/build, 17 hosted. No native browser or persistent crash recovery tested. Existing data and release gates retained. 29 partial, 4 blocked, 1 missing, 0 formal requirements accepted. Develop only; no deployment. See docs/M09_PHASE4_FUNCTIONAL.md.

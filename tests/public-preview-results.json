@@ -1,0 +1,71 @@
+{
+  "base": "62be97648a3548415ff63c76b40b316e5e25e1ca",
+  "checks": [
+    {
+      "name": "Schema valid",
+      "passed": true
+    },
+    {
+      "name": "Only original preview metadata and taxonomy",
+      "passed": true
+    },
+    {
+      "name": "No original directory names of 12+ characters embedded",
+      "passed": true
+    },
+    {
+      "name": "No private records embedded",
+      "passed": true
+    },
+    {
+      "name": "dashboard render",
+      "passed": true
+    },
+    {
+      "name": "library render",
+      "passed": true
+    },
+    {
+      "name": "directory render",
+      "passed": true
+    },
+    {
+      "name": "explorer render",
+      "passed": true
+    },
+    {
+      "name": "planner render",
+      "passed": true
+    },
+    {
+      "name": "knowledge render",
+      "passed": true
+    },
+    {
+      "name": "governance render",
+      "passed": true
+    },
+    {
+      "name": "Save local draft",
+      "passed": true
+    },
+    {
+      "name": "Link demonstration reference",
+      "passed": true
+    },
+    {
+      "name": "Generate local report",
+      "passed": true
+    },
+    {
+      "name": "Separate preview storage",
+      "passed": true
+    },
+    {
+      "name": "No external executable resources",
+      "passed": true
+    }
+  ],
+  "execution": "V8 simulated DOM memory and static checks",
+  "characters": 144226
+}

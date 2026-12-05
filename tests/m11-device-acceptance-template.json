@@ -1,0 +1,147 @@
+{
+  "sourceCommit": "537f60a9c2e3999d7ddc548e1b21e995bed9cd17",
+  "deviceMetadata": {},
+  "criteria": [
+    {
+      "id": "M11-01",
+      "criterion": "Native Safari keyboard navigation and focus",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-02",
+      "criterion": "iPhone responsive interface",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-03",
+      "criterion": "iPad portrait and landscape",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-04",
+      "criterion": "Mac Safari and Dock installation",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-05",
+      "criterion": "iOS/iPadOS Home Screen installation",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-06",
+      "criterion": "Complete shell cache and offline reopening",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-07",
+      "criterion": "Local storage retention and warnings",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-08",
+      "criterion": "Touch and external keyboard access",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-09",
+      "criterion": "Local Files export and import",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-10",
+      "criterion": "User-controlled backup transfer",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-11",
+      "criterion": "Background interruption and recovery",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-12",
+      "criterion": "Airplane-mode cold startup",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-13",
+      "criterion": "Physical-device acceptance",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    },
+    {
+      "id": "M11-14",
+      "criterion": "Update with private data retained",
+      "macSafari": "NOT_TESTED",
+      "macDock": "NOT_TESTED",
+      "iPhoneHomeScreen": "NOT_TESTED",
+      "iPadHomeScreen": "NOT_TESTED",
+      "evidence": [],
+      "decision": "OPEN"
+    }
+  ],
+  "formalApproval": "PENDING"
+}

@@ -1,0 +1,13 @@
+# M09 Phase 3 — functional gap closure
+
+Candidate 1.0.0-rc.4. Develop only; tested base bcbb14bd6135376557a5ab7aff51803dcf61be16. No deployment. Live Pages RC1 unchanged. Original data and specification preserved.
+
+## Implemented
+- Each attached file lists linked notes. Removing one link retains the shared file, removing the last link deletes its evidence record, bytes and manifest reference. Explicit confirmation, current note/evidence revision guards, dependent-record checks, and completed-note content guard. Existing report snapshots and external backups are unchanged. Deleting a file removes its own revision rows because the existing schema prohibits dangling revision references; the note retains the deletion revision. Not secure erasure of browser disk blocks. Existing private backup restores deleted bytes; export before removal if retention is needed.
+- Added company source-record draft, classification register draft, public technology-name register draft. All eight template entry points now generate drafts and use existing edit/approval/export flows. Company draft preserves name and country as printed, source page/row, and source ID; no identity or attendance promotion. Classification register uses owner taxonomy and existing association counts, not inferred mappings. Product register uses existing registered product names and source provenance; current dataset contains zero registered products and classification associations, so unknowns remain explicit. These are bounded report implementations, not full final-report acceptance or comprehensive product profiles. No new source facts acquired.
+
+## Tests
+M02 51, M04 36, M06 controller 31, M07 controller 42 = 160; M05 25, M06 UI 11, M07 UI 23, build 4 = 63; hosted 17. Total 240/240. Earlier intermediate 62 checks excluded from this count. V8 extracted functions, actual staged dataset, simulated DOM/memory storage and in-memory generation. Native browser, IndexedDB, print, offline and physical-device testing not run. No claim of full functional acceptance. Hosted review artifact is isolated at review/v1-rc4/index.html; no source records embedded. Source redistribution remains unresolved and existing public repository history may expose original files. No newly published source material.
+
+## Remaining
+29 partial, 4 blocked, 1 missing, 0 formal AT closed. Source rights, verified maps, native offline/device acceptance, complete reporting/capture/record workflows and other approved acceptance criteria remain open. No changes to main, gh-pages or Render. NO-GO final release until mandatory gates satisfied.

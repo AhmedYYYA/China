@@ -1,0 +1,6 @@
+// GitHub Pages /China/ only. Cache the published HTML shell, never imported data.
+const PREFIX="tvp-china-shell-",CACHE=PREFIX+"1.0.0-rc.4",SCOPE=new URL(self.registration.scope),SHELL=new URL("index.html",SCOPE).href;
+function shellRequest(request){if(request.method!=="GET"||request.mode!=="navigate")return false;const u=new URL(request.url);return u.origin===SCOPE.origin&&(u.pathname===SCOPE.pathname||u.pathname===new URL(SHELL).pathname)&&(!u.search||u.search==="?local=1");}
+self.addEventListener("install",event=>{event.waitUntil((async()=>{const response=await fetch(SHELL,{cache:"reload",credentials:"omit"});if(!response.ok||!response.headers.get("content-type")?.includes("text/html"))throw Error("Invalid shell response");const cache=await caches.open(CACHE);await cache.put(SHELL,response);})());});
+self.addEventListener("activate",event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);await self.clients.claim();})());});
+self.addEventListener("fetch",event=>{if(!shellRequest(event.request))return;event.respondWith((async()=>{try{const response=await fetch(event.request);if(response.ok)return response;throw Error("Shell request failed");}catch{const cache=await caches.open(CACHE);return await cache.match(SHELL)||Response.error();}})());});

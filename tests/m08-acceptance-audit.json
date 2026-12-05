@@ -1,6 +1,6 @@
 {
   "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
-  "candidate": "1.0.0-rc.3",
+  "candidate": "1.0.0-rc.4",
   "date": "2026-12-04",
   "dataset": "0.5.0-staging",
   "statuses": {
@@ -108,7 +108,9 @@
       "phase3Evidence": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
       "phase3Update": "Existing saved draft can link a previously saved reference. Binary attachments, distinct capture forms and native reopen acceptance remain open.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Private PDF/PNG/JPEG attachment can be added to a saved standalone draft from the Knowledge Centre; draft completion accepts linked evidence. Full differentiated capture, context linkage and native reopen remain open."
+      "m09Phase2Update": "Private PDF/PNG/JPEG attachment can be added to a saved standalone draft from the Knowledge Centre; draft completion accepts linked evidence. Full differentiated capture, context linkage and native reopen remain open.",
+      "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
+      "m09Phase3Update": "Attachment links may be removed from standalone saved notes. Completed attachment-only note cannot lose last content. Full capture and native tests remain open."
     },
     {
       "requirement": "FR-010",
@@ -124,7 +126,9 @@
       "phase3Evidence": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
       "phase3Update": "Reusable registered reference metadata shares one record across multiple standalone notes with bidirectional links and revision history; duplicates rejected; private backup round trip passed. Binary bytes, attachment MIME/signature/permissions and native persistence remain unimplemented/unverified.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Bounded binary data in private JSON workspace, SHA-256 and signature checks, one stored asset reused across drafts, byte download and backup roundtrip demonstrated in simulation. File type signature checks are not full format validation/malware detection. Native IndexedDB, real browser file handling, deletion/detachment and performance remain open."
+      "m09Phase2Update": "Bounded binary data in private JSON workspace, SHA-256 and signature checks, one stored asset reused across drafts, byte download and backup roundtrip demonstrated in simulation. File type signature checks are not full format validation/malware detection. Native IndexedDB, real browser file handling, deletion/detachment and performance remain open.",
+      "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
+      "m09Phase3Update": "Selective attachment unlinking and final-link deletion implemented with confirmation, revision guards, manifest cleanup and restore regression. Shared bytes retained until last link. Revisions of deleted entities removed per schema; linked note records deletion. Native storage and full evidence acceptance pending."
     },
     {
       "requirement": "FR-011",
@@ -172,7 +176,9 @@
       "m09Evidence": "tests/m09-controller-results.json; tests/m09-ui-build-results.json",
       "m09Update": "Manual reviewed-excerpt export implemented: copy eligible section, edit, explicitly confirm, export only reviewed text; original report immutable. No automatic redaction, other templates or native print acceptance.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Report includes local attachment evidence IDs, not bytes; RC2 manually reviewed excerpt workflow integrated in hosted RC3. Five templates remain. Native print/PDF acceptance remains open."
+      "m09Phase2Update": "Report includes local attachment evidence IDs, not bytes; RC2 manually reviewed excerpt workflow integrated in hosted RC3. Five templates remain. Native print/PDF acceptance remains open.",
+      "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
+      "m09Phase3Update": "All eight template entry points now generate editable local drafts. Company source-record summary, descriptive classification register, and public technology-name register added. Actual staged package has no registered product rows or classification associations; no unsupported associations inferred. Full approved final-report contents, broader linked context, print/device acceptance remain open."
     },
     {
       "requirement": "FR-015",
@@ -224,7 +230,9 @@
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
       "continuationUpdate": "Single-read boot and no-overwrite-on-read-failure tests passed in memory; native recovery and binary/legacy migration remain open.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Validated private JSON backup includes exact attachment bytes; corrupted attachment backup rejected without mutation. Old empty-asset backups remain compatible. Older app versions cannot read new nonempty attachment backups. Native and legacy acceptance open."
+      "m09Phase2Update": "Validated private JSON backup includes exact attachment bytes; corrupted attachment backup rejected without mutation. Old empty-asset backups remain compatible. Older app versions cannot read new nonempty attachment backups. Native and legacy acceptance open.",
+      "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
+      "m09Phase3Update": "Backup before and after deletion tested in memory, including restoration of deleted bytes from older backup; native restore and migration acceptance remain open."
     },
     {
       "requirement": "FR-019",
@@ -326,7 +334,9 @@
       "m09Evidence": "tests/m09-controller-results.json; tests/m09-ui-build-results.json",
       "m09Update": "Separate excerpt export omits original report metadata and source register by construction; explicit review and confirmation required; free text may still contain sensitive content. No native network/security acceptance.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Checksums, byte bounds, type signatures, restricted rights metadata, explicit retention confirmation, no inline rendering, download as octet-stream, no embedded private data; signature validation is not malware scanning; native security/network review open."
+      "m09Phase2Update": "Checksums, byte bounds, type signatures, restricted rights metadata, explicit retention confirmation, no inline rendering, download as octet-stream, no embedded private data; signature validation is not malware scanning; native security/network review open.",
+      "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
+      "m09Phase3Update": "Local deletion confirmation and stale-revision checks added; no new source data embedded in hosted candidate. Historical snapshots and exported backups not erased by deletion. Full native security review remains open."
     },
     {
       "requirement": "FR-027",
@@ -352,7 +362,9 @@
       "m09Evidence": "tests/m09-controller-results.json; tests/m09-ui-build-results.json",
       "m09Update": "209 current regression checks executed; no full formal acceptance closure. Final production release not authorised until gates satisfied.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "232 current regression checks executed; no full formal acceptance closure. Final release still blocked."
+      "m09Phase2Update": "232 current regression checks executed; no full formal acceptance closure. Final release still blocked.",
+      "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
+      "m09Phase3Update": "240 checks executed in this increment; no formal AT closure."
     },
     {
       "requirement": "FR-029",
@@ -368,7 +380,9 @@
       "m09Evidence": "tests/m09-controller-results.json; tests/m09-ui-build-results.json",
       "m09Update": "Source register and manifest rechecked: staging-only, redistribution rights not established for REF-023–025. No publication clearance or source changes.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Source register and staging-only manifest rechecked; source redistribution rights remain unestablished. No data publication approval or source dataset changes."
+      "m09Phase2Update": "Source register and staging-only manifest rechecked; source redistribution rights remain unestablished. No data publication approval or source dataset changes.",
+      "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
+      "m09Phase3Update": "Original source dataset unchanged; new report drafts explicitly preserve source status. Redistribution clearance not established."
     },
     {
       "requirement": "FR-030",
@@ -455,13 +469,14 @@
     "phase2Continuation": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
     "phase3": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
     "m09": "tests/m09-controller-results.json; tests/m09-ui-build-results.json",
-    "m09Phase2": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json"
+    "m09Phase2": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
+    "m09Phase3": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json"
   },
   "release": "NO-GO",
   "browser": "NOT RUN: administrator navigation policy",
   "ownerGate": "PENDING",
   "previousTestedBase": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
-  "phase": "M09 Phase 2 — attachment and hosted integration increment",
+  "phase": "M09 Phase 3 — permitted functional gap closure",
   "phase2Checks": {
     "foundation": 33,
     "finalTargeted": 116,
@@ -542,5 +557,17 @@
     ],
     "liveVersion": "1.0.0-rc.1",
     "releaseGate": "NO-GO"
+  },
+  "phase3": {
+    "testedBase": "bcbb14bd6135376557a5ab7aff51803dcf61be16",
+    "passed": 240,
+    "failed": 0,
+    "controller": 160,
+    "interfaceBuild": 63,
+    "hosted": 17,
+    "scope": "Actual V8 controller and simulated UI/memory adapter; in-memory build; static worker syntax; no native browser, actual offline, device or full acceptance execution",
+    "candidatePath": "review/v1-rc4/index.html",
+    "release": "NO-GO",
+    "liveVersion": "1.0.0-rc.1"
   }
 }

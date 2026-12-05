@@ -70,3 +70,6 @@ Implemented manual reviewed-excerpt export and protected section editing; 209/20
 
 ## M09 Phase 2 — 1.0.0-rc.3
 Private PDF/PNG/JPEG attachments, byte validation, reuse, local download and backup/restore implemented; manual excerpt export and prior hosted local import/resume integrated. 232/232 executed controller, simulated UI/build and hosted checks. No new source data or private files embedded. 34 acceptance requirements retained, 29 partial, 4 blocked, 1 missing, 0 closed. Native browser/device/offline and full acceptance outstanding. Develop only; main, gh-pages and Render unchanged. See docs/M09_PHASE2_FUNCTIONAL.md.
+
+## M09 functional gap closure — 1.0.0-rc.4
+Selective attachment unlink/delete with shared-file retention, and all eight local report template entry points implemented. 240/240 executed checks (160 controller, 63 simulated interface/build, 17 hosted candidate); native browser and formal acceptance pending. No new source data embedded in hosted shell, no inferred product or classification records. 29 partial, 4 blocked, 1 missing; 0 formal AT closed. Main, gh-pages and Render unchanged. See docs/M09_PHASE3_FUNCTIONAL.md.

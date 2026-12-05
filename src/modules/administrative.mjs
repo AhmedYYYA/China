@@ -33,7 +33,7 @@ function applyAdministrativeCommand(workspace,pub,command,now){
  return w;
 }
 
-const ADMIN_REPORT_TYPES=["daily","meeting","gap","executive","final"];
+const ADMIN_REPORT_TYPES=["daily","company","classification","technology-register","meeting","gap","executive","final"];
 function applyKnowledgeCommand(workspace,pub,command,now,snapshotRevision){
  const w=COPY(workspace),r=w.records,event=pub.records.exhibitions.find(x=>x.id===pub.eventId),c=command;
  if(!event||!c||typeof c!=="object")throw Error("invalid knowledge command");
@@ -64,22 +64,60 @@ function applyKnowledgeCommand(workspace,pub,command,now,snapshotRevision){
  const asset=make("assets",c.id+"-A",{mime:c.mime,byteLength:b.length,sha256:hash,originalFilename:name,rightsStatus:"restricted",storageScope:"private",dataChunks:c.dataChunks});
  w.manifest.assetIds.push(asset.id);const e=make("evidence",c.id,{kind:c.mime==="application/pdf"?"publication":"photo",title:txt(name,500,true),description:"Local attachment; user confirmed permission to retain privately; not verified or cleared for sharing.",capturedAt:now,sourceId:null,assetId:asset.id,linkedEntityIds:[n.id],permissionStatus:"restricted",verificationStatus:"unverified"});change("visitRecords",n,{evidenceIds:[...n.evidenceIds,e.id]},"Local private attachment linked");break;}
  case "reuseAttachment":{const n=note(c.noteId),e=by("evidence",c.evidenceId);if(n.status!=="draft"||!e.assetId||e.sourceId!==null||n.evidenceIds.includes(e.id)||e.linkedEntityIds.includes(n.id))throw Error("saved attachment and different draft required");validateAttachmentRecord(by("assets",e.assetId));if(!e.linkedEntityIds.every(id=>note(id).evidenceIds.includes(e.id)))throw Error("attachment requires linkage review");change("evidence",e,{linkedEntityIds:[...e.linkedEntityIds,n.id]},"Existing private attachment reused");change("visitRecords",n,{evidenceIds:[...n.evidenceIds,e.id]},"Private attachment linked");break;}
+ case "detachAttachment":{
+ const n=note(c.noteId),e=by("evidence",c.evidenceId);
+ if(c.confirmed!==true||c.noteRevision!==n.revision||c.evidenceRevision!==e.revision||!e.assetId||!e.linkedEntityIds.includes(n.id)||!n.evidenceIds.includes(e.id))throw Error("explicit confirmation and current attachment link required");
+ const asset=by("assets",e.assetId),remaining=e.linkedEntityIds.filter(id=>id!==n.id),links=n.evidenceIds.filter(id=>id!==e.id);
+ if(n.status==="complete"&&!links.length&&!n.questionAnswerIds.length&&!(n.summary??"").trim()&&!(n.observation??"").trim())throw Error("completed note must retain content");
+ if(!remaining.length){
+  if(["answers","findings","gaps"].some(k=>r[k].some(x=>(x.evidenceIds??[]).includes(e.id))))throw Error("attachment has additional dependent records");
+  if([...r.evidence,...r.findings].some(x=>x.id!==e.id&&x.linkedEntityIds.some(id=>id===e.id||id===asset.id)))throw Error("attachment has additional linked records");
+ }
+ change("visitRecords",n,{evidenceIds:links},remaining.length?"Private attachment unlinked; shared file retained":"Last private attachment link removed; stored file deleted");
+ if(remaining.length)change("evidence",e,{linkedEntityIds:remaining},"Private attachment unlinked");
+ else{
+  r.evidence=r.evidence.filter(x=>x.id!==e.id);r.assets=r.assets.filter(x=>x.id!==asset.id);
+  w.manifest.assetIds=w.manifest.assetIds.filter(id=>id!==asset.id);
+  // Revisions for deleted entities cannot remain in the current schema. The note revision records the removal.
+  r.workspaceRevisions=r.workspaceRevisions.filter(x=>!(x.entityType==="assets"&&x.entityId===asset.id||x.entityType==="evidence"&&x.entityId===e.id));
+ }
+ break;}
  case "gap":make("gaps",c.id,{subject:txt(c.subject,500,true),companyId:null,classificationCodes:[],reason:txt(c.reason??""),priority:choice(c.priority,["high","medium","low"]),owner:txt(c.owner??""),dueDate:due(c.dueDate??null),evidenceIds:[],status:"open",closureReason:""});break;
  case "gapStatus":{const g=by("gaps",c.id);if(g.companyId!==null||g.classificationCodes.length)throw Error("general administrative gap required");const transitions={open:["requested","closed"],requested:["received","open","closed"],received:["under_review","requested","closed"],under_review:["closed","requested"],closed:["open"]};const status=choice(c.status,transitions[g.status]);const reason=status==="closed"?txt(c.reason,12000,true):"";change("gaps",g,{status,closureReason:reason},"Administrative gap status changed");break;}
  case "followUp":{const g=c.gapId?by("gaps",c.gapId):null;if(g&&(g.companyId!==null||g.classificationCodes.length))throw Error("general gap required");make("followUps",c.id,{gapId:g?.id??null,companyId:null,action:txt(c.action,12000,true),owner:txt(c.owner??""),dueDate:due(c.dueDate??null),status:"open",notes:txt(c.notes??"")});break;}
  case "followStatus":{const f=by("followUps",c.id);if(f.companyId!==null)throw Error("general follow-up required");const transitions={open:["in_progress","closed","cancelled"],in_progress:["closed","cancelled","open"],closed:["open"],cancelled:["open"]};change("followUps",f,{status:choice(c.status,transitions[f.status])},"Administrative follow-up status changed");break;}
  case "report":{const reportType=choice(c.reportType,ADMIN_REPORT_TYPES),lang=choice(c.language,["en","ar"]),l=(en,ar)=>lang==="ar"?ar:en,day=c.date?due(c.date):null;if(reportType==="daily"&&(!day||day<event.startDate||day>event.endDate))throw Error("daily report requires event date");if(reportType!=="daily"&&day)throw Error("date scope only for daily report");
+ const p=pub.records,company=reportType==="company"?p.sourceRows.find(x=>x.id===c.sourceRowId&&x.eventId===event.id):null,category=reportType==="classification"?p.classifications.find(x=>x.code===c.classificationCode):null;
+ if(reportType==="company"&&!company||reportType==="classification"&&!category)throw Error("select a registered report scope");
+ if(reportType!=="company"&&c.sourceRowId||reportType!=="classification"&&c.classificationCode)throw Error("report scope does not match template");
+ const scope=day??(company?"source row "+company.id:category?"classification "+category.code:"event administrative workspace");
+
  const localDay=instant=>{const p=new Intl.DateTimeFormat("en-CA",{timeZone:event.timeZone,year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date(instant));return ["year","month","day"].map(k=>p.find(x=>x.type===k).value).join("-");};
  const sourceIds=new Set(),sections=[],add=(title,body)=>{if(typeof body!=="string")throw Error("invalid report section");if(body.length<=12000){sections.push({title,body});return;}let offset=0,part=1;while(offset<body.length){let end=Math.min(offset+12000,body.length);if(end<body.length&&/[\uD800-\uDBFF]/.test(body[end-1]))end--;sections.push({title:title+" ("+part++ +")",body:body.slice(offset,end)});offset=end;}},rows=r.visitRecords.filter(n=>n.eventId===event.id&&n.visitId===null&&n.participationId===null&&(!day||localDay(n.recordedAt)===day)); 
  const appointments=r.appointments.filter(a=>a.eventId===event.id&&a.participationId===null&&a.locationId===null&&a.visitId===null&&(!day||a.date===day));
  add(l("Identity and limitations","الهوية والقيود"),"© 2026 Ahmed Younis Alhammadi\n"+event.nameEn+"\n"+l("Dataset","البيانات")+": "+pub.datasetVersion+"\n"+l("Source workspace revision","مراجعة مساحة العمل")+": "+snapshotRevision+"\n"+l("Private administrative draft; source attendance and map verification remain unresolved. Personal statements are not independently verified.","مسودة إدارية خاصة؛ الحضور والمخططات قيد التحقق. الملاحظات الشخصية ليست حقائق متحققة.")+(day?"\n"+day+"\n"+l("Notes filtered by event-local recording date.","الملاحظات مصفاة بتاريخ التسجيل المحلي للمعرض."):""));
  const lines=(a,fn)=>a.length?a.map(fn).join("\n"):l("No records.","لا توجد سجلات.");
- if(reportType!=="gap")add(l("General appointments","المواعيد العامة"),lines(appointments,a=>a.id+" | "+a.date+" "+a.startTime+" | "+a.title+" | "+a.status));
+ if(["daily","meeting","executive","final"].includes(reportType))add(l("General appointments","المواعيد العامة"),lines(appointments,a=>a.id+" | "+a.date+" "+a.startTime+" | "+a.title+" | "+a.status));
  if(["daily","executive","final"].includes(reportType))add(l("Personal notes — unverified","الملاحظات الشخصية — غير متحققة"),lines(rows,n=>{const refs=n.evidenceIds.map(id=>by("evidence",id)).filter(e=>e.kind==="reference"&&e.sourceId);for(const e of refs)sourceIds.add(e.sourceId);const linkedAnswers=n.questionAnswerIds.map(id=>by("answers",id));for(const ans of linkedAnswers)ans.sourceIds.forEach(id=>sourceIds.add(id));return n.id+" ["+n.status+"] "+n.title+"\n"+(n.summary??"")+"\n"+(n.observation??"")+"\n"+refs.map(e=>e.id+" / "+e.sourceId).join(", ")+"\n"+n.evidenceIds.map(id=>by("evidence",id)).filter(e=>e.assetId).map(e=>e.id+" / local attachment (bytes excluded)").join(", ")+"\n"+linkedAnswers.map(ans=>ans.id+" / "+ans.sourceIds.join(", ")).join("\n");}));
  if(["gap","executive","final"].includes(reportType)){add(l("Outstanding administrative information","المعلومات الإدارية المعلقة"),lines(r.gaps.filter(g=>g.companyId===null&&!g.classificationCodes.length),g=>g.id+" | "+g.subject+" | "+g.status+" | "+(g.dueDate??l("Unknown","غير معلوم"))));add(l("Follow-up actions","إجراءات المتابعة"),lines(r.followUps.filter(f=>f.companyId===null),f=>f.id+" | "+f.action+" | "+f.status+" | "+(f.dueDate??l("Unknown","غير معلوم"))));}
  if(["executive","final"].includes(reportType))add(l("General question records — unverified","سجلات الأسئلة العامة — غير متحققة"),lines(r.answers.filter(a=>{const q=by("questions",a.questionId);return q.category==="Q10"&&!q.companyIds.length&&!q.classificationCodes.length;}),a=>{a.sourceIds.forEach(id=>sourceIds.add(id));return a.id+" | "+by("questions",a.questionId).text+" | "+a.status+" | "+(a.text??"")+" | "+a.sourceIds.join(", ");}));
+ if(company){
+ sourceIds.add(company.sourceId);
+ add(l("Source identity — as printed","هوية السجل كما وردت في المصدر"),[company.id,company.companyNameAsPrinted,l("Country / region as printed","الدولة / المنطقة كما وردت")+": "+company.countryRegionAsPrinted,l("Source page / row","صفحة / صف المصدر")+": "+company.sourcePage+" / "+company.rowOnPage,l("Source reference","مرجع المصدر")+": "+company.sourceId,l("Staged directory entry; identity and attendance are not independently verified.","سجل من الدليل المرحلي؛ لم تتحقق الهوية والمشاركة بصورة مستقلة.")].join("\n"));
+ add(l("Personal administrative observations","ملاحظات إدارية شخصية"),l("No linked observations confirmed. Add your own administrative notes here, marked unverified.","لا توجد ملاحظات مرتبطة مؤكدة. أضف ملاحظاتك الإدارية الشخصية هنا بوصفها غير متحققة."));
+ }
+ if(category){
+ const associations=p.classificationAssociations.filter(x=>x.code===category.code);
+ add(l("Classification register","سجل التصنيف"),category.code+" | "+l(category.labelEn,category.labelAr)+"\n"+l("Registered associations (all statuses)","الارتباطات المسجلة بجميع الحالات")+": "+associations.length+"\n"+l("Descriptive taxonomy only. No inferred company classification, operational assessment or coverage claim.","تصنيف وصفي فقط؛ لا استنتاج لتصنيف الشركات أو تقييم عملياتي أو ادعاء تغطية."));
+ add(l("Data limitations","قيود البيانات"),l("Unregistered associations remain unknown. The count reflects the current source package, not the exhibition's complete capabilities.","الارتباطات غير المسجلة تبقى مجهولة. يعكس العدد حزمة المصادر الحالية وليس كامل قدرات المعرض."));
+ }
+ if(reportType==="technology-register"){
+ const items=p.products.filter(x=>p.participations.some(q=>q.companyId===x.companyId&&q.eventId===event.id));
+ add(l("Registered public product names — source status retained","أسماء المنتجات العامة المسجلة — مع الاحتفاظ بحالة المصدر"),lines(items,x=>{const refs=new Set();for(const id of x.evidenceIds){const e=p.publicEvidence.find(q=>q.id===id);if(e?.sourceId)refs.add(e.sourceId);}for(const id of x.assertionIds??[]){const a=p.assertions.find(q=>q.id===id);for(const sid of a?.sourceIds??[])refs.add(sid);}refs.forEach(id=>sourceIds.add(id));return x.id+" | "+x.officialName+" | "+x.recordStatus+" | "+([...refs].join(", ")||l("Source not recorded","المصدر غير مسجل"));}));
+ add(l("Register limitations","قيود السجل"),l("No unregistered product is inferred. Empty records mean that no relevant products have been registered in this package, not that none exist at the exhibition.","لا يُستنتج أي منتج غير مسجل. خلو السجل يعني عدم تسجيل منتجات ذات صلة في هذه الحزمة، وليس عدم وجودها في المعرض."));
+ }
  const sourceText=lines([...sourceIds],id=>id+" | "+pub.records.references.find(x=>x.id===id).title);if(sourceText.length>12000)throw Error("source register exceeds single locked section; use a narrower report");add(l("Source references","المراجع"),sourceText);
- make("reports",c.id,{eventId:event.id,reportType,title:txt(c.title,500,true),scope:day??"event administrative workspace",generatedAt:now,sections,sourceIds:[...sourceIds],status:"draft",snapshotRevision});break;}
+ make("reports",c.id,{eventId:event.id,reportType,title:txt(c.title,500,true),scope,generatedAt:now,sections,sourceIds:[...sourceIds],status:"draft",snapshotRevision});break;}
  case "reportEdit":{const p=by("reports",c.id);if(p.status!=="draft"||p.eventId!==event.id||!ADMIN_REPORT_TYPES.includes(p.reportType))throw Error("editable local draft required");if(!Number.isInteger(c.index)||c.index<=0||c.index>=p.sections.length-1)throw Error("identity and source register are locked");const sections=COPY(p.sections);sections[c.index].body=txt(c.body);change("reports",p,{sections},"Report draft edited; user text unverified");break;}
  case "reportApprove":{const p=by("reports",c.id);if(p.status!=="draft"||p.eventId!==event.id||!ADMIN_REPORT_TYPES.includes(p.reportType)||c.approved!==true)throw Error("explicit draft approval required");change("reports",p,{status:"approved"},"Owner approved local report; not factual verification or publication");break;}
  default:throw Error("unknown knowledge command");

@@ -1,0 +1,259 @@
+{
+  "testedBase": "bcbb14bd6135376557a5ab7aff51803dcf61be16",
+  "version": "1.0.0-rc.4",
+  "scope": "Executed controller and simulated interface tests, actual staged dataset, memory storage; not browser acceptance",
+  "suites": {
+    "controller": [
+      {
+        "name": "Create reusable general question",
+        "passed": true
+      },
+      {
+        "name": "Blank and duplicate questions rejected",
+        "passed": true
+      },
+      {
+        "name": "Save two independent answers",
+        "passed": true
+      },
+      {
+        "name": "Invalid source or answer state rejected",
+        "passed": true
+      },
+      {
+        "name": "Answer editing does not promote verification",
+        "passed": true
+      },
+      {
+        "name": "Inactive question rejects new answer",
+        "passed": true
+      },
+      {
+        "name": "Saved draft accepts linked reference metadata",
+        "passed": true
+      },
+      {
+        "name": "Duplicate source link and unknown note rejected",
+        "passed": true
+      },
+      {
+        "name": "Answer linked bidirectionally to draft",
+        "passed": true
+      },
+      {
+        "name": "Completed note rejects new links",
+        "passed": true
+      },
+      {
+        "name": "Create general gap and due date",
+        "passed": true
+      },
+      {
+        "name": "Invalid due date rejected",
+        "passed": true
+      },
+      {
+        "name": "Gap status sequence and closure reason",
+        "passed": true
+      },
+      {
+        "name": "Follow-up linked and closed",
+        "passed": true
+      },
+      {
+        "name": "Invalid gap link rejected",
+        "passed": true
+      },
+      {
+        "name": "Five local administrative report types generated",
+        "passed": true
+      },
+      {
+        "name": "Report source and uncertainty retained",
+        "passed": true
+      },
+      {
+        "name": "Report edits preserve identity and source register",
+        "passed": true
+      },
+      {
+        "name": "Explicit approval and locked approved report",
+        "passed": true
+      },
+      {
+        "name": "Arabic report and daily date validation",
+        "passed": true
+      },
+      {
+        "name": "Local export contains selected report only",
+        "passed": true
+      },
+      {
+        "name": "Backup round trip preserves knowledge history",
+        "passed": true
+      },
+      {
+        "name": "Public source package unchanged",
+        "passed": true
+      },
+      {
+        "name": "No binary assets or public promotions",
+        "passed": true
+      },
+      {
+        "name": "Reference-only saved note can complete without invented text",
+        "passed": true
+      },
+      {
+        "name": "Reference metadata can be reused without duplication",
+        "passed": true
+      },
+      {
+        "name": "Reused reference and bidirectional links survive backup",
+        "passed": true
+      },
+      {
+        "name": "Long report sections split without dropping text or unlocking sources",
+        "passed": true
+      },
+      {
+        "name": "Reviewed excerpt contains only explicit text and does not mutate report",
+        "passed": true
+      },
+      {
+        "name": "Reviewed excerpt rejects blank, oversized and unconfirmed exports",
+        "passed": true
+      },
+      {
+        "name": "SHA-256 known vector",
+        "passed": true
+      },
+      {
+        "name": "Private PDF and PNG signature fixtures attach to a saved note",
+        "passed": true
+      },
+      {
+        "name": "Attachment permission, signature and duplicate guards",
+        "passed": true
+      },
+      {
+        "name": "One stored asset reused across two drafts",
+        "passed": true
+      },
+      {
+        "name": "Attachment bytes survive backup; corruption rejected without mutation",
+        "passed": true
+      },
+      {
+        "name": "Public package and reports do not contain attachment bytes",
+        "passed": true
+      },
+      {
+        "name": "Declined or stale attachment removal leaves workspace intact",
+        "passed": true
+      },
+      {
+        "name": "Removing one link retains shared bytes and the other note",
+        "passed": true
+      },
+      {
+        "name": "Last link removes bytes, manifest entry and associated revisions; backup restores them",
+        "passed": true
+      },
+      {
+        "name": "Completed attachment-only note cannot lose its final content",
+        "passed": true
+      }
+    ],
+    "ui": [
+      {
+        "name": "Six knowledge tabs and original capture form render",
+        "passed": true
+      },
+      {
+        "name": "Create local draft from existing capture workflow",
+        "passed": true
+      },
+      {
+        "name": "Question input survives tab switch and saves",
+        "passed": true
+      },
+      {
+        "name": "Independent answer saves with source",
+        "passed": true
+      },
+      {
+        "name": "Reference links to draft note",
+        "passed": true
+      },
+      {
+        "name": "Gap and linked follow-up creation",
+        "passed": true
+      },
+      {
+        "name": "History search shows escaped note and excludes nonmatching query",
+        "passed": true
+      },
+      {
+        "name": "History status, source and date filters combine without modifying notes",
+        "passed": true
+      },
+      {
+        "name": "Generate and edit saved report",
+        "passed": true
+      },
+      {
+        "name": "Dirty report blocks export and print until saved or explicitly discarded",
+        "passed": true
+      },
+      {
+        "name": "Report view uses CSP-compatible classes, not inline style attributes",
+        "passed": true
+      },
+      {
+        "name": "Declined approval leaves report draft",
+        "passed": true
+      },
+      {
+        "name": "Approved local report and explicit export",
+        "passed": true
+      },
+      {
+        "name": "Manual excerpt review and local export omit original report metadata",
+        "passed": true
+      },
+      {
+        "name": "Print contains selected report only",
+        "passed": true
+      },
+      {
+        "name": "Private CSV protects formulas and metadata-only export omits title and text",
+        "passed": true
+      },
+      {
+        "name": "Reload declined preserves unsaved note",
+        "passed": true
+      },
+      {
+        "name": "Reset with wrong backup is rejected; matching backup requires confirmation and restores cleanly",
+        "passed": true
+      },
+      {
+        "name": "Existing reference can be reused from the bilingual interface",
+        "passed": true
+      },
+      {
+        "name": "Attach, reuse and download a private file through interface",
+        "passed": true
+      },
+      {
+        "name": "Attachment removal controls preserve shared files and confirm final deletion",
+        "passed": true
+      },
+      {
+        "name": "Language toggle and all six workspaces retained",
+        "passed": true
+      }
+    ]
+  }
+}

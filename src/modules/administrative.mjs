@@ -159,7 +159,8 @@ function localReportExport(p){return JSON.stringify({type:"private-administrativ
 function searchPersonalHistory(records,publicRecords,filters={}){
  const text=String(filters.query??"").trim().slice(0,500).toLocaleLowerCase();
  const dateValid=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x+"T00:00:00Z"))&&new Date(x+"T00:00:00Z").toISOString().slice(0,10)===x;
- const from=filters.from??"",to=filters.to??"",status=filters.status??"all",source=filters.source??"all",mode=filters.mode??"all",linked=filters.linked??"all";
+ const from=filters.from??"",to=filters.to??"",status=filters.status??"all",source=filters.source??"all",mode=filters.mode??"all",linked=filters.linked??"all",appointmentLink=filters.appointmentLink??"all";
+ if(!["all","linked","unlinked"].includes(appointmentLink))throw Error("invalid appointment link filter");
  if(!["all","quick","structured","detailed"].includes(mode)||!["all","attachment","reference","answer","unlinked"].includes(linked))throw Error("invalid history filter");
  if(from&&!dateValid(from)||to&&!dateValid(to)||from&&to&&from>to)throw Error("invalid history date range");
  if(!["all","draft","complete"].includes(status))throw Error("invalid history status");
@@ -169,12 +170,14 @@ function searchPersonalHistory(records,publicRecords,filters={}){
  function dateFor(n){const event=events.get(n.eventId);if(!event)return null;let fmt=formatters.get(event.timeZone);if(!fmt){fmt=new Intl.DateTimeFormat("en-CA",{timeZone:event.timeZone,year:"numeric",month:"2-digit",day:"2-digit"});formatters.set(event.timeZone,fmt);}const p=fmt.formatToParts(new Date(n.recordedAt));return ["year","month","day"].map(k=>p.find(x=>x.type===k).value).join("-");}
  return records.visitRecords.filter(n=>{
   if(n.visitId!==null||n.participationId!==null||status!=="all"&&n.status!==status||mode!=="all"&&n.captureMode!==mode)return false;
+  const ap=appointments.get(n.administrativeAppointmentId),personalAppointment=!!ap&&ap.eventId===n.eventId&&ap.participationId===null&&ap.visitId===null&&ap.locationId===null;
+  if(appointmentLink==="linked"&&!personalAppointment||appointmentLink==="unlinked"&&personalAppointment)return false;
   const es=n.evidenceIds.map(id=>evidence.get(id)).filter(Boolean),as=n.questionAnswerIds.map(id=>answers.get(id)).filter(Boolean);
   if(linked==="attachment"&&!es.some(e=>e.assetId)||linked==="reference"&&!es.some(e=>e.sourceId)||linked==="answer"&&!as.length||linked==="unlinked"&&(es.length||as.length))return false;
   const ids=new Set();for(const id of n.evidenceIds){const e=evidence.get(id);if(e?.sourceId)ids.add(e.sourceId);}for(const id of n.questionAnswerIds){for(const sid of answers.get(id)?.sourceIds??[])ids.add(sid);}
   if(source!=="all"&&!ids.has(source))return false;
   const day=dateFor(n);if((from||to)&&(!day||from&&day<from||to&&day>to))return false;
-  const ap=appointments.get(n.administrativeAppointmentId);return !text||[n.id,n.title,ap?.id,ap?.title,ap?.date,n.summary,n.observation,n.purpose,n.administrativeOutcome,n.followUp,n.eventId,n.recordedAt,day,...ids,...[...ids].map(id=>refs.get(id)?.title),...es.flatMap(e=>[e.id,e.title,e.description]),...as.flatMap(a=>[a.id,a.text,records.questions.find(q=>q.id===a.questionId)?.text])].some(v=>String(v??"").toLocaleLowerCase().includes(text));
+  return !text||[n.id,n.title,personalAppointment?ap.id:null,personalAppointment?ap.title:null,personalAppointment?ap.date:null,n.summary,n.observation,n.purpose,n.administrativeOutcome,n.followUp,n.eventId,n.recordedAt,day,...ids,...[...ids].map(id=>refs.get(id)?.title),...es.flatMap(e=>[e.id,e.title,e.description]),...as.flatMap(a=>[a.id,a.text,records.questions.find(q=>q.id===a.questionId)?.text])].some(v=>String(v??"").toLocaleLowerCase().includes(text));
  }).slice().sort((a,b)=>b.recordedAt.localeCompare(a.recordedAt)||a.id.localeCompare(b.id));
 }
 

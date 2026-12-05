@@ -1,0 +1,7 @@
+# M09 Phase 13 — personal documentation history filtering
+
+Base 82655ab2804fd8d886b4a91fdd7c868e39bf0924. Develop only; no deployment. Added independent bilingual personal-appointment link filter (all / linked / no available link), preserving existing evidence, answer, source, status and date filtering. Personal appointment links must match note event and general appointment scope. Linked record identifiers appear in history results. Existing note and recovery fixes remain integrated. No schema or dataset changes.
+
+Actual V8 execution with source-free RC10 seed and memory storage: 11/11 targeted checks, 42/42 M06 and 45/46 M07. One M07 source-grounded report test threw on an undefined source record because the source-free fixture contains no such records. It remains unresolved/unverified, not passed. Total 98/99 executed checks. Deterministic integrated build generated in memory (194026 characters); syntax and presence of prior fixes checked. UI inspected statically. No native browser, full staged dataset, physical-device acceptance, deployment or tracked RC10 artifact rebuild. Existing Phase 11 local build script can generate the current modules; its local output is not a published release.
+
+No acceptance status changed: 30 partial, 4 blocked, 0 closed. Additional component evidence for FR-030. Full acceptance and source redistribution gates remain open. No production release.

@@ -1,0 +1,90 @@
+{
+  "phase": 13,
+  "base": "82655ab2804fd8d886b4a91fdd7c868e39bf0924",
+  "scope": "Actual extracted application functions executed in V8; source-free review seed, memory storage; UI inspection and build parsing only",
+  "targeted": {
+    "passed": 11,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "Default history retains both notes",
+        "passed": true
+      },
+      {
+        "name": "Linked filter returns only personal appointment note",
+        "passed": true
+      },
+      {
+        "name": "Unlinked filter returns only standalone note",
+        "passed": true
+      },
+      {
+        "name": "Independent evidence filter retains semantics",
+        "passed": true
+      },
+      {
+        "name": "Query and status combine with appointment filter",
+        "passed": true
+      },
+      {
+        "name": "Invalid filter rejected",
+        "passed": true
+      },
+      {
+        "name": "Nonpersonal or cross-event fixture cannot match appointment filter",
+        "passed": true
+      },
+      {
+        "name": "Read-only filtering preserves snapshot",
+        "passed": true
+      },
+      {
+        "name": "UI filter and reset wiring present",
+        "passed": true
+      },
+      {
+        "name": "Build parses and includes prior fixes",
+        "passed": true
+      },
+      {
+        "name": "Deterministic source-free build",
+        "passed": true
+      }
+    ]
+  },
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 45,
+    "failed": 1,
+    "failures": [
+      {
+        "name": "Three source-grounded report templates generated without inventing records",
+        "error": "Cannot read properties of undefined (reading 'id')",
+        "disposition": "Fixture requires a source record absent in source-free seed; not accepted or counted as passed."
+      }
+    ]
+  },
+  "build": {
+    "portableCharacters": 194026,
+    "deterministic": true,
+    "syntax": true,
+    "priorCorrectionsIncluded": true,
+    "published": false
+  },
+  "acceptance": {
+    "total": 34,
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0,
+    "release": "NO-GO"
+  },
+  "limitations": [
+    "No native browser or IndexedDB execution",
+    "No full staged dataset regression",
+    "Tracked RC10 artifact unchanged",
+    "No rights or formal acceptance closure"
+  ]
+}

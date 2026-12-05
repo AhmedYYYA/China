@@ -1,0 +1,9 @@
+# M09 Phase 10 — Increment 1: administrative note content protection
+
+Base: 7cff6d2affcfd6ff495a66cc0a7b6482f331e10b. Develop only; no deployment.
+
+Reproduced a stale-form overwrite in the original controller. Existing-note form now carries a snapshot of eight editable content fields, captured when opened and refreshed after successful save. The controller rejects mismatching or malformed supplied snapshots before mutation. Metadata-only attachment changes do not invalidate the content snapshot. Legacy direct-save calls without a snapshot remain compatible; this is not a universal enforcement claim.
+
+Executed 11 targeted checks against extracted original and modified controller in V8 with synthetic records and a JSON-copy adapter, plus static UI checks and syntax parsing: original defect reproduced; current edit succeeds; stale edit and completion rejected; malformed snapshot rejected; refreshed edit succeeds; evidence metadata preserved; legacy direct save compatible; original state unchanged; UI snapshot wiring present; UI source parses. All passed. Added a reproducible Node regression script; its assertions were exercised in equivalent isolated V8 tests, not run as a complete Node module in this session.
+
+Native environment probe: Chromium launched successfully, but both file:// and HTTP loopback navigation returned ERR_BLOCKED_BY_ADMINISTRATOR. Local git ls-remote failed DNS resolution. No bypass attempted. Native browser, IndexedDB, physical device, complete offline and consolidated regression not executed. Existing generated RC10 artifact not rebuilt; this is a source increment only, not a new release candidate. No formal acceptance closures; FR-009, FR-025, FR-031 remain partial. Existing approval and source redistribution gates remain open. No dataset, requirements, visual design, main, deployment or release changes intended.

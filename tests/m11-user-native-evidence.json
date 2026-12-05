@@ -1,0 +1,17 @@
+{
+  "sourceCommit": "a607972754876c500bf86fafdf0ba2766d4dcab0",
+  "source": "User-provided Terminal output; not independently reproduced",
+  "portableSha256": "59b69e0816c319f5fa0c8bd2bac0204e8389b199798bdb0b906836f843ffa950",
+  "engineering": {
+    "sixSuites": "PASS",
+    "exitCode": 0
+  },
+  "webkit": {
+    "startup": "PASS",
+    "tabNavigation": "FAIL",
+    "remaining": "NOT_EXECUTED"
+  },
+  "acceptance": "OPEN",
+  "release": "NO-GO",
+  "changeScope": "Test runner diagnostic only; application and dataset unchanged"
+}

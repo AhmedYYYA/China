@@ -25,3 +25,5 @@
 
 /* RC7 capture and keyboard usability */
 .form>*,.line>*,.dialogtop>*{min-width:0}.form input,.form select,.form textarea{max-width:100%}.form textarea{overflow-wrap:anywhere}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}#note-auto-status{font-size:12px;overflow-wrap:anywhere}#note-recovery-panel:empty{display:none}.tabs{flex-wrap:wrap}.actions button,.tabs button{min-height:44px}.modal-tabs button{min-width:44px} @media(max-width:700px){.dialogtop{flex-wrap:wrap}.mobile-nav{grid-template-columns:repeat(6,minmax(0,1fr))}.mobile-nav button{min-width:0}.form .actions{flex-wrap:wrap}.form .actions button{max-width:100%;overflow-wrap:anywhere}}
+/* M11 keyboard focus: preserve existing layout and normal Tab traversal. */
+#nav:focus-visible,#mobile-nav:focus-visible,#nav button:focus-visible,#mobile-nav button:focus-visible{outline:3px solid #c9b58d;outline-offset:-3px}

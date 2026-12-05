@@ -1,0 +1,95 @@
+{
+  "base": "ca207c9074c464a5ee4b609f5c8e7069af9e6a31",
+  "scope": "Generic application shell keyboard/focus compatibility only",
+  "userReportedBaseline": {
+    "commit": "ca207c9074c464a5ee4b609f5c8e7069af9e6a31",
+    "sha256": "21ec76cb5846d56c56444d8b6877cc676f95bb6377e454b8afee04da59f1971f",
+    "node": "PASS",
+    "chromium": "7/7 PASS",
+    "firefox": "BLOCKED before page load",
+    "webkit": "startup PASS; Tab traversal FAIL"
+  },
+  "checks": [
+    {
+      "name": "Normal Tab not captured",
+      "passed": true
+    },
+    {
+      "name": "Arrow keys move and wrap",
+      "passed": true
+    },
+    {
+      "name": "Home and End select boundaries",
+      "passed": true
+    },
+    {
+      "name": "Navigation entry supports keyboard",
+      "passed": true
+    },
+    {
+      "name": "Native button Enter/Space preserved",
+      "passed": true
+    },
+    {
+      "name": "Mobile horizontal movement respects RTL",
+      "passed": true
+    },
+    {
+      "name": "Desktop horizontal arrows and invalid inputs untouched",
+      "passed": true
+    },
+    {
+      "name": "Focus options fallback",
+      "passed": true
+    },
+    {
+      "name": "Disabled hidden and inert nodes excluded",
+      "passed": true
+    },
+    {
+      "name": "Focus restore prefers original visible navigation region",
+      "passed": true
+    },
+    {
+      "name": "Hidden old navigation falls back to visible counterpart",
+      "passed": true
+    },
+    {
+      "name": "Missing target safely ignored",
+      "passed": true
+    },
+    {
+      "name": "Both navigation landmarks keyboard focusable",
+      "passed": true
+    },
+    {
+      "name": "Bilingual instructions and modal/transaction guards wired",
+      "passed": true
+    },
+    {
+      "name": "Deterministic integrated build",
+      "passed": true
+    },
+    {
+      "name": "No source dataset rows or fictional fixture in build",
+      "passed": true
+    }
+  ],
+  "regression": {
+    "M06": 42,
+    "M07": 46,
+    "totalPassed": 104,
+    "failed": 0
+  },
+  "build": {
+    "characters": 214544,
+    "deterministic": true,
+    "generatedInMemory": true
+  },
+  "limitations": [
+    "V8 extracted function execution and simulated focus objects; not actual WebKit",
+    "Native retest required; no acceptance closure",
+    "No release or data redistribution",
+    "New Node and Python runner entrypoints not executed here"
+  ]
+}

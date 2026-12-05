@@ -1,0 +1,7 @@
+# M11 Phase 1 — Apple keyboard/focus compatibility
+
+Baseline user-supplied macOS evidence for ca207c9074c464a5ee4b609f5c8e7069af9e6a31: full Node runner PASS, Chromium 7/7, Firefox profile setup blocked, WebKit startup PASS and Tab traversal FAIL. Original native results retained. Apple documents Safari keyboard navigation and Tab/Option-Tab settings (https://support.apple.com/guide/safari/keyboard-shortcuts-and-gestures-cpsh003/mac). Root cause not proven.
+
+Generic UI changes: focusable navigation landmarks, scoped arrow/Home/End handling, explicit bilingual instructions, normal Tab and button activation preserved, focus restoration prefers original visible region and rejects hidden/inert/disabled targets, focus options fallback. No dataset, operational functionality, or approved layout changes. New native retest records explicit traversal mode and tests group navigation separately. 104 checks passed in isolated JS; not native Safari verification. No formal closure.
+
+On the authorised Mac, after checkout of the new develop commit, generate a new private candidate with node tests/run-m10-consolidated.mjs ../M11-phase1.html, run node tests/run-m11-focus.mjs, then use tests/run_m11_native.py with --file ../M11-phase1.html --engine webkit --keyboard-mode tab --output ../native-m11-webkit.json. If Tab fails, confirm macOS Keyboard navigation and Safari Advanced settings, and record a separate explicit option-tab diagnostic. No deployment.

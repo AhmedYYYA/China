@@ -1,0 +1,100 @@
+{
+  "base": "5bf85a516da4d2ccd7e9e9612119d7d493c805a4",
+  "scope": "Generic local storage retention and user-controlled private file handling",
+  "cases": [
+    {
+      "name": "Retention check never requests permission",
+      "passed": true
+    },
+    {
+      "name": "Explicit request reports browser decision",
+      "passed": true
+    },
+    {
+      "name": "Memory fallback never requests persistence",
+      "passed": true
+    },
+    {
+      "name": "Denied request remains best effort",
+      "passed": true
+    },
+    {
+      "name": "Missing API does not claim persistence",
+      "passed": true
+    },
+    {
+      "name": "Rejected API result remains unknown",
+      "passed": true
+    },
+    {
+      "name": "Nonboolean API result remains unknown",
+      "passed": true
+    },
+    {
+      "name": "File payload prepared without sending",
+      "passed": true
+    },
+    {
+      "name": "Unavailable or unsupported sharing fails closed",
+      "passed": true
+    },
+    {
+      "name": "Sharing capability exception handled",
+      "passed": true
+    },
+    {
+      "name": "Modern JSON file reader",
+      "passed": true
+    },
+    {
+      "name": "FileReader fallback",
+      "passed": true
+    },
+    {
+      "name": "Oversized file rejected before read",
+      "passed": true
+    },
+    {
+      "name": "Aborted FileReader rejected",
+      "passed": true
+    },
+    {
+      "name": "Backup share payload preserves exact JSON without storage mutation",
+      "passed": true
+    },
+    {
+      "name": "Exported backup remains compatible with existing restore",
+      "passed": true
+    },
+    {
+      "name": "Bilingual explicit retention and backup controls wired",
+      "passed": true
+    },
+    {
+      "name": "No network dependency introduced and build syntax valid",
+      "passed": true
+    },
+    {
+      "name": "Deterministic source-free build",
+      "passed": true
+    }
+  ],
+  "regression": {
+    "M06": 42,
+    "M07": 46,
+    "total": 107,
+    "failed": 0
+  },
+  "build": {
+    "files": 11,
+    "portableCharacters": 224320
+  },
+  "limitations": [
+    "Isolated JavaScript and mocked browser APIs; no actual Safari permissions, Apple Files or share sheet execution",
+    "Persistence request does not guarantee retention; backups remain unencrypted JSON",
+    "No new data schema, encryption or automatic sync",
+    "New Node entrypoint not executed here",
+    "No Phase 1 native retest evidence supplied",
+    "No deployment or source redistribution"
+  ]
+}

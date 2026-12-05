@@ -51,4 +51,30 @@ function openIndexedStore(factory,name=DB_NAME,onInvalidated=()=>{}){
 async function chooseStorage(factory,onInvalidated){
  try{return {store:await openIndexedStore(factory,DB_NAME,onInvalidated),warning:null};}catch(e){return {store:createMemoryStore(),warning:"Persistent storage unavailable: "+e.message+". Export before closing."};}
 }
-export {DB_NAME,DB_VERSION,STORE_NAMES,COPY,emptySnapshot,applyPatch,createMemoryStore,openIndexedStore,chooseStorage};
+// Browser retention is a hint, never an assurance that user data cannot be deleted.
+async function localRetentionStatus(env,kind,request=false){
+ if(kind!=="indexeddb")return "memory";
+ try{
+  const storage=env.navigator?.storage;
+  const method=request?"persist":"persisted";
+  if(typeof storage?.[method]!=="function")return "unsupported";
+  const result=await storage[method]();
+  return result===true?"persistent":result===false?"best-effort":"unknown";
+ }catch{return "unknown";}
+}
+function localBackupFile(env,text,name){
+ if(typeof env.File!=="function"||typeof env.navigator?.share!=="function"||typeof env.navigator?.canShare!=="function")return null;
+ try{
+  const file=new env.File([text],name,{type:"application/json"});
+  const payload={files:[file]};
+  return env.navigator.canShare(payload)===true?payload:null;
+ }catch{return null;}
+}
+async function readLocalJsonFile(file,env){
+ if(!file||!Number.isFinite(file.size)||file.size<0||file.size>134217728)throw Error("Choose a JSON file within the size limit");
+ if(typeof file.text==="function")return await file.text();
+ if(typeof env.FileReader!=="function")throw Error("Local file reading unavailable");
+ return new Promise((resolve,reject)=>{const reader=new env.FileReader();reader.onload=()=>typeof reader.result==="string"?resolve(reader.result):reject(Error("Invalid local file"));reader.onerror=()=>reject(reader.error??Error("Local file reading failed"));reader.onabort=()=>reject(Error("Local file reading cancelled"));try{reader.readAsText(file,"UTF-8");}catch(e){reject(e);}});
+}
+
+export {DB_NAME,DB_VERSION,STORE_NAMES,COPY,emptySnapshot,applyPatch,createMemoryStore,openIndexedStore,chooseStorage,localRetentionStatus,localBackupFile,readLocalJsonFile};

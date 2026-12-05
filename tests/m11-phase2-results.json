@@ -1,0 +1,94 @@
+{
+  "base": "cb5c969542ca94632df4b830e4827bc09745062f",
+  "scope": "Generic Apple install metadata and offline shell; source-free candidate only",
+  "cases": [
+    {
+      "name": "Portable HTML unchanged for identical build ID",
+      "passed": true
+    },
+    {
+      "name": "Apple installation metadata",
+      "passed": true
+    },
+    {
+      "name": "Manifest and local icons",
+      "passed": true
+    },
+    {
+      "name": "apple-touch-icon PNG signature and dimensions",
+      "passed": true
+    },
+    {
+      "name": "icon-192 PNG signature and dimensions",
+      "passed": true
+    },
+    {
+      "name": "icon-512 PNG signature and dimensions",
+      "passed": true
+    },
+    {
+      "name": "All generated scripts parse",
+      "passed": true
+    },
+    {
+      "name": "Deterministic build",
+      "passed": true
+    },
+    {
+      "name": "Source-free seed retained",
+      "passed": true
+    },
+    {
+      "name": "No forced activation",
+      "passed": true
+    },
+    {
+      "name": "Build ID validated",
+      "passed": true
+    },
+    {
+      "name": "Nine shell assets precached in simulated cache",
+      "passed": true
+    },
+    {
+      "name": "Complete shell verified",
+      "passed": true
+    },
+    {
+      "name": "Missing asset not ready",
+      "passed": true
+    },
+    {
+      "name": "Scope root cache hit without network",
+      "passed": true
+    },
+    {
+      "name": "External, unlisted and non-GET requests untouched",
+      "passed": true
+    },
+    {
+      "name": "Failed install removes incomplete candidate cache",
+      "passed": true
+    },
+    {
+      "name": "Client requires matching build and complete cache",
+      "passed": true
+    }
+  ],
+  "regression": {
+    "M06": 42,
+    "M07": 46,
+    "total": 106,
+    "failed": 0
+  },
+  "outputCount": 11,
+  "limitations": [
+    "Isolated V8, mocked URL and cache APIs; native browser not run",
+    "Node builder and PNG inflation verification script not executed here",
+    "User says Phase1 done; no retest output supplied",
+    "Trusted HTTPS and actual installed Apple PWA acceptance outstanding",
+    "Old caches retained; future storage lifecycle management pending",
+    "No deployment or source redistribution"
+  ],
+  "deployment": false
+}

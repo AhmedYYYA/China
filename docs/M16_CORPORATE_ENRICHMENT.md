@@ -1,0 +1,7 @@
+# M16 Phase 2 — general corporate enrichment, batch 1
+
+Partial. Six source-supported general corporate profiles, 1,091 unresolved. Original directory and package unchanged; the corporate overlay matches event, source ID and exact printed name, and is not a canonical legal identity promotion or a new classification. Corporate websites may be parent/group/brand sites and are labelled accordingly. Evidence is original paraphrased general business information and URLs, not copied source assets. All 1,097 original source profiles remain searchable. The directory adds corporate research status and bilingual general-sector search; the overview and sources tabs display reviewed details. No L01–L11 company associations added.
+
+Run node tests/run-m16-corporate.mjs and node tests/run-m16-directory.mjs. Evidence in tests/m16-corporate-results.json: actual V8 checks, simulated DOM, memory storage, in-memory portable and Apple hosted builds. Native browser, full regression, source redistribution permissions and independent legal identity/attendance checks remain open. Corporate research has not been completed for all 1,097.
+
+For a separate private portable review only, run node tests/build-m16-corporate-local.mjs /outside/repo/new-review.html (new file). No existing installation, private notes or service worker is updated. Node builder not executed in this environment. Preserve backups and existing origin; do not replace M15 with this review. Native same-origin update acceptance remains required. Do not deploy or redistribute.

@@ -1,0 +1,109 @@
+{
+  "milestone": "M16 Phase 2 — general corporate profiles, batch 1",
+  "date": "2026-12-05",
+  "baseCommit": "e6cd68596d1f5c5541813854f61744dd065e2930",
+  "sourceRows": 1097,
+  "sourceSupportedCorporateProfiles": 6,
+  "unresolvedCorporateResearch": 1091,
+  "canonicalIdentityPromotions": 0,
+  "classificationAssociationsAdded": 0,
+  "checks": [
+    {
+      "name": "All source records retained; six reviewed corporate references",
+      "passed": true
+    },
+    {
+      "name": "All reviewed rows resolve; no missing bilingual claims or source URLs",
+      "passed": true
+    },
+    {
+      "name": "No corporate data attaches to an unrelated event",
+      "passed": true
+    },
+    {
+      "name": "Changed names and source IDs prevent stale profile matches",
+      "passed": true
+    },
+    {
+      "name": "Status filters conserve full directory",
+      "passed": true
+    },
+    {
+      "name": "Sector search is bilingual; country and research filters combine",
+      "passed": true
+    },
+    {
+      "name": "Unresearched rows have no fabricated corporate information",
+      "passed": true
+    },
+    {
+      "name": "Approved taxonomy and canonical identity links unchanged",
+      "passed": true
+    },
+    {
+      "name": "Portable and Apple hosted candidate build in memory; no runtime network dependency",
+      "passed": true
+    },
+    {
+      "name": "Simulated bilingual directory, status filtering and corporate profile provenance",
+      "passed": true
+    },
+    {
+      "name": "No source dataset mutation",
+      "passed": true
+    }
+  ],
+  "regression": [
+    {
+      "name": "All 1097 unique source records match extracted rows",
+      "passed": true
+    },
+    {
+      "name": "Public contract validation",
+      "passed": true
+    },
+    {
+      "name": "All reference links resolve; no unverified identity promoted",
+      "passed": true
+    },
+    {
+      "name": "Empty source register reports counts not false percentages",
+      "passed": true
+    },
+    {
+      "name": "Missing references distinguished from identity links",
+      "passed": true
+    },
+    {
+      "name": "Every directory profile resolves with source provenance",
+      "passed": true
+    },
+    {
+      "name": "Pagination accounts for all rows once",
+      "passed": true
+    },
+    {
+      "name": "Search and country filters remain functional",
+      "passed": true
+    },
+    {
+      "name": "Approved taxonomy remains unmodified; no associations inferred",
+      "passed": true
+    },
+    {
+      "name": "Portable and hosted build generated; source-only review controls included",
+      "passed": true
+    },
+    {
+      "name": "Simulated UI boots and displays bilingual evidence counts; directory remains navigable",
+      "passed": true
+    },
+    {
+      "name": "Input data unchanged",
+      "passed": true
+    }
+  ],
+  "environment": "V8, actual repository modules; memory storage, simulated DOM, in-memory builds; no native browser",
+  "fullRegression": "not run",
+  "deployment": false
+}

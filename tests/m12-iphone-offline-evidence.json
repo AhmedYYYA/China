@@ -1,0 +1,76 @@
+{
+  "source": "User explicitly confirmed all ten checks passed; submitted checklist also records ten checked items. Not independently instrumented or reproduced.",
+  "reportedDate": "2026-12-05",
+  "reviewBaseline": "7dcdfb5dd13fcf223efa32e509c0aba0c7e06999",
+  "applicationSourceCommit": "537f60a9c2e3999d7ddc548e1b21e995bed9cd17",
+  "candidateScope": "Existing source-free private review PWA",
+  "device": "iPhone",
+  "installationMode": "Home Screen web app",
+  "deviceModel": null,
+  "osVersion": null,
+  "installedBuildFingerprint": null,
+  "checks": [
+    {
+      "name": "Add the application to iPhone Home Screen",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Open the application from its icon",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Confirm application shell is cached",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Create and save a fictional test note",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Enable airplane mode and switch off Wi-Fi",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Completely close the application",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Reopen from Home Screen",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Verify previously saved note",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Create and save another note offline",
+      "status": "PASS",
+      "basis": "User report"
+    },
+    {
+      "name": "Close and reopen to verify both notes",
+      "status": "PASS",
+      "basis": "User report"
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "total": 10
+  },
+  "limitations": [
+    "Installed build fingerprint and device OS version not supplied; do not equate portable SHA-256 to installed PWA fingerprint.",
+    "MacBook HTTPS access previously reported; installed Dock offline test not reported.",
+    "iPad installation and offline checks not reported.",
+    "Backup/import, interruption recovery, update retention, long-term retention and full accessibility not covered by these ten checks.",
+    "Source-free engineering review only; not full dataset or formal production acceptance."
+  ],
+  "deployment": false
+}

@@ -63,10 +63,22 @@ function summarizePrivateReplacement(current,incoming){
  return {collections,totals,metadataChanged:!samePrivateJson(currentMetadata,incomingMetadata)};
 }
 
+// Emergency text export does not depend on storage and cannot overwrite a saved note.
+function exportUnsavedNoteText(form){
+ if(!form||typeof form!=="object")throw Error("note form required");
+ const fields={};
+ for(const [key,max] of [["title",500],["summary",12000],["observation",12000],["purpose",12000],["administrativeOutcome",12000],["followUp",12000]]){
+  const value=form[key]??"";if(typeof value!=="string"||value.length>max)throw Error("invalid unsaved note text");fields[key]=value;
+ }
+ if(!Object.values(fields).some(v=>v.trim()))throw Error("no unsaved text to export");
+ if(!["quick","structured","detailed"].includes(form.captureMode))throw Error("invalid capture mode");
+ return JSON.stringify({kind:"unsaved-personal-note-text",saved:false,importableBackup:false,captureMode:form.captureMode,...fields},null,2);
+}
+
 function createFoundation(store,clock=()=>new Date().toISOString()){
  let state=null;
  const active=()=>{if(!state)throw Error("not initialized");return state;};
- async function reload(){const raw=await store.read();const checked=inspectSnapshot(raw);state=checked;return COPY(state);}
+ async function reload(){const previous=active(),raw=await store.read(),checked=inspectSnapshot(raw);if(checked.revision===0||checked.publicPackage.eventId!==previous.publicPackage.eventId||checked.revision<previous.revision)throw Error("storage reset, event mismatch or revision regression; last validated workspace retained");state=checked;return COPY(state);}
  async function boot(seed){
   requirePackage(seed,"public");
   const raw=await store.read();inspectSnapshot(raw);
@@ -127,4 +139,4 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
   },close(){store.close();}
  };
 }
-export {FOUNDATION_VERSION,requirePackage,newWorkspace,inspectSnapshot,directoryProjection,searchDirectory,createFoundation};
+export {exportUnsavedNoteText,FOUNDATION_VERSION,requirePackage,newWorkspace,inspectSnapshot,directoryProjection,searchDirectory,createFoundation};

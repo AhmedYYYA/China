@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createFoundation,exportUnsavedNoteText} from '../src/core/foundation.mjs';
+import {createMemoryStore,emptySnapshot} from '../src/services/storage.mjs';
+const html=readFileSync(new URL('../review/v1-rc10/index.html',import.meta.url),'utf8');
+const seed=JSON.parse(html.match(/<script type="application\/json" id="seed">([\s\S]*?)<\/script>/)[1]);
+const base=createMemoryStore();let reset=false;
+const app=createFoundation({kind:'memory',read:()=>reset?Promise.resolve(emptySnapshot()):base.read(),commit:(...x)=>base.commit(...x),close:()=>base.close()},()=>'2026-12-05T06:31:00Z');
+await app.boot(seed);const saved=app.snapshot();
+reset=true;await assert.rejects(app.reload(),/storage reset/);assert.deepEqual(app.snapshot(),saved);
+reset=false;assert.deepEqual(await app.reload(),saved);
+const text=JSON.parse(exportUnsavedNoteText({title:'Office receipt',summary:'Unsaved text',captureMode:'quick',id:'ADM-PRIVATE',expectedNoteFields:{title:'old'}}));
+assert.equal(text.saved,false);assert.equal(text.importableBackup,false);assert.equal(text.summary,'Unsaved text');assert.ok(!Object.hasOwn(text,'id'));assert.ok(!Object.hasOwn(text,'expectedNoteFields'));
+assert.throws(()=>exportUnsavedNoteText({captureMode:'quick'}));
+console.log('PASS: reload protection and emergency unsaved text export');

@@ -1,0 +1,97 @@
+{
+  "base": "d9abc5609236e4f176b3573908ae10752918842c",
+  "scope": "Personal note emergency text export and validated local storage reload",
+  "checks": [
+    {
+      "name": "Empty storage reload rejected, validated snapshot preserved",
+      "passed": true
+    },
+    {
+      "name": "Older valid revision reload rejected",
+      "passed": true
+    },
+    {
+      "name": "Different valid workspace event rejected",
+      "passed": true
+    },
+    {
+      "name": "Same revision reload accepted",
+      "passed": true
+    },
+    {
+      "name": "Newer committed revision reload accepted",
+      "passed": true
+    },
+    {
+      "name": "Failed write leaves committed record intact",
+      "passed": true
+    },
+    {
+      "name": "Unsaved text export works without store access",
+      "passed": true
+    },
+    {
+      "name": "Emergency export excludes identifiers and baseline internals",
+      "passed": true
+    },
+    {
+      "name": "Empty export rejected",
+      "passed": true
+    },
+    {
+      "name": "Invalid text rejected",
+      "passed": true
+    },
+    {
+      "name": "Unfinished copy and committed note independent",
+      "passed": true
+    },
+    {
+      "name": "UI export and reload safeguards wired",
+      "passed": true
+    },
+    {
+      "name": "Integrated bundle syntax and recovery protection",
+      "passed": true
+    },
+    {
+      "name": "Deterministic source-free build",
+      "passed": true
+    }
+  ],
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 46,
+    "failed": 0
+  },
+  "total": {
+    "passed": 102,
+    "failed": 0
+  },
+  "initialRun": {
+    "targetedPassed": 13,
+    "targetedFailed": 1,
+    "reason": "Test harness attempted to reassign a constant; corrected and reran."
+  },
+  "build": {
+    "characters": 212179,
+    "deterministic": true,
+    "generatedInMemory": true
+  },
+  "acceptance": {
+    "FR031": "Partial: reload safeguards and storage-independent text export implemented; native interruption and other form recovery remain open",
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0
+  },
+  "limitations": [
+    "Actual isolated JavaScript functions; memory storage, simulated quota fault and static UI inspection",
+    "No native IndexedDB or physical-device testing",
+    "Emergency text export is not a restorable backup; excludes record IDs and links",
+    "Node script added but not executed as complete entrypoint",
+    "Hosted RC10 unchanged; no deployment"
+  ]
+}

@@ -1,0 +1,3 @@
+# M12 — Apple basic offline procedure completion
+
+User confirmed 'all done' after being asked to repeat the iPhone offline installation and restart checks on iPad and MacBook Dock. This is recorded as completion reported by the user for the two additional devices, not independent or itemized pass evidence. The earlier iPhone explicit 10/10 PASS remains separate. The source-free review candidate has not been changed. No actual device metadata or installed fingerprints were supplied. Comprehensive device acceptance, backup/restore, update retention, accessibility, approved dataset and source redistribution gates remain open. No formal criterion closure or deployment.

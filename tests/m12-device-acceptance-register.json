@@ -1,5 +1,5 @@
 {
-  "baseline": "7dcdfb5dd13fcf223efa32e509c0aba0c7e06999",
+  "baseline": "62fcb859126ccd6cbc83f1ba9019d8d6bda422de",
   "evidenceFile": "tests/m12-iphone-offline-evidence.json",
   "originalAcceptance": {
     "partial": 32,
@@ -45,12 +45,13 @@
         "id": "M11-04",
         "criterion": "Mac Safari and Dock installation",
         "macSafari": "NOT_TESTED",
-        "macDock": "NOT_TESTED",
+        "macDock": "USER_REPORTED_COMPLETION",
         "iPhoneHomeScreen": "NOT_TESTED",
         "iPadHomeScreen": "NOT_TESTED",
         "evidence": [],
         "decision": "OPEN",
-        "latestEvidence": "No new native evidence"
+        "latestEvidence": "No new native evidence",
+        "latestDeviceEvidence": "MacBook installed offline procedure reported complete; full Safari/Dock metadata and itemized evidence outstanding."
       },
       {
         "id": "M11-05",
@@ -58,35 +59,38 @@
         "macSafari": "NOT_TESTED",
         "macDock": "NOT_TESTED",
         "iPhoneHomeScreen": "USER_REPORTED_PARTIAL_EVIDENCE",
-        "iPadHomeScreen": "NOT_TESTED",
+        "iPadHomeScreen": "USER_REPORTED_COMPLETION",
         "evidence": [],
         "decision": "OPEN",
         "latestEvidence": "No new native evidence",
-        "iPhoneLatestEvidence": "User reports iPhone Home Screen installation passed; iPad outstanding."
+        "iPhoneLatestEvidence": "User reports iPhone Home Screen installation passed; iPad outstanding.",
+        "latestDeviceEvidence": "iPad installation/offline procedure reported complete; per-check evidence outstanding."
       },
       {
         "id": "M11-06",
         "criterion": "Complete shell cache and offline reopening",
         "macSafari": "NOT_TESTED",
-        "macDock": "NOT_TESTED",
+        "macDock": "USER_REPORTED_COMPLETION",
         "iPhoneHomeScreen": "USER_REPORTED_PARTIAL_EVIDENCE",
-        "iPadHomeScreen": "NOT_TESTED",
+        "iPadHomeScreen": "USER_REPORTED_COMPLETION",
         "evidence": [],
         "decision": "OPEN",
         "latestEvidence": "Portable offline reopen passed; hosted cache untested",
-        "iPhoneLatestEvidence": "User reports shell cached and offline cold restart passed on iPhone; installed Mac and iPad outstanding."
+        "iPhoneLatestEvidence": "User reports shell cached and offline cold restart passed on iPhone; installed Mac and iPad outstanding.",
+        "latestDeviceEvidence": "Installed offline procedures reported complete; per-check cache evidence for iPad and MacBook outstanding."
       },
       {
         "id": "M11-07",
         "criterion": "Local storage retention and warnings",
         "macSafari": "NOT_TESTED",
-        "macDock": "NOT_TESTED",
+        "macDock": "USER_REPORTED_COMPLETION",
         "iPhoneHomeScreen": "USER_REPORTED_PARTIAL_EVIDENCE",
-        "iPadHomeScreen": "NOT_TESTED",
+        "iPadHomeScreen": "USER_REPORTED_COMPLETION",
         "evidence": [],
         "decision": "OPEN",
         "latestEvidence": "Native IndexedDB persistence passed; retention permission untested",
-        "iPhoneLatestEvidence": "User reports two fictional saved notes retained across iPhone restarts; long-term retention and warning/permission checks outstanding."
+        "iPhoneLatestEvidence": "User reports two fictional saved notes retained across iPhone restarts; long-term retention and warning/permission checks outstanding.",
+        "latestDeviceEvidence": "Basic offline persistence procedure reported complete; storage retention/permission checks outstanding."
       },
       {
         "id": "M11-08",
@@ -136,25 +140,27 @@
         "id": "M11-12",
         "criterion": "Airplane-mode cold startup",
         "macSafari": "NOT_TESTED",
-        "macDock": "NOT_TESTED",
+        "macDock": "USER_REPORTED_COMPLETION",
         "iPhoneHomeScreen": "USER_REPORTED_PARTIAL_EVIDENCE",
-        "iPadHomeScreen": "NOT_TESTED",
+        "iPadHomeScreen": "USER_REPORTED_COMPLETION",
         "evidence": [],
         "decision": "OPEN",
         "latestEvidence": "Portable simulated offline restart passed; actual airplane mode untested",
-        "iPhoneLatestEvidence": "User reports airplane mode with Wi-Fi disabled and cold restart passed on iPhone."
+        "iPhoneLatestEvidence": "User reports airplane mode with Wi-Fi disabled and cold restart passed on iPhone.",
+        "latestDeviceEvidence": "Offline restart procedure reported complete; per-device itemization outstanding."
       },
       {
         "id": "M11-13",
         "criterion": "Physical-device acceptance",
         "macSafari": "NOT_TESTED",
-        "macDock": "NOT_TESTED",
+        "macDock": "USER_REPORTED_COMPLETION",
         "iPhoneHomeScreen": "USER_REPORTED_PARTIAL_EVIDENCE",
-        "iPadHomeScreen": "NOT_TESTED",
+        "iPadHomeScreen": "USER_REPORTED_COMPLETION",
         "evidence": [],
         "decision": "OPEN",
         "latestEvidence": "No new native evidence",
-        "iPhoneLatestEvidence": "Ten physical iPhone checks passed by user report; full device matrix outstanding."
+        "iPhoneLatestEvidence": "Ten physical iPhone checks passed by user report; full device matrix outstanding.",
+        "latestDeviceEvidence": "Basic offline procedure completion reported on all three device categories; comprehensive device criteria remain open."
       },
       {
         "id": "M11-14",
@@ -172,5 +178,6 @@
   },
   "formalApproval": "PENDING",
   "release": "NO-GO",
-  "deployment": false
+  "deployment": false,
+  "additionalEvidenceFile": "tests/m12-apple-offline-completion.json"
 }

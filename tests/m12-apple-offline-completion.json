@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-05",
+  "baseline": "62fcb859126ccd6cbc83f1ba9019d8d6bda422de",
+  "source": "User response 'all done' immediately following instruction to repeat installation and offline tests on iPad and installed MacBook Dock application.",
+  "interpretation": "Completion reported for both devices; interpreted in context as successful completion of the requested basic offline test procedure, not a separately itemized or independently verified report.",
+  "devices": [
+    {
+      "device": "iPhone",
+      "mode": "Home Screen",
+      "status": "USER_REPORTED_PASS",
+      "individualChecks": 10,
+      "reference": "tests/m12-iphone-offline-evidence.json"
+    },
+    {
+      "device": "iPad",
+      "mode": "Home Screen",
+      "status": "USER_REPORTED_COMPLETION",
+      "individualChecks": null
+    },
+    {
+      "device": "MacBook",
+      "mode": "Dock",
+      "status": "USER_REPORTED_COMPLETION",
+      "individualChecks": null
+    }
+  ],
+  "limitations": [
+    "No per-check output, device models, OS/browser versions or installed build fingerprints for iPad and MacBook.",
+    "No independent device access.",
+    "Source-free private candidate only.",
+    "Do not infer full accessibility, backup/restore, update, long-term retention or dataset acceptance."
+  ],
+  "release": "NO-GO",
+  "deployment": false
+}

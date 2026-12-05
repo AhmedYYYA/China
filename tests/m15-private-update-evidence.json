@@ -114,5 +114,29 @@
     "No server launch"
   ],
   "release": "NO-GO",
-  "deployment": false
+  "deployment": false,
+  "localPreparation": {
+    "date": "2026-12-05",
+    "source": "User-provided MacBook Terminal output",
+    "runnerCommit": "d5e9a4b43298538ce299c53b5ca0576f5537c64c",
+    "reported": {
+      "mode": "prepare",
+      "baselineAssetsVerified": 11,
+      "updateAssetsVerified": 11,
+      "changedAssets": [
+        "web/sw.js",
+        "web/web-offline.js"
+      ],
+      "buildId": "m11-cc715c535efd69f7949ed382f50281e7e5782b88dd56eace9e331bc166ea6bf9",
+      "portableUnchanged": true,
+      "marker": "M15 UPDATE VERIFIED",
+      "nativeAcceptance": "NOT_EXECUTED",
+      "published": false
+    },
+    "decision": "PASS — local candidate preparation and asset integrity only",
+    "limitations": [
+      "No HTTPS update server launch or installed app update reported.",
+      "Backup/restore and actual data retention remain unverified."
+    ]
+  }
 }

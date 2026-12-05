@@ -1,0 +1,92 @@
+{
+  "base": "42d2720d4d43edc9a63524b925b966664696cf1b",
+  "scope": "Generic local lifecycle signals, existing opt-in recovery flush and offline shell consistency",
+  "cases": [
+    {
+      "name": "Initial visible page does not trigger recovery",
+      "passed": true
+    },
+    {
+      "name": "Visibility hidden and pagehide deduplicated",
+      "passed": true
+    },
+    {
+      "name": "Foreground and pageshow deduplicated",
+      "passed": true
+    },
+    {
+      "name": "Subsequent background cycle recognised",
+      "passed": true
+    },
+    {
+      "name": "Lifecycle cleanup removes listeners",
+      "passed": true
+    },
+    {
+      "name": "Background flush requires existing user-enabled recovery and knowledge workspace",
+      "passed": true
+    },
+    {
+      "name": "Immediate recovery preserves epoch and checkpoint guards",
+      "passed": true
+    },
+    {
+      "name": "Complete cache installs",
+      "passed": true
+    },
+    {
+      "name": "Root cached response remains available",
+      "passed": true
+    },
+    {
+      "name": "Missing known asset fails closed rather than mixing build versions",
+      "passed": true
+    },
+    {
+      "name": "Incomplete cache explicitly reported",
+      "passed": true
+    },
+    {
+      "name": "External and unlisted requests untouched",
+      "passed": true
+    },
+    {
+      "name": "Failed install deletes candidate cache only",
+      "passed": true
+    },
+    {
+      "name": "Readiness rechecked on lifecycle and reconnect signals",
+      "passed": true
+    },
+    {
+      "name": "Update guidance preserves unsaved work and no forced activation",
+      "passed": true
+    },
+    {
+      "name": "Standalone retains offline boundary and deterministic build",
+      "passed": true
+    },
+    {
+      "name": "Generated scripts parse and source-free seed preserved",
+      "passed": true
+    }
+  ],
+  "regression": {
+    "M06": 42,
+    "M07": 46,
+    "total": 105,
+    "failed": 0
+  },
+  "build": {
+    "files": 11,
+    "portableCharacters": 225467
+  },
+  "limitations": [
+    "Isolated JS and simulated browser events/cache; no actual iOS suspension or native PWA restart",
+    "Background save is best effort; OS can suspend before completion",
+    "Missing shell asset returns 503; verified reinstall may be required; no automatic destructive cache reset",
+    "No cryptographic content integrity or physical-device certification",
+    "New Node entrypoint not executed here",
+    "No source redistribution or deployment"
+  ]
+}

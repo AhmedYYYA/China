@@ -1,0 +1,92 @@
+{
+  "base": "cc5be7bd410f4b92aaede30c7dd426d0fd8ce42b",
+  "scope": "Generic responsive presentation and virtual keyboard handling only",
+  "cases": [
+    {
+      "name": "Keyboard-sized reduction while editing detected",
+      "passed": true
+    },
+    {
+      "name": "No keyboard without editable focus",
+      "passed": true
+    },
+    {
+      "name": "Minor browser chrome change ignored",
+      "passed": true
+    },
+    {
+      "name": "Pinch zoom not interpreted as keyboard",
+      "passed": true
+    },
+    {
+      "name": "Normal landscape viewport not interpreted as keyboard",
+      "passed": true
+    },
+    {
+      "name": "Invalid or absent viewport safely ignored",
+      "passed": true
+    },
+    {
+      "name": "Editable controls classified",
+      "passed": true
+    },
+    {
+      "name": "Buttons, readonly and disabled fields excluded",
+      "passed": true
+    },
+    {
+      "name": "Unsupported visual viewport is no-op",
+      "passed": true
+    },
+    {
+      "name": "Viewport listener updates and clears keyboard state",
+      "passed": true
+    },
+    {
+      "name": "Both editions use safe-area viewport and permit pinch zoom",
+      "passed": true
+    },
+    {
+      "name": "Physical left and right safe areas present",
+      "passed": true
+    },
+    {
+      "name": "Touch input size and minimum controls present",
+      "passed": true
+    },
+    {
+      "name": "Compact landscape layout and keyboard conditional rule",
+      "passed": true
+    },
+    {
+      "name": "No network dependency added to portable application",
+      "passed": true
+    },
+    {
+      "name": "Generated JavaScript syntax",
+      "passed": true
+    },
+    {
+      "name": "Deterministic build and source-free fixture",
+      "passed": true
+    }
+  ],
+  "regression": {
+    "M06": 42,
+    "M07": 46,
+    "total": 105,
+    "failed": 0
+  },
+  "build": {
+    "files": 11,
+    "portableCharacters": 220037
+  },
+  "limitations": [
+    "Isolated JavaScript tests and simulated visual viewport; no native rendering or physical devices",
+    "CSS checks are static, not proof of layout correctness",
+    "Virtual keyboard detection is heuristic and browser-dependent",
+    "New Node test not executed as entrypoint",
+    "No Phase1 native retest evidence supplied",
+    "No deployment or data redistribution"
+  ]
+}

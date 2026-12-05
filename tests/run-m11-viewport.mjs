@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {compactKeyboardVisible as k,editableViewportTarget as ed,installCompactKeyboard} from '../src/components/workspaces.mjs';
+assert.ok(k({height:440,scale:1},844,true));
+assert.ok(!k({height:440,scale:1},844,false));
+assert.ok(!k({height:760,scale:1},844,true));
+assert.ok(!k({height:440,scale:1.5},844,true));
+assert.ok(!k({height:390,scale:1},400,true));
+assert.ok(!k(null,844,true));
+assert.ok(ed({tagName:'TEXTAREA'}));
+assert.ok(!ed({tagName:'INPUT',type:'button'}));
+assert.ok(!ed({tagName:'TEXTAREA',readOnly:true}));
+assert.equal(typeof installCompactKeyboard({},{}),'function');
+console.log('PASS: Apple viewport keyboard heuristics');

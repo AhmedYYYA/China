@@ -32,6 +32,24 @@ function workspaceFocusRestore(doc,token){
  return focusWorkspaceElement(preferred??matches[0]);
 }
 
+// Visual viewport heuristic: avoid treating pinch zoom or a normal rotation as a virtual keyboard.
+function compactKeyboardVisible(viewport,layoutHeight,editable){
+ return editable===true&&!!viewport&&Number.isFinite(layoutHeight)&&layoutHeight>0&&Number.isFinite(viewport.height)&&viewport.height>0&&Number.isFinite(viewport.scale)&&Math.abs(viewport.scale-1)<0.05&&layoutHeight-viewport.height>=Math.max(150,layoutHeight*0.22);
+}
+function editableViewportTarget(el){
+ return !!el&&!el.disabled&&!el.readOnly&&(el.isContentEditable===true||el.tagName==="TEXTAREA"||el.tagName==="INPUT"&&["text","search","email","url","tel","password","number","date","time","datetime-local"].includes(el.type));
+}
+function installCompactKeyboard(doc,env){
+ const vv=env.visualViewport;
+ if(!vv||!doc.documentElement?.dataset)return ()=>{};
+ const update=()=>{const root=doc.documentElement;const visible=compactKeyboardVisible(vv,root.clientHeight,editableViewportTarget(doc.activeElement));if(visible)root.dataset.compactKeyboard="true";else delete root.dataset.compactKeyboard;};
+ const later=()=>{if(typeof env.requestAnimationFrame==="function")env.requestAnimationFrame(update);else update();};
+ vv.addEventListener?.("resize",update);vv.addEventListener?.("scroll",update);
+ doc.addEventListener("focusin",later);doc.addEventListener("focusout",later);
+ env.addEventListener?.("resize",later);update();
+ return ()=>{vv.removeEventListener?.("resize",update);vv.removeEventListener?.("scroll",update);doc.removeEventListener?.("focusin",later);doc.removeEventListener?.("focusout",later);env.removeEventListener?.("resize",later);delete doc.documentElement.dataset.compactKeyboard;};
+}
+
 async function startFoundation(doc=document,env=globalThis){
  const by=id=>doc.getElementById(id);
  const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -234,7 +252,8 @@ async function startFoundation(doc=document,env=globalThis){
  env.addEventListener?.("beforeunload",e=>{if(dirtyForms()||app.kind==="memory"||busy){e.preventDefault();e.returnValue="";}});
  env.matchMedia?.("(prefers-color-scheme: dark)").addEventListener?.("change",()=>{if(prefs().theme==="system")theme();});
  if(!invalidated){S.splash=true;by("splash").hidden=false;by("app-shell").inert=true;by("mobile-nav").inert=true;by("splash-skip").focus();env.setTimeout(dismiss,6000);}
- return {act,go,state:()=>({...S}),snapshot:()=>app.snapshot(),model:()=>model,renderResults,close:()=>{stopAutoRecovery();app.close();}};
+ const removeKeyboardListener=installCompactKeyboard(doc,env);
+ return {act,go,state:()=>({...S}),snapshot:()=>app.snapshot(),model:()=>model,renderResults,close:()=>{removeKeyboardListener();stopAutoRecovery();app.close();}};
  }catch(e){by("boot").textContent="Startup blocked / تعذر التشغيل: "+e.message;by("app-shell").inert=true;by("mobile-nav").inert=true;by("splash").hidden=true;say("Stored data has not been overwritten. / لم تُستبدل البيانات المخزنة.",true);return null;}
 }
-export {startFoundation,M05_VERSION,workspaceFocusIndex,workspaceFocusRestore,focusWorkspaceElement};
+export {startFoundation,M05_VERSION,workspaceFocusIndex,workspaceFocusRestore,focusWorkspaceElement,compactKeyboardVisible,editableViewportTarget,installCompactKeyboard};

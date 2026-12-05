@@ -1,0 +1,87 @@
+{
+  "base": "c0e7dbc9593abc2a9c2f71fd4b06e77ea317d683",
+  "version": "1.0.0-rc.9",
+  "execution": "V8 simulated hosted UI, memory storage and static worker checks; not native browser",
+  "checks": [
+    {
+      "name": "Hosted source exclusion",
+      "passed": true
+    },
+    {
+      "name": "CSP and worker version",
+      "passed": true
+    },
+    {
+      "name": "Dataset update disabled",
+      "passed": true
+    },
+    {
+      "name": "Public boot",
+      "passed": true
+    },
+    {
+      "name": "dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "directory renders",
+      "passed": true
+    },
+    {
+      "name": "library renders",
+      "passed": true
+    },
+    {
+      "name": "explorer renders",
+      "passed": true
+    },
+    {
+      "name": "planner renders",
+      "passed": true
+    },
+    {
+      "name": "knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "governance renders",
+      "passed": true
+    },
+    {
+      "name": "Full local directory",
+      "passed": true
+    },
+    {
+      "name": "Appointment created",
+      "passed": true
+    },
+    {
+      "name": "Completed appointment document control",
+      "passed": true
+    },
+    {
+      "name": "Completed appointment note saved",
+      "passed": true
+    },
+    {
+      "name": "Copy is unsaved new form",
+      "passed": true
+    },
+    {
+      "name": "Task correction saved",
+      "passed": true
+    },
+    {
+      "name": "Task removal saved",
+      "passed": true
+    },
+    {
+      "name": "Meeting report contains linked note",
+      "passed": true
+    },
+    {
+      "name": "Original source package unchanged",
+      "passed": true
+    }
+  ]
+}

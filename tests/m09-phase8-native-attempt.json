@@ -1,0 +1,24 @@
+{
+  "status": "blocked",
+  "nativeChecksPassed": 0,
+  "browser": "Chromium 144.0.7559.96",
+  "playwright": "1.57.0",
+  "attempts": [
+    {
+      "target": "synthetic file:// page via actual runner",
+      "status": "BLOCKED",
+      "error": "net::ERR_BLOCKED_BY_ADMINISTRATOR"
+    },
+    {
+      "target": "synthetic loopback HTTP page",
+      "status": "BLOCKED",
+      "error": "net::ERR_BLOCKED_BY_ADMINISTRATOR"
+    }
+  ],
+  "runnerSyntaxCheck": "python -m py_compile passed",
+  "runnerCli": "--help passed",
+  "runnerGitBlob": "e0275139207eb364856130f191027b46df25ed1e",
+  "runnerHashMatchesLocalCopy": true,
+  "clone": "DNS resolution failed",
+  "limitations": "Full RC9 candidate was not loaded in a native browser. No offline, IndexedDB, touch target, keyboard or physical-device result counted as passing. No policy bypass attempted."
+}

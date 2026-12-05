@@ -117,3 +117,6 @@ Differentiated standalone administrative capture, opt-in debounced local note re
 
 ## M09 Phase 7 — 1.0.0-rc.8
 Personal administrative appointment-linked notes, prefilled capture, recovery, history and report integration. 269/269 executed checks (180 controllers, 70 simulated interface/build, 19 hosted). All 34 requirements reviewed; 29 partial, 4 blocked, 1 missing, 0 formal acceptance closed. No native browser tests in this increment. Protected data unchanged. Develop only, no deployment. See docs/M09_PHASE7_FUNCTIONAL.md.
+
+## M09 Phase 8 — 1.0.0-rc.9
+Completed/cancelled administrative appointment documentation, manual copy to unsaved form, revision-guarded checklist correction/removal and meeting reports containing linked notes. 275/275 consolidated checks: 183 controllers, 72 simulated UI/build, 20 hosted. Executable local Playwright runner and private local build helper added; native navigation blocked, zero native acceptance passes. 29 partial, 4 blocked, 1 missing; 0 formal requirements closed. Source and approved requirements/design protected by Git hashes. Develop only; no deployment. See docs/M09_PHASE8_FUNCTIONAL.md.

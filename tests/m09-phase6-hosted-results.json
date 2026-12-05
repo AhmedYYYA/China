@@ -1,0 +1,91 @@
+{
+  "base": "6e70e72cc692991b679b574472720fcab115b58a",
+  "version": "1.0.0-rc.7",
+  "execution": "V8 simulated hosted UI, timer and memory storage; native browser not executed",
+  "checks": [
+    {
+      "name": "Hosted shell retains empty source seed",
+      "passed": true
+    },
+    {
+      "name": "CSP and worker version",
+      "passed": true
+    },
+    {
+      "name": "Public shell boots",
+      "passed": true
+    },
+    {
+      "name": "dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "directory renders",
+      "passed": true
+    },
+    {
+      "name": "library renders",
+      "passed": true
+    },
+    {
+      "name": "explorer renders",
+      "passed": true
+    },
+    {
+      "name": "planner renders",
+      "passed": true
+    },
+    {
+      "name": "knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "governance renders",
+      "passed": true
+    },
+    {
+      "name": "Original local rows retained",
+      "passed": true
+    },
+    {
+      "name": "Detailed fields visible",
+      "passed": true
+    },
+    {
+      "name": "Single debounced timer",
+      "passed": true
+    },
+    {
+      "name": "Automatic recovery copy saved independently",
+      "passed": true
+    },
+    {
+      "name": "Pending recovery cancelled",
+      "passed": true
+    },
+    {
+      "name": "Recovery retains extra fields",
+      "passed": true
+    },
+    {
+      "name": "Detailed note saved",
+      "passed": true
+    },
+    {
+      "name": "Final report includes recorded detail and checklist",
+      "passed": true
+    },
+    {
+      "name": "Keyboard Escape clears profile",
+      "passed": true
+    },
+    {
+      "name": "Hosted public update disabled",
+      "passed": true
+    },
+    {
+      "name": "Public data unchanged",
+      "passed": true
+    }
+  ]
+}

@@ -15,9 +15,10 @@ function newWorkspace(pub,now){
  return requirePackage({schemaVersion:"1.0.0",packageType:"private",datasetVersion:"1.0.0-workspace",createdAt:now,sourceAsOfDate:null,eventId:pub.eventId,records,manifest:{sourceFiles:[],assetIds:[],sourcePackageVersion:null,stage:"workspace",publicationApproved:false,routingApproved:false}},"private",pub);
 }
 function validateNoteRecovery(x,eventId){
- if(!x||Object.getPrototypeOf(x)!==Object.prototype||Object.keys(x).sort().join(",")!=="captureMode,eventId,observation,savedAt,summary,title"||x.eventId!==eventId||!["quick","structured","detailed"].includes(x.captureMode)||typeof x.savedAt!=="string"||!Number.isFinite(Date.parse(x.savedAt)))throw Error("invalid unfinished note recovery");
+ if(!x||Object.getPrototypeOf(x)!==Object.prototype||Object.keys(x).some(k=>!["captureMode","eventId","observation","savedAt","summary","title","purpose","administrativeOutcome","followUp"].includes(k))||x.eventId!==eventId||!["quick","structured","detailed"].includes(x.captureMode)||typeof x.savedAt!=="string"||!Number.isFinite(Date.parse(x.savedAt)))throw Error("invalid unfinished note recovery");
  for(const [k,n] of [["title",500],["summary",12000],["observation",12000]])if(typeof x[k]!=="string"||x[k].length>n)throw Error("invalid unfinished note recovery text");
- if(!x.title.trim()&&!x.summary.trim()&&!x.observation.trim())throw Error("unfinished note recovery is empty");return x;
+ for(const k of ["purpose","administrativeOutcome","followUp"])if(x[k]!==undefined&&(typeof x[k]!=="string"||x[k].length>12000))throw Error("invalid recovery detail");
+ if(![x.title,x.summary,x.observation,x.purpose,x.administrativeOutcome,x.followUp].some(v=>v?.trim()))throw Error("unfinished note recovery is empty");return x;
 }
 function inspectSnapshot(s){
  if(!s||!Number.isSafeInteger(s.revision)||s.revision<0)throw Error("invalid storage revision");
@@ -76,7 +77,7 @@ function createFoundation(store,clock=()=>new Date().toISOString()){
   exportRecovery(){const p=checkpoint();if(!p)throw Error("no current recovery checkpoint");return JSON.stringify(p.workspace,null,2);},
   async undoPrivateReplacement(approved=false){const p=checkpoint();if(approved!==true||!p)throw Error("current checkpoint and explicit approval required");requirePackage(p.workspace,"private",active().publicPackage);return write({privateWorkspace:p.workspace});},
   noteRecoveryInfo(){return active().noteRecovery?COPY(active().noteRecovery):null;},
-  async saveNoteRecovery(form,approved=false){if(approved!==true)throw Error("explicit recovery copy approval required");const s=active(),p=validateNoteRecovery({eventId:s.publicPackage.eventId,savedAt:clock(),title:form.title,summary:form.summary,observation:form.observation,captureMode:form.captureMode},s.publicPackage.eventId);return write({noteRecovery:p});},
+  async saveNoteRecovery(form,approved=false){if(approved!==true)throw Error("explicit recovery copy approval required");const s=active(),p=validateNoteRecovery({eventId:s.publicPackage.eventId,savedAt:clock(),title:form.title,summary:form.summary,observation:form.observation,captureMode:form.captureMode,...Object.fromEntries(["purpose","administrativeOutcome","followUp"].filter(k=>form[k]!==undefined).map(k=>[k,form[k]]))},s.publicPackage.eventId);return write({noteRecovery:p});},
   async discardNoteRecovery(approved=false){if(approved!==true||!active().noteRecovery)throw Error("current recovery copy and explicit approval required");return write({noteRecovery:null});},
   previewPrivate(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
    if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");

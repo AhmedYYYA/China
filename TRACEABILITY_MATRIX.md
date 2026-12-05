@@ -110,3 +110,6 @@ Completed note reopen, confirmed unlinked draft deletion, previous private works
 
 ## M09 Phase 5 — 1.0.0-rc.6
 Atomic previous-workspace recovery checkpoint via optional existing IndexedDB metadata key; explicit unfinished note recovery copy; advanced capture-mode/linked-evidence history filters. 259/259 executed checks: 172 controllers, 67 simulated UI/build, 20 hosted. Chromium native navigation blocked by administrator; no native IndexedDB or offline acceptance claimed. Checkpoint valid until next successful write; recovery text explicitly saved, not automatic journaling. 29 partial, 4 blocked, 1 missing, 0 formal AT closed. Develop only; no deployment. See docs/M09_PHASE5_FUNCTIONAL.md.
+
+## M09 Phase 6 — 1.0.0-rc.7
+Differentiated standalone administrative capture, opt-in debounced local note recovery, extended final administrative report, keyboard focus/Escape and responsive CSS improvements. 266/266 executed checks (176 controllers, 69 simulated interface/build, 21 hosted). Native Chromium blocked before workflow testing. Source/spec blobs unchanged. 29 partial, 4 blocked, 1 missing; 0 formal acceptance requirements closed. Develop only; no deployment. See docs/M09_PHASE6_FUNCTIONAL.md.

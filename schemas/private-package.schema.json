@@ -626,6 +626,18 @@
                 "type": "string",
                 "maxLength": 12000
               },
+              "purpose": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "administrativeOutcome": {
+                "type": "string",
+                "maxLength": 12000
+              },
+              "followUp": {
+                "type": "string",
+                "maxLength": 12000
+              },
               "questionAnswerIds": {
                 "type": "array",
                 "items": {

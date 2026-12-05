@@ -1,0 +1,8 @@
+{
+  "status": "blocked",
+  "nativeChecksCompleted": 0,
+  "environment": "Chromium headless via Playwright; existing isolated loopback synthetic storage harness",
+  "attempt": "Page.goto failed with net::ERR_BLOCKED_BY_ADMINISTRATOR at loopback HTTP origin before workflow test execution",
+  "repositoryClone": "git ls-remote failed DNS resolution",
+  "limitations": "No native transaction, layout, accessibility, offline or actual device checks completed; no policy bypass"
+}

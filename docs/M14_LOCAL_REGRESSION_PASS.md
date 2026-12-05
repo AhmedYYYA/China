@@ -1,0 +1,3 @@
+# M14 — local regression reproduction
+
+On 5 December 2026 the user supplied MacBook Terminal output showing all 17 checks from tests/run-m14-cache-update.mjs passed. The reported check names match the stored M14 simulation evidence exactly. The script was retrieved from develop at 5c9998a3afd79c6d8fd67c34184b15cae8820b8a. The actual local application checkout and Node version were not included. This is a reproducible Node cache simulation, not physical-device update acceptance. No backup/restore or interrupted draft acceptance result has been supplied. The pinned review server and application remain unchanged; no publication or formal release closure.

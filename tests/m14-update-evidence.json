@@ -94,5 +94,39 @@
     "closed": 0
   },
   "release": "NO-GO",
-  "deployment": false
+  "deployment": false,
+  "localReproduction": {
+    "date": "2026-12-05",
+    "source": "User-provided Terminal output",
+    "testFileFromCommit": "5c9998a3afd79c6d8fd67c34184b15cae8820b8a",
+    "passed": 17,
+    "total": 17,
+    "checks": [
+      "old build complete",
+      "old nine assets",
+      "old build response",
+      "failed candidate rejected",
+      "failed candidate cache removed",
+      "old cache intact after failure",
+      "new build complete",
+      "install does not activate or claim",
+      "old worker retains own build",
+      "new worker claims at activation",
+      "new worker serves own build",
+      "activation does not delete old cache",
+      "missing new asset reported",
+      "missing new asset fails without old fallback",
+      "old asset not modified",
+      "external request not intercepted",
+      "unknown asset not intercepted"
+    ],
+    "mode": "SIMULATED_CACHE",
+    "nativeAcceptance": "NOT_EXECUTED",
+    "published": false,
+    "limitations": [
+      "Local checkout application commit and Node version not included in output.",
+      "No independent execution of physical-device update or IndexedDB migration.",
+      "Backup and interrupted-draft checks not explicitly reported."
+    ]
+  }
 }

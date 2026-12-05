@@ -1,0 +1,588 @@
+{
+  "candidateSourceCommit": "03c66db2f832183d6c0f2fa4b53260c0a3fecb8b",
+  "frozenOriginalIVV": "8f524ce2cf304a0910dd33e10a95ef36429687a0",
+  "executed": {
+    "M06": 42,
+    "M07": 46,
+    "remediationScriptAssertions": [
+      10,
+      8,
+      11,
+      5,
+      5,
+      9
+    ],
+    "integration": [
+      {
+        "name": "Corrected personal follow-up retrievable using combined filters",
+        "passed": true
+      },
+      {
+        "name": "Personal note search and revision trail agree",
+        "passed": true
+      },
+      {
+        "name": "Dashboard reflects saved completed note",
+        "passed": true
+      },
+      {
+        "name": "Unfinished text survives controller reload",
+        "passed": true
+      },
+      {
+        "name": "Restore review identifies unfinished recovery and rejects replacement",
+        "passed": true
+      },
+      {
+        "name": "Emergency text export does not modify saved workspace",
+        "passed": true
+      },
+      {
+        "name": "Private review identifies preference correction",
+        "passed": true
+      },
+      {
+        "name": "Reviewed replacement and undo preserve administrative history",
+        "passed": true
+      },
+      {
+        "name": "Public seed unchanged by entire scenario",
+        "passed": true
+      }
+    ],
+    "build": [
+      {
+        "name": "Deterministic full build",
+        "passed": true
+      },
+      {
+        "name": "All six remediation functions in bundle",
+        "passed": true
+      },
+      {
+        "name": "No restricted source rows or synthetic fixture",
+        "passed": true
+      },
+      {
+        "name": "Application JavaScript syntax",
+        "passed": true
+      }
+    ],
+    "totalPassed": 149,
+    "failed": 0
+  },
+  "executionScope": "Actual application functions and extracted six test script bodies executed in isolated V8 with equivalent assertion adapter; not Node subprocesses or native browser",
+  "build": {
+    "characters": 212179,
+    "components": [
+      "portable.html",
+      "web/index.html",
+      "web/app.js",
+      "web/app.css",
+      "web/web-offline.js",
+      "web/sw.js",
+      "web/manifest.webmanifest",
+      "web/icon.svg"
+    ],
+    "deterministic": true,
+    "published": false
+  },
+  "manifest": [
+    {
+      "path": "schemas/m02-contract.mjs",
+      "gitBlobSha": "b72c6a8073c5a92cc74452da6e02c2ea0c0fb59b"
+    },
+    {
+      "path": "src/services/storage.mjs",
+      "gitBlobSha": "369abd83a86e597fd6b21589077dc2076a588cdb"
+    },
+    {
+      "path": "src/modules/administrative.mjs",
+      "gitBlobSha": "6ef86c49280ef5ebd4cabf6e951989f92f7b8bb5"
+    },
+    {
+      "path": "src/core/foundation.mjs",
+      "gitBlobSha": "75fb5c70d59c577777f6feab3d6dd65ceed561f1"
+    },
+    {
+      "path": "src/modules/exhibition.mjs",
+      "gitBlobSha": "35df9c71a4ff2641dade48717261eb1e6ae3bc0d"
+    },
+    {
+      "path": "src/components/workspaces.mjs",
+      "gitBlobSha": "a0325e2497bc5964d81e158c9c45f4aa92baf469"
+    },
+    {
+      "path": "src/core/build.mjs",
+      "gitBlobSha": "f693b6be126103840a9632a1d9da68bc7b428b3a"
+    },
+    {
+      "path": "src/core/build-m05.mjs",
+      "gitBlobSha": "1134eeaf8d34cd51340414f1f7e5a624a21b8f3c"
+    },
+    {
+      "path": "src/styles/workspaces.css",
+      "gitBlobSha": "c4481a046cbdd3de22f2b323cc1d6e9ed1f5285a"
+    },
+    {
+      "path": "review/v1-rc10/index.html",
+      "gitBlobSha": "a6c772ce10b0de49e5a5b4a6a8d4abc840f3d528"
+    }
+  ],
+  "acceptance": {
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0,
+    "release": "NO-GO"
+  },
+  "requirements": [
+    {
+      "requirement": "FR-001",
+      "test": "AT-001",
+      "criterion": "Import a reviewed fixture with aliases and duplicate candidates; count unique participants, compare against authoritative coverage statement; no unverified record labelled confirmed.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Unique canonical identity and authoritative coverage statement not established; staged rows are not verified attendance.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "external",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-002",
+      "test": "AT-002",
+      "criterion": "Check codes/labels/order against baseline; select multiple tags on one sample; verify one master record, correct filter results and non-duplicate visit count.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Baseline labels retained; approved multi-tag and focused associations incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-003",
+      "test": "AT-003",
+      "criterion": "Open basic, enriched and incomplete profiles; expand without duplicating records; verify source, unknown fields and participation vs portfolio distinction.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Basic source profiles retained; reviewed enrichment, identity and portfolio distinction incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-004",
+      "test": "AT-004",
+      "criterion": "Create two fictional events; reuse company across both, verify separate booths and visit history; switching event never mixes schedules.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Two-event switching and isolation not demonstrated.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-005",
+      "test": "AT-005",
+      "criterion": "Load a rights-cleared test floor plan; select hall/booth, pan/zoom, show revision and public route; unknown scale/location clearly flagged; closed/unverified path not shown as verified.",
+      "status": "Blocked",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Rights-cleared interactive maps, verified geometry and native map acceptance unavailable.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "blocked",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-006",
+      "test": "AT-006",
+      "criterion": "Use generic visitor fixtures, verify manual ordering, user-approved proposal, durations, fixed times, route availability and overflow reasons.",
+      "status": "Partial",
+      "phase14Evidence": "M06 personal appointment regression only; no broader scheduling claim.",
+      "remainingGap": "Manual personal appointment comparison added; full hybrid visitor scheduling, fixed visit handling and feasibility acceptance remain open.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-007",
+      "test": "AT-007",
+      "criterion": "Test adjacent and overlapping appointments, out-of-hours and cancellation; fixed times preserved and infeasibility visible.",
+      "status": "Partial",
+      "phase14Evidence": "M06 and Phase 14 guarded personal status updates; full criterion remains open.",
+      "remainingGap": "Approval revalidates current pending personal appointment and existing overlap rules; access windows and complete feasibility not established.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-008",
+      "test": "AT-008",
+      "criterion": "Simulate delay, cancellation, new stop and manual current position; compare proposal with original; reject leaves original untouched; accept preserves completed history.",
+      "status": "Partial",
+      "phase14Evidence": "M06 reviewed personal appointment regression only.",
+      "remainingGap": "Personal pending appointment original/proposed comparison, reject without mutation and explicit approval tested. Full dynamic replanning, new-stop handling and manual position acceptance are not implemented.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-009",
+      "test": "AT-009",
+      "criterion": "Create each capture type, navigate away and resume; prefill linked context; attach permitted evidence; persist after reopen.",
+      "status": "Partial",
+      "phase14Evidence": "M06 draft and linked personal documentation regressions; prior Phase 10–12 changes bundled.",
+      "remainingGap": "Prior general appointment-linked notes and three modes retained; native reopen and remaining linked capture cases unverified.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Synthetic saved note and separate recovery copy retained across controller reload.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-010",
+      "test": "AT-010",
+      "criterion": "Attach one valid image and document to two records; verify metadata, one stored asset, export/restore and rejection of unsafe content.",
+      "status": "Partial",
+      "phase14Evidence": "M07 synthetic private attachment checks; native persistence outstanding.",
+      "remainingGap": "Prior attachment reuse, metadata, byte restoration and unsafe-content rejection tests retained; full native persistence acceptance unverified.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-011",
+      "test": "AT-011",
+      "criterion": "Create Q01–Q10 examples, assign same question twice, record independent answer states; verify search and reuse.",
+      "status": "Partial",
+      "phase14Evidence": "M07 general administrative question tests only.",
+      "remainingGap": "General Q10 only; full Q01–Q10 independent assignment/answer acceptance incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-012",
+      "test": "AT-012",
+      "criterion": "Import competing claims; preserve both, compare source scope and revision; approve a correction with reviewer/date; no silent overwrite.",
+      "status": "Partial",
+      "phase14Evidence": "M07 local record reference and revision tests only.",
+      "remainingGap": "Source references and audit history retained; competing assertions and reviewed correction workflow incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "Local administrative corrections with rationale and revisions implemented; full source-claim correction acceptance open."
+    },
+    {
+      "requirement": "FR-013",
+      "test": "AT-013",
+      "criterion": "Create gap, transition open→requested→received→under review→closed with rationale; filter by event and due date.",
+      "status": "Partial",
+      "phase14Evidence": "M07 general administrative gap lifecycle tests.",
+      "remainingGap": "General gap lifecycle retained; event/due-date filtering acceptance incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "Local due-date and status filters and corrections implemented; cross-event/native acceptance open."
+    },
+    {
+      "requirement": "FR-014",
+      "test": "AT-014",
+      "criterion": "Generate each report with confirmed and unverified test claims; source references, unknowns, private redaction, print/PDF and edit/snapshot verified.",
+      "status": "Partial",
+      "phase14Evidence": "M07 46/46 with fictional fixture, including previously failing reporting test; no real source acceptance.",
+      "remainingGap": "Eight report templates and linked administrative content retained; all approved content, native print and privacy acceptance incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "M07 46/46 repeated with synthetic stationery fixture; no real source acceptance.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-015",
+      "test": "AT-015",
+      "criterion": "Import invalid, conflicting and valid packages; preview diff; reject bad entries; approve valid transaction; confirm quality indicators and revision rollback.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Import validation, preview summaries and rollback retained; full field-level conflict approval incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "Private replacement comparison and revision guard implemented; broader field-level public conflict acceptance open."
+    },
+    {
+      "requirement": "FR-016",
+      "test": "AT-016",
+      "criterion": "Switch languages and themes in each view; inspect direction, labels, ARIA, mixed names and dates; choices persist; no missing dictionary keys.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Arabic/English and theme simulation passes; comprehensive native label, direction and accessibility verification outstanding.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-017",
+      "test": "AT-017",
+      "criterion": "Install web edition and cache chosen dataset; disconnect; restart and perform search/map/planner/capture/export; portable edition separately with zero network.",
+      "status": "Blocked",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Previous environment policy blocked local file and loopback browser navigation; RC10 native execution not attempted. Runner version updated only.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "blocked",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-018",
+      "test": "AT-018",
+      "criterion": "Export data+assets; restore clean instance; verify IDs, relationships and bytes; malformed/unsupported import rejected; confirm scoped reset and recovery.",
+      "status": "Partial",
+      "phase14Evidence": "M06/M07 memory backup round trips only.",
+      "remainingGap": "Controller backup and restoration tested; clean native instance, asset persistence and physical-device recovery not accepted.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "New clean memory controller restores committed note from private backup.",
+      "consolidatedRemediation": "Private restore and undo verified in memory; native asset persistence open."
+    },
+    {
+      "requirement": "FR-019",
+      "test": "AT-019",
+      "criterion": "Inspect exactly one HTML, inline style/script, no forbidden resources; test file:// in supported browsers and actual devices; unsupported environments documented.",
+      "status": "Partial",
+      "phase14Evidence": "Deterministic source-free build; not a native portable acceptance.",
+      "remainingGap": "Deterministic portable build checks pass; native file:// supported-browser and physical-device matrix outstanding.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Deterministic source-free HTML generated in memory; native file navigation blocked.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-020",
+      "test": "AT-020",
+      "criterion": "Build with base path, cache and version manifest; verify CI and owner approval before deploy; test public/private boundaries and rollback.",
+      "status": "Partial",
+      "phase14Evidence": "Local build only; no hosted candidate or release.",
+      "remainingGap": "Build evidence retained; CI, deployment rollback, publication and owner release approvals outstanding.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "external",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-021",
+      "test": "AT-021",
+      "criterion": "Measure transition within 5–7 sec; skip immediately; simulate boot failure and JS-disabled view; useful content/error, never blank screen.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Simulated splash, skip and no-script behavior tested; actual timing and native failure accessibility outstanding.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-022",
+      "test": "AT-022",
+      "criterion": "Check known fixture results including zero denominator, date filters and selected vs completed; all three contexts preserve access.",
+      "status": "Partial",
+      "phase14Evidence": "Checklist completion integrity improved; complete KPI acceptance outstanding.",
+      "remainingGap": "Existing administrative metrics retained; complete context and date/denominator acceptance incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "Local note/checklist denominator and date controls implemented; broader criterion/native acceptance open."
+    },
+    {
+      "requirement": "FR-023",
+      "test": "AT-023",
+      "criterion": "Execute UX01–15; desktop/iPad/mobile, card/table/map modes; actual usability and keyboard test, owner approves high-fidelity design.",
+      "status": "Partial",
+      "phase14Evidence": "Static UI wiring checked, no browser interaction tested.",
+      "remainingGap": "Current form comparison and rejection paths tested in simulated interface; actual keyboard/device usability and owner approval outstanding.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-024",
+      "test": "AT-024",
+      "criterion": "Use synthetic two-zone plan; unsupported transfer stays unknown; changed revision flags impacted locations; user can manually find booth without fake route.",
+      "status": "Blocked",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Rights-cleared multi-zone map and verified transfer/revision behavior unavailable.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "blocked",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-025",
+      "test": "AT-025",
+      "criterion": "Update dataset while private visits/notes exist; verify IDs, history and content unchanged; conflicting removals flagged; rollback test.",
+      "status": "Partial",
+      "phase14Evidence": "Stale status and checklist update rejection without mutation; native update tests open.",
+      "remainingGap": "Stale edit approval rejection and preservation of other records tested; full native dataset-update/rollback acceptance incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "Private restore transaction guard and undo verified; full dataset native update/rollback open."
+    },
+    {
+      "requirement": "FR-026",
+      "test": "AT-026",
+      "criterion": "Inspect network logs, CSP, injection fixtures, formula-safe CSV, export filters and repository package; no private asset or secret in public build.",
+      "status": "Partial",
+      "phase14Evidence": "Fixture excluded from build; no full network/security audit.",
+      "remainingGap": "Static dependency/CSP checks and existing escape/export tests retained; real network, complete security and distribution audit outstanding.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Synthetic stationery fixture excluded from build; syntax verified.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-027",
+      "test": "AT-027",
+      "criterion": "Benchmark on agreed devices with 10k/50k data, test reduced motion, keyboard/focus, 360px layout and contrast, actual iOS/Android offline.",
+      "status": "Blocked",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Native test runner prepared in RC9, updated for RC10; physical-device, contrast, performance and keyboard acceptance outstanding.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "blocked",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-028",
+      "test": "AT-028",
+      "criterion": "Link all requirements to test evidence, assess critical/high defects and score thresholds, verify G01–G06 decisions; block release if any mandatory gate fails.",
+      "status": "Partial",
+      "phase14Evidence": "34 criteria individually reassessed; no owner acceptance or release approval.",
+      "remainingGap": "All 34 original criteria explicitly recorded below; mandatory gates and owner acceptance unmet.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "external",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-029",
+      "test": "AT-029",
+      "criterion": "Check source records and rights manifest; confirm no fabricated location, no unsupported TRL, unknown denominator N/A and field-level evidence.",
+      "status": "Partial",
+      "phase14Evidence": "No source data changes or redistribution; synthetic fixture is test-only.",
+      "remainingGap": "32 protected Git blob hashes unchanged, empty hosted source seed verified; redistribution clearance unresolved.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "external",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-030",
+      "test": "AT-030",
+      "criterion": "Index synthetic linked records; search across fields and verify correct filters, evidence links, historical records and no private leakage.",
+      "status": "Partial",
+      "phase14Evidence": "Phase 13 personal filter retained; M07 history regression passed on fixture.",
+      "remainingGap": "Existing history search and linked administrative retrieval retained; all cross-entity field/filter tests incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "implementation",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "Personal note event filtering and searchable audit history implemented; full criterion remains open."
+    },
+    {
+      "requirement": "FR-031",
+      "test": "AT-031",
+      "criterion": "Simulate denied storage, quota exceeded, interrupted save, stale cache; show accurate state, memory fallback and export, no false saved indicator.",
+      "status": "Partial",
+      "phase14Evidence": "Prior recovery guards bundled and M06/M07 memory checks retained.",
+      "remainingGap": "Existing recovery and storage fault tests retained; native interrupted-session and other form recovery incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Denied/unavailable storage fallback, simulated quota rejection without mutation, retry and recovery reload all passed.",
+      "consolidatedRemediation": "Validated reload and emergency unsaved text export implemented; native interruption and other form recovery open."
+    },
+    {
+      "requirement": "FR-032",
+      "test": "AT-032",
+      "criterion": "Static/code review for single authoritative functions; pure formula tests; dependency lock, schema migration, no duplicate overrides, build reproducibility.",
+      "status": "Partial",
+      "phase14Evidence": "Deterministic build and schema validation; native migration and architecture review open.",
+      "remainingGap": "Deterministic build and prior schema checks pass; complete dependency review, native migration and architecture acceptance incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Reproducible bundle and syntax verified.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-033",
+      "test": "AT-033",
+      "criterion": "Inspect splash, footer, report, README and distribution metadata; exact attribution/slogan; no unauthorised third-party marks.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Existing attribution and slogan unchanged; distribution metadata and native visual/print acceptance incomplete.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "verification",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    },
+    {
+      "requirement": "FR-034",
+      "test": "AT-034",
+      "criterion": "Test event dates vs visitor access, local time zone, unknown hours, conflicting access source; no routing outside verified/confirmed access assumptions.",
+      "status": "Partial",
+      "phase14Evidence": "No new criterion-specific acceptance evidence in this increment; prior gap remains.",
+      "remainingGap": "Staged event dates/time zone retained; visitor access windows and conflicting official access sources not verified.",
+      "decision": "NOT CLOSED",
+      "ownerApproval": "PENDING",
+      "primaryRemainingWork": "external",
+      "newEvidence": "Existing disposition retained; no new criterion-specific closure evidence.",
+      "consolidatedRemediation": "No new closure evidence; original remaining gap retained."
+    }
+  ],
+  "limitations": [
+    "Complete consolidated Node entrypoint not executed here",
+    "No native browser/physical device or full source dataset validation",
+    "Source permissions and formal independent acceptance outstanding",
+    "Tracked hosted RC10 unchanged"
+  ]
+}

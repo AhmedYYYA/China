@@ -1,13 +1,12 @@
 {
   "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
-  "candidate": "0.4.4-knowledge",
+  "candidate": "1.0.0-rc.1",
   "date": "2026-12-04",
   "dataset": "0.5.0-staging",
   "statuses": {
-    "Partial": 28,
+    "Partial": 29,
     "Blocked": 4,
-    "Missing": 1,
-    "Not authorised": 1
+    "Missing": 1
   },
   "closed": 0,
   "requirements": [
@@ -199,7 +198,9 @@
       "phase2Evidence": "tests/m08-phase2-controller.json; tests/m08-phase2-final-results.json",
       "phase2Update": "Committed transaction no longer depends on a second storage read; prior native browser blocker remains, no fresh native offline acceptance.",
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
-      "continuationUpdate": "First boot now adopts validated successful commit without redundant post-commit read. Failed initial reads do not seed or overwrite; native browser/offline acceptance remains blocked."
+      "continuationUpdate": "First boot now adopts validated successful commit without redundant post-commit read. Failed initial reads do not seed or overwrite; native browser/offline acceptance remains blocked.",
+      "rc1Evidence": "tests/v1-rc1-results.json",
+      "rc1Update": "Scoped service worker shell cache implemented and simulated; real offline/browser/physical tests not run."
     },
     {
       "requirement": "FR-018",
@@ -230,12 +231,14 @@
     {
       "requirement": "FR-020",
       "test": "AT-020",
-      "status": "Not authorised",
+      "status": "Partial",
       "implementation": "build.mjs; build-m05.mjs",
       "evidence": "candidate build",
       "gap": "Web edition generated in memory; hosting/CI/distribution and deployed rollback not authorised or verified.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "rc1Evidence": "tests/v1-rc1-results.json",
+      "rc1Update": "Owner authorised GitHub Pages; prior workflow succeeded. RC deployment verification separate. Full acceptance remains open."
     },
     {
       "requirement": "FR-021",
@@ -365,7 +368,9 @@
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
       "continuationUpdate": "First launch and existing workspace boot avoid redundant reads; failed initial read does not trigger write. Native quota/eviction and device durability remain unverified.",
       "phase3Evidence": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
-      "phase3Update": "Phase 2 boot/recovery checks rerun; native IndexedDB and offline reload not verified; unsaved forms remain session-only."
+      "phase3Update": "Phase 2 boot/recovery checks rerun; native IndexedDB and offline reload not verified; unsaved forms remain session-only.",
+      "rc1Evidence": "tests/v1-rc1-results.json",
+      "rc1Update": "Explicit saved local workspace reopen implemented; simulated existing records preserved; native IndexedDB not run."
     },
     {
       "requirement": "FR-032",
@@ -446,5 +451,11 @@
     "failed": 0,
     "scope": "Actual V8 controller and simulated interface checks; memory storage; in-memory build; no native browser."
   },
-  "portableCandidate": "review/m08-phase3/portable.html"
+  "portableCandidate": "review/m08-phase3/portable.html",
+  "githubPages": {
+    "deploymentAuthorised": true,
+    "priorPagesBuild": "success",
+    "rcEvidence": "tests/v1-rc1-results.json",
+    "scope": "Limited hosted interface; full staged package imported locally; shell cache only; native tests pending"
+  }
 }

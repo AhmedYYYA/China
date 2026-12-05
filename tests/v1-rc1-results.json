@@ -1,0 +1,78 @@
+{
+  "base": "640d0622841bc1534974b76814966dbbc933d37c",
+  "checks": [
+    {
+      "name": "No source dataset or private records embedded",
+      "passed": true
+    },
+    {
+      "name": "Resume exact 1097-row saved package and close temporary handle",
+      "passed": true
+    },
+    {
+      "name": "Resume preserves private draft",
+      "passed": true
+    },
+    {
+      "name": "Empty saved workspace requests first import",
+      "passed": true
+    },
+    {
+      "name": "Local dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "Local directory renders",
+      "passed": true
+    },
+    {
+      "name": "Local library renders",
+      "passed": true
+    },
+    {
+      "name": "Local explorer renders",
+      "passed": true
+    },
+    {
+      "name": "Local planner renders",
+      "passed": true
+    },
+    {
+      "name": "Local knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "Local governance renders",
+      "passed": true
+    },
+    {
+      "name": "Actual staged directory retained",
+      "passed": true
+    },
+    {
+      "name": "Worker caches only published shell",
+      "passed": true
+    },
+    {
+      "name": "Worker removes only its old cache",
+      "passed": true
+    },
+    {
+      "name": "Offline simulated shell root",
+      "passed": true
+    },
+    {
+      "name": "Offline simulated shell ?local=1",
+      "passed": true
+    },
+    {
+      "name": "Worker ignores other projects",
+      "passed": true
+    },
+    {
+      "name": "Worker allowed by CSP; no page network API permission",
+      "passed": true
+    }
+  ],
+  "scope": "V8 memory/simulated DOM and simulated service worker with URL fixture, no browser"
+}

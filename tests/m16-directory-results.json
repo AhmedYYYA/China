@@ -1,0 +1,61 @@
+{
+  "milestone": "M16 administrative directory coverage increment",
+  "executed": "2026-12-05",
+  "environment": "V8, actual repository source and source package; memory storage and simulated DOM",
+  "baseCommit": "6c2cbafd9b51d956bac0d26d968ae185611be05a",
+  "checks": [
+    {
+      "name": "All 1097 unique source records match extracted rows",
+      "passed": true
+    },
+    {
+      "name": "Public contract validation",
+      "passed": true
+    },
+    {
+      "name": "All reference links resolve; no unverified identity promoted",
+      "passed": true
+    },
+    {
+      "name": "Empty source register reports counts not false percentages",
+      "passed": true
+    },
+    {
+      "name": "Missing references distinguished from identity links",
+      "passed": true
+    },
+    {
+      "name": "Every directory profile resolves with source provenance",
+      "passed": true
+    },
+    {
+      "name": "Pagination accounts for all rows once",
+      "passed": true
+    },
+    {
+      "name": "Search and country filters remain functional",
+      "passed": true
+    },
+    {
+      "name": "Approved taxonomy remains unmodified; no associations inferred",
+      "passed": true
+    },
+    {
+      "name": "Portable and hosted build generated; source-only review controls included",
+      "passed": true
+    },
+    {
+      "name": "Simulated UI boots and displays bilingual evidence counts; directory remains navigable",
+      "passed": true
+    },
+    {
+      "name": "Input data unchanged",
+      "passed": true
+    }
+  ],
+  "nativeBrowser": "not run",
+  "fullRegression": "not run",
+  "sourceEnrichment": "not performed",
+  "classificationAssociationsAdded": 0,
+  "deployed": false
+}

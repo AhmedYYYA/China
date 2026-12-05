@@ -1,0 +1,7 @@
+# M16 — administrative directory coverage increment
+
+Status: partial; not accepted. Base 6c2cbafd9b51d956bac0d26d968ae185611be05a. All 1,097 extracted directory rows reconcile to the runtime source package; each resolves to its registered reference and source profile. Source REF-025 is user supplied, original authenticity and redistribution rights unresolved. This is structural coverage, not independent company identity or applicability review. All 1,097 canonical identity links remain unresolved; no new classifications, supplier associations or product claims. The existing taxonomy, source records and schema are unchanged.
+
+Added derived directory evidence counts to the existing bilingual library and access to the existing searchable source directory. No publication, release bundle, service worker update, change to main or deployment. The active installed application is unchanged. Run node tests/run-m16-directory.mjs from the repository root for the targeted tests. Tests executed in V8 against actual source and the existing local review package; simulated DOM and memory storage only. Full regression, native offline acceptance, independent identity verification, source rights and release approval remain open. See tests/m16-directory-results.json.
+
+M16 does not certify 100% classification review or corporate enrichment. No operational military capabilities or acquisition assistance is added.

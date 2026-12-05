@@ -1,0 +1,32 @@
+import {readFileSync} from 'node:fs';
+import {validatePackage} from '../schemas/m02-contract.mjs';
+import {createMemoryStore} from '../src/services/storage.mjs';
+import {createFoundation} from '../src/core/foundation.mjs';
+import {directoryReviewSummary,exhibitionModel,sourceProfile,directoryPage} from '../src/modules/exhibition.mjs';
+import {startFoundation} from '../src/components/workspaces.mjs';
+import {M05_MODULES,renderM05} from '../src/core/build-m05.mjs';
+async function runM16Directory(seed,original,modules,css){
+ const checks=[];const check=async(name,fn)=>{try{if(await fn()!==true)throw Error("assertion false");checks.push({name,passed:true});}catch(e){checks.push({name,passed:false,error:e.message});}};
+ const before=JSON.stringify(seed),r=seed.records,byId=new Map(original.map(x=>[x.id,x]));
+ await check("All 1097 unique source records match extracted rows",()=>r.sourceRows.length===1097&&original.length===1097&&byId.size===1097&&new Set(r.sourceRows.map(x=>x.id)).size===1097&&r.sourceRows.every(x=>{const y=byId.get(x.id);return y&&["sourceId","sourcePage","rowOnPage","companyNameAsPrinted","countryRegionAsPrinted"].every(k=>x[k]===y[k])&&x.locationCount===y.publishedLocations.length;}));
+ await check("Public contract validation",()=>validatePackage(seed).ok);
+ await check("All reference links resolve; no unverified identity promoted",()=>{const s=directoryReviewSummary(r);return s.total===1097&&s.sourceLinked===1097&&s.missingReference===0&&s.identityLinked===0&&s.identityUnresolved===1097;});
+ await check("Empty source register reports counts not false percentages",()=>Object.values(directoryReviewSummary({sourceRows:[],references:[]})).every(v=>v===0));
+ await check("Missing references distinguished from identity links",()=>{const s=directoryReviewSummary({references:[{id:"R"}],sourceRows:[{sourceId:"R",canonicalCompanyId:null},{sourceId:"absent",canonicalCompanyId:"C"}]});return s.total===2&&s.sourceLinked===1&&s.missingReference===1&&s.identityLinked===1&&s.identityUnresolved===1;});
+ const app=createFoundation(createMemoryStore(),()=>seed.sourceAsOfDate+"T08:00:00Z");await app.boot(seed);const model=exhibitionModel(app.snapshot());
+ await check("Every directory profile resolves with source provenance",()=>model.rows.length===1097&&model.rows.every(x=>{const p=sourceProfile(model,x.id),y=byId.get(x.id);return p?.sourceId===y.sourceId&&p.page===y.sourcePage&&p.row===y.rowOnPage&&p.identityStatus==="pending";}));
+ await check("Pagination accounts for all rows once",()=>{const all=[];for(let i=0;i<directoryPage(model).pages;i++)all.push(...directoryPage(model,"","all",i).rows.map(x=>x.id));return all.length===1097&&new Set(all).size===1097;});
+ await check("Search and country filters remain functional",()=>directoryPage(model,original[0].id).total===1&&directoryPage(model,"","CHINA").total===945&&directoryPage(model,"__m16_no_match__").total===0);
+ await check("Approved taxonomy remains unmodified; no associations inferred",()=>r.classifications.length===11&&r.classificationAssociations.length===0&&JSON.stringify(seed)===before);
+ await check("Portable and hosted build generated; source-only review controls included",()=>{const b=renderM05(seed,modules,css,"m16-local-review");return b["portable.html"].includes("Directory evidence status")&&b["web/app.js"].includes("directoryReviewSummary")&&b["web/sw.js"].length>0;});
+ const elements=new Map(),listeners={};const el=id=>{if(!elements.has(id))elements.set(id,{id,innerHTML:"",textContent:"",dataset:{},value:"",hidden:false,inert:false,open:false,focus(){},setAttribute(){},showModal(){this.open=true;},close(){this.open=false;}});return elements.get(id);};
+ el("seed").textContent=JSON.stringify(seed);
+ const doc={documentElement:{dataset:{}},getElementById:el,addEventListener:(k,v)=>listeners[k]=v,createElement:()=>({click(){}})};
+ const env={clearTimeout(){},setTimeout(){return 1;},matchMedia:()=>({matches:false,addEventListener(){}}),scrollTo(){},confirm:()=>true};
+ await check("Simulated UI boots and displays bilingual evidence counts; directory remains navigable",async()=>{const api=await startFoundation(doc,env);if(!api)return false;await api.act("skip");api.go("library");const ar=el("main").innerHTML.includes("حالة أدلة الدليل")&&el("main").innerHTML.includes("1,097");await api.act("language");api.go("library");const en=el("main").innerHTML.includes("Directory evidence status");await api.act("nav:directory");return ar&&en&&el("results").innerHTML.includes(original[0].id);});
+ await check("Input data unchanged",()=>JSON.stringify(seed)===before);
+ return checks;
+}
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const result=await runM16Directory(JSON.parse(read('review/private-local-data/exhibition.json')),JSON.parse(read('data/exhibitions/zhuhai-2026/directory-source-rows.json')).rows,M05_MODULES.map(read),read('src/styles/foundation.css')+'\n'+read('src/styles/workspaces.css'));
+console.log(JSON.stringify(result,null,2));if(result.some(x=>!x.passed))process.exitCode=1;

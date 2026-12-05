@@ -1,6 +1,6 @@
 {
   "testedBase": "3818ae221468b890cf6723d5dd467361a67039ca",
-  "candidate": "1.0.0-rc.7",
+  "candidate": "1.0.0-rc.8",
   "date": "2026-12-04",
   "dataset": "0.5.0-staging",
   "statuses": {
@@ -18,7 +18,8 @@
       "evidence": "M02/M05",
       "gap": "1,097 staged rows preserved/searchable; unique canonical identities and official completeness not established.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-002",
@@ -28,7 +29,8 @@
       "evidence": "M02/M05",
       "gap": "Eleven bilingual taxonomy labels and directory access; approved full focused-view associations and multi-tag acceptance not established.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-003",
@@ -38,7 +40,8 @@
       "evidence": "M05",
       "gap": "Source profiles with tabs and explicit unknowns; enriched profile and identity approval incomplete.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-004",
@@ -50,7 +53,8 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
-      "continuationUpdate": "Saved standalone personal history now supports text, date, status and source filtering; cross-event switching remains absent."
+      "continuationUpdate": "Saved standalone personal history now supports text, date, status and source filtering; cross-event switching remains absent.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-005",
@@ -60,7 +64,8 @@
       "evidence": "M05",
       "gap": "Reference status displayed; rights-cleared interactive map and full map acceptance unavailable.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-006",
@@ -70,7 +75,10 @@
       "evidence": "M06",
       "gap": "Standalone personal appointments/checklists only; complete manual/automatic/hybrid workflow not implemented.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Pending personal appointment can open a prefilled structured documentation form; existing scheduling and status handling retained. No complete hybrid visit scheduling claim."
     },
     {
       "requirement": "FR-007",
@@ -80,7 +88,8 @@
       "evidence": "M06",
       "gap": "Adjacent/overlapping appointment and cancellation constraints tested; confirmed access hours and complete feasibility acceptance open.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-008",
@@ -90,7 +99,8 @@
       "evidence": "None",
       "gap": "Dynamic proposal comparison and approval workflow not implemented.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-009",
@@ -116,7 +126,10 @@
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
       "m09Phase5Update": "Explicit unfinished standalone note recovery copy can be saved even without title, exported, opened as a new unsaved form or discarded. No automatic keystroke journaling; linked capture and native acceptance open.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Quick, structured and detailed standalone administrative forms differentiated by optional purpose, administrative outcome and follow-up fields. Existing fields and filled details preserved during mode changes. Linked company/visit capture remains incomplete."
+      "m09Phase6Update": "Quick, structured and detailed standalone administrative forms differentiated by optional purpose, administrative outcome and follow-up fields. Existing fields and filled details preserved during mode changes. Linked company/visit capture remains incomplete.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Optional administrative appointment link added to standalone notes. Explicit selection, prefilled form, revision, backup and recovery tested. General appointments only; linked company/visit workflows remain incomplete."
     },
     {
       "requirement": "FR-010",
@@ -134,7 +147,8 @@
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
       "m09Phase2Update": "Bounded binary data in private JSON workspace, SHA-256 and signature checks, one stored asset reused across drafts, byte download and backup roundtrip demonstrated in simulation. File type signature checks are not full format validation/malware detection. Native IndexedDB, real browser file handling, deletion/detachment and performance remain open.",
       "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
-      "m09Phase3Update": "Selective attachment unlinking and final-link deletion implemented with confirmation, revision guards, manifest cleanup and restore regression. Shared bytes retained until last link. Revisions of deleted entities removed per schema; linked note records deletion. Native storage and full evidence acceptance pending."
+      "m09Phase3Update": "Selective attachment unlinking and final-link deletion implemented with confirmation, revision guards, manifest cleanup and restore regression. Shared bytes retained until last link. Revisions of deleted entities removed per schema; linked note records deletion. Native storage and full evidence acceptance pending.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-011",
@@ -144,7 +158,8 @@
       "evidence": "M07",
       "gap": "General Q10 reusable questions/independent answers; other approved question categories and comprehensive search open.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-012",
@@ -154,7 +169,8 @@
       "evidence": "M02/M07",
       "gap": "Source references and local revisions; competing field assertions and reviewer-approved correction workflow incomplete.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-013",
@@ -164,7 +180,8 @@
       "evidence": "M07",
       "gap": "General gaps, status transitions, closure reason and follow-up tested; event/date filtering not demonstrated.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-014",
@@ -186,7 +203,10 @@
       "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
       "m09Phase3Update": "All eight template entry points now generate editable local drafts. Company source-record summary, descriptive classification register, and public technology-name register added. Actual staged package has no registered product rows or classification associations; no unsupported associations inferred. Full approved final-report contents, broader linked context, print/device acceptance remain open.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Final administrative report includes objectives for owner review, staged event overview, administrative task completion and conclusions for owner review; added note fields integrated with existing editable reports. Complete approved content, source associations and native printing remain open."
+      "m09Phase6Update": "Final administrative report includes objectives for owner review, staged event overview, administrative task completion and conclusions for owner review; added note fields integrated with existing editable reports. Complete approved content, source associations and native printing remain open.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Daily/executive/final local administrative reports include linked appointment context; all eight existing templates retained. Full approved content and native print acceptance remain open."
     },
     {
       "requirement": "FR-015",
@@ -196,7 +216,8 @@
       "evidence": "M02/M04/M05",
       "gap": "Validation, review summaries and rollback; full field-level duplicate/conflict resolution and approval not demonstrated.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-016",
@@ -206,7 +227,8 @@
       "evidence": "M05/M07",
       "gap": "Language/theme/preferences exercised; untranslated enums/messages and actual UI accessibility review remain.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-017",
@@ -226,7 +248,8 @@
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
       "m09Phase5Update": "Hosted RC6 retains scoped service worker and versioned cache; native Chromium navigation blocked by administrator before offline tests. No native acceptance claim.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Native Chromium navigation again blocked by administrator; worker cache version advanced only. Offline reload not verified."
+      "m09Phase6Update": "Native Chromium navigation again blocked by administrator; worker cache version advanced only. Offline reload not verified.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-018",
@@ -250,7 +273,10 @@
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
       "m09Phase5Update": "Prior workspace is committed in same transaction as restore/reset via optional v1 meta key; controller restart/reload and compatibility tests passed. One checkpoint, cleared by next successful write. Native IDB and full migration acceptance open.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Old private workspaces accepted by RC7; optional note detail fields added to executable and JSON schemas. Older versions cannot be assumed to read RC7 backups."
+      "m09Phase6Update": "Old private workspaces accepted by RC7; optional note detail fields added to executable and JSON schemas. Older versions cannot be assumed to read RC7 backups.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Optional appointment linkage validated by updated private contract; legacy records remain accepted. Restore rejects nonexistent appointment IDs. Native storage and cross-version acceptance open."
     },
     {
       "requirement": "FR-019",
@@ -264,7 +290,8 @@
       "phase3Evidence": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
       "phase3Update": "Actual generated single-file private engineering candidate committed at review/m08-phase3/portable.html. Static/syntax and source conservation passed; file:// actual browser acceptance remains unverified.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Portable build produced in memory and checked; hosted-style single HTML candidate staged with empty public seed, local import option, separate worker. Native file:// not verified."
+      "m09Phase2Update": "Portable build produced in memory and checked; hosted-style single HTML candidate staged with empty public seed, local import option, separate worker. Native file:// not verified.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-020",
@@ -278,7 +305,8 @@
       "rc1Evidence": "tests/v1-rc1-results.json",
       "rc1Update": "Owner authorised GitHub Pages; prior workflow succeeded. RC deployment verification separate. Full acceptance remains open.",
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
-      "m09Phase2Update": "Hosted RC3 candidate built from updated source modules plus RC1 local loader/worker. No live deployment; previous RC1 remains live. Deployment acceptance open."
+      "m09Phase2Update": "Hosted RC3 candidate built from updated source modules plus RC1 local loader/worker. No live deployment; previous RC1 remains live. Deployment acceptance open.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-021",
@@ -288,7 +316,8 @@
       "evidence": "M03/M05/candidate build",
       "gap": "Six-second timer/skip in simulation, no login, no-script fallback outside inert shell; actual timing and failure accessibility untested.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-022",
@@ -298,7 +327,8 @@
       "evidence": "M05/M06",
       "gap": "Source counts and contexts; complete next-visit metrics and all denominator/date acceptance not demonstrated.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-023",
@@ -310,7 +340,8 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "continuationEvidence": "tests/m08-phase2-continuation-controller.json; tests/m08-phase2-continuation-ui.json",
-      "continuationUpdate": "Bilingual history filters, result count and pagination implemented and simulated; actual device/accessibility acceptance remains open."
+      "continuationUpdate": "Bilingual history filters, result count and pagination implemented and simulated; actual device/accessibility acceptance remains open.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-024",
@@ -320,7 +351,8 @@
       "evidence": "None",
       "gap": "No verified map geometry or multi-zone navigation/revision acceptance.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-025",
@@ -338,7 +370,10 @@
       "m09Phase4Evidence": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
       "m09Phase4Update": "Fault injection verified failed writes and stale undo do not overwrite committed records. Public package preserved. Native IndexedDB transaction acceptance remains open.",
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
-      "m09Phase5Update": "Atomic patch and injected failure tests passed; native transaction verification blocked. Exhibition data unchanged."
+      "m09Phase5Update": "Atomic patch and injected failure tests passed; native transaction verification blocked. Exhibition data unchanged.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Same-event general appointment constraint and invalid link rejection tested in memory; protected dataset hashes unchanged. Native transactions unverified."
     },
     {
       "requirement": "FR-026",
@@ -360,7 +395,8 @@
       "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
       "m09Phase3Update": "Local deletion confirmation and stale-revision checks added; no new source data embedded in hosted candidate. Historical snapshots and exported backups not erased by deletion. Full native security review remains open.",
       "m09Phase4Evidence": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
-      "m09Phase4Update": "Deletion blocks linked notes, requires confirmation and current revision. Existing report snapshots and backups remain unchanged. No secure erasure claim."
+      "m09Phase4Update": "Deletion blocks linked notes, requires confirmation and current revision. Existing report snapshots and backups remain unchanged. No secure erasure claim.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-027",
@@ -372,7 +408,8 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Added focus restoration, Escape handling, dialog accessible name, form wrapping and minimum button height; simulated keyboard event and CSS/build checks passed. No native layout, touch, contrast or screen-reader acceptance."
+      "m09Phase6Update": "Added focus restoration, Escape handling, dialog accessible name, form wrapping and minimum button height; simulated keyboard event and CSS/build checks passed. No native layout, touch, contrast or screen-reader acceptance.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-028",
@@ -396,7 +433,10 @@
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
       "m09Phase5Update": "259 current checks passed; native testing blocked, no formal AT closure.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "266 executed regression checks passed; native browser blocked; no formal acceptance closure."
+      "m09Phase6Update": "266 executed regression checks passed; native browser blocked; no formal acceptance closure.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "269 checks passed after fixing out-of-scope selector helper in staging. All 34 requirements reviewed; none formally closed."
     },
     {
       "requirement": "FR-029",
@@ -414,7 +454,10 @@
       "m09Phase2Evidence": "tests/m09-phase2-controller-results.json; tests/m09-phase2-ui-build-results.json; tests/m09-phase2-hosted-results.json",
       "m09Phase2Update": "Source register and staging-only manifest rechecked; source redistribution rights remain unestablished. No data publication approval or source dataset changes.",
       "m09Phase3Evidence": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
-      "m09Phase3Update": "Original source dataset unchanged; new report drafts explicitly preserve source status. Redistribution clearance not established."
+      "m09Phase3Update": "Original source dataset unchanged; new report drafts explicitly preserve source status. Redistribution clearance not established.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "No source changes or newly embedded directory records in hosted candidate. Redistribution permissions unresolved."
     },
     {
       "requirement": "FR-030",
@@ -430,7 +473,10 @@
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
       "m09Phase5Update": "Capture-mode and evidence-kind filters added to standalone history, searchable linked evidence metadata and answers/questions; broad cross-entity search and native accessibility remain open.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Search includes purpose, administrative outcome and follow-up; retains all prior history filters."
+      "m09Phase6Update": "Search includes purpose, administrative outcome and follow-up; retains all prior history filters.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Personal history search includes linked administrative appointment ID, title and date. Broader cross-entity search remains incomplete."
     },
     {
       "requirement": "FR-031",
@@ -456,7 +502,10 @@
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
       "m09Phase5Update": "Committed previous workspace and explicit unfinished note recovery copy now stored via IndexedDB meta keys when native storage available; memory fallback only persists within session. Controller restart/reload tested. Abrupt loss of unsaved text and native browser persistence still unverified.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Opt-in one-second debounced single unfinished note recovery copy; cancels pending timer on explicit form actions/navigation, pauses for existing workspace checkpoint, no silent committed-note overwrite. Memory fallback is session-only; last keystrokes and abrupt termination not guaranteed; other forms not auto-journaled."
+      "m09Phase6Update": "Opt-in one-second debounced single unfinished note recovery copy; cancels pending timer on explicit form actions/navigation, pauses for existing workspace checkpoint, no silent committed-note overwrite. Memory fallback is session-only; last keystrokes and abrupt termination not guaranteed; other forms not auto-journaled.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Explicit and opt-in debounced note recovery retain optional appointment ID; recover into new form, not silent record overwrite. Native durability and other forms not verified."
     },
     {
       "requirement": "FR-032",
@@ -478,7 +527,10 @@
       "m09Phase5Evidence": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
       "m09Phase5Update": "Existing version-1 DB structure retained using optional metadata keys, older snapshots handled without migration rewrite; old writer advances revision making checkpoint unusable. Native browser migration not tested.",
       "m09Phase6Evidence": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
-      "m09Phase6Update": "Optional private record fields added without rewriting existing packages; backwards read compatibility tested in RC7; older app versions may reject new fields. No schema migration or release approval implied."
+      "m09Phase6Update": "Optional private record fields added without rewriting existing packages; backwards read compatibility tested in RC7; older app versions may reject new fields. No schema migration or release approval implied.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed.",
+      "m09Phase7Evidence": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json",
+      "m09Phase7Update": "Optional private appointment field added to executable and JSON schemas; legacy snapshots pass; older readers may reject new fields."
     },
     {
       "requirement": "FR-033",
@@ -490,7 +542,8 @@
       "fullAcceptance": "NOT CLOSED",
       "ownerApproval": "PENDING",
       "phase3Evidence": "tests/m08-phase3-controller.json; tests/m08-phase3-ui-build.json",
-      "phase3Update": "Portable retains approved identity and opening screen; real visual/print acceptance not run."
+      "phase3Update": "Portable retains approved identity and opening screen; real visual/print acceptance not run.",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     },
     {
       "requirement": "FR-034",
@@ -500,7 +553,8 @@
       "evidence": "M02/M06/M07",
       "gap": "Event dates and local time zone preserved; daily report event-local date logic; actual visitor access and confirmed programme unresolved.",
       "fullAcceptance": "NOT CLOSED",
-      "ownerApproval": "PENDING"
+      "ownerApproval": "PENDING",
+      "m09Phase7Review": "Reviewed against existing approved requirement and available evidence; formal acceptance not closed."
     }
   ],
   "evidenceMap": {
@@ -519,13 +573,14 @@
     "m09Phase3": "tests/m09-phase3-foundation-results.json; tests/m09-phase3-ui-build-results.json; tests/m09-phase3-hosted-results.json",
     "m09Phase4": "tests/m09-phase4-foundation-results.json; tests/m09-phase4-ui-regression-results.json; tests/m09-phase4-hosted-results.json",
     "m09Phase5": "tests/m09-phase5-foundation-results.json; tests/m09-phase5-ui-regression-results.json; tests/m09-phase5-hosted-results.json; tests/m09-phase5-native-attempt.json",
-    "m09Phase6": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json"
+    "m09Phase6": "tests/m09-phase6-foundation-results.json; tests/m09-phase6-ui-regression-results.json; tests/m09-phase6-hosted-results.json; tests/m09-phase6-native-attempt.json",
+    "m09Phase7": "tests/m09-phase7-foundation-results.json; tests/m09-phase7-ui-regression-results.json; tests/m09-phase7-hosted-results.json"
   },
   "release": "NO-GO",
   "browser": "NOT RUN: administrator navigation policy",
   "ownerGate": "PENDING",
   "previousTestedBase": "d535c9e5c9f335e057f76a00d5f39ef72223a778",
-  "phase": "M09 Phase 6 — differentiated documentation, automatic recovery and usability",
+  "phase": "M09 Phase 7 — linked administrative documentation and regression",
   "phase2Checks": {
     "foundation": 33,
     "finalTargeted": 116,
@@ -654,5 +709,18 @@
     "candidatePath": "review/v1-rc7/index.html",
     "release": "NO-GO",
     "liveVersion": "1.0.0-rc.1"
+  },
+  "phase7": {
+    "testedBase": "092f64ba70acf58b4caa5d500b5d46ce2bf9c306",
+    "passed": 269,
+    "failed": 0,
+    "controller": 180,
+    "interfaceBuild": 70,
+    "hosted": 19,
+    "scope": "V8 extracted controllers, simulated DOM/timers, memory storage, generated build and static worker checks; no native browser/device/accessibility or offline acceptance",
+    "candidatePath": "review/v1-rc8/index.html",
+    "release": "NO-GO",
+    "liveVersion": "1.0.0-rc.1",
+    "protectedDataUnchanged": true
   }
 }

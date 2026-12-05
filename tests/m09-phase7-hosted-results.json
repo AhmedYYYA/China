@@ -1,0 +1,83 @@
+{
+  "base": "092f64ba70acf58b4caa5d500b5d46ce2bf9c306",
+  "version": "1.0.0-rc.8",
+  "execution": "V8 simulated hosted UI, memory storage, timer and static worker checks; not native browser",
+  "checks": [
+    {
+      "name": "Hosted source exclusion",
+      "passed": true
+    },
+    {
+      "name": "CSP and worker version",
+      "passed": true
+    },
+    {
+      "name": "Dataset update disabled",
+      "passed": true
+    },
+    {
+      "name": "Public boot",
+      "passed": true
+    },
+    {
+      "name": "dashboard renders",
+      "passed": true
+    },
+    {
+      "name": "directory renders",
+      "passed": true
+    },
+    {
+      "name": "library renders",
+      "passed": true
+    },
+    {
+      "name": "explorer renders",
+      "passed": true
+    },
+    {
+      "name": "planner renders",
+      "passed": true
+    },
+    {
+      "name": "knowledge renders",
+      "passed": true
+    },
+    {
+      "name": "governance renders",
+      "passed": true
+    },
+    {
+      "name": "Full local directory",
+      "passed": true
+    },
+    {
+      "name": "Appointment created",
+      "passed": true
+    },
+    {
+      "name": "Prefilled linked documentation form",
+      "passed": true
+    },
+    {
+      "name": "Debounced recovery",
+      "passed": true
+    },
+    {
+      "name": "Recovery includes appointment",
+      "passed": true
+    },
+    {
+      "name": "Saved note link",
+      "passed": true
+    },
+    {
+      "name": "Report contains administrative appointment context",
+      "passed": true
+    },
+    {
+      "name": "Original source data unchanged",
+      "passed": true
+    }
+  ]
+}

@@ -114,3 +114,6 @@ Atomic previous-workspace recovery checkpoint via optional existing IndexedDB me
 
 ## M09 Phase 6 — 1.0.0-rc.7
 Differentiated standalone administrative capture, opt-in debounced local note recovery, extended final administrative report, keyboard focus/Escape and responsive CSS improvements. 266/266 executed checks (176 controllers, 69 simulated interface/build, 21 hosted). Native Chromium blocked before workflow testing. Source/spec blobs unchanged. 29 partial, 4 blocked, 1 missing; 0 formal acceptance requirements closed. Develop only; no deployment. See docs/M09_PHASE6_FUNCTIONAL.md.
+
+## M09 Phase 7 — 1.0.0-rc.8
+Personal administrative appointment-linked notes, prefilled capture, recovery, history and report integration. 269/269 executed checks (180 controllers, 70 simulated interface/build, 19 hosted). All 34 requirements reviewed; 29 partial, 4 blocked, 1 missing, 0 formal acceptance closed. No native browser tests in this increment. Protected data unchanged. Develop only, no deployment. See docs/M09_PHASE7_FUNCTIONAL.md.

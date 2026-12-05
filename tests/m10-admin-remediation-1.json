@@ -1,0 +1,92 @@
+{
+  "baseline": "eb90e07e522e1d2bf586d7f7242e77be438cf644",
+  "scope": "General personal administrative follow-up filters only",
+  "targeted": [
+    {
+      "name": "Unfiltered records retained",
+      "passed": true
+    },
+    {
+      "name": "Inclusive due dates",
+      "passed": true
+    },
+    {
+      "name": "Unknown date never included in bounded range",
+      "passed": true
+    },
+    {
+      "name": "Undated records selectable",
+      "passed": true
+    },
+    {
+      "name": "Closed or cancelled filter",
+      "passed": true
+    },
+    {
+      "name": "Combined text status and date",
+      "passed": true
+    },
+    {
+      "name": "Invalid filter rejected",
+      "passed": true
+    },
+    {
+      "name": "Inverted dates rejected",
+      "passed": true
+    },
+    {
+      "name": "Nonpersonal records excluded",
+      "passed": true
+    },
+    {
+      "name": "No record mutation",
+      "passed": true
+    },
+    {
+      "name": "All gap options retained for creation",
+      "passed": true
+    },
+    {
+      "name": "Static bilingual filter/reset wiring",
+      "passed": true
+    },
+    {
+      "name": "Build syntax and filter integration",
+      "passed": true
+    },
+    {
+      "name": "Deterministic local build",
+      "passed": true
+    }
+  ],
+  "M06": {
+    "passed": 42,
+    "failed": 0
+  },
+  "M07": {
+    "passed": 46,
+    "failed": 0
+  },
+  "total": {
+    "passed": 102,
+    "failed": 0
+  },
+  "build": {
+    "characters": 198369,
+    "deterministic": true,
+    "generatedInMemory": true
+  },
+  "limitations": [
+    "Isolated JavaScript execution using actual functions; test file not executed as full Node entrypoint",
+    "No native browser or physical device acceptance",
+    "Single workspace only; cross-event acceptance unresolved",
+    "Tracked hosted RC10 unchanged",
+    "No formal closure or release authorization"
+  ],
+  "acceptance": {
+    "FR013": "Partial: due-date and personal follow-up filters implemented; full criterion remains open",
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0
+  }
+}

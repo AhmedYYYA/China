@@ -181,4 +181,22 @@ function searchPersonalHistory(records,publicRecords,filters={}){
  }).slice().sort((a,b)=>b.recordedAt.localeCompare(a.recordedAt)||a.id.localeCompare(b.id));
 }
 
-export {reportExcerptExport,searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};
+// Local general administrative follow-up records only; no source or location associations.
+function filterAdministrativeFollowUps(records,filters={}){
+ const query=String(filters.query??"").trim().slice(0,500).toLocaleLowerCase(),from=filters.from??"",to=filters.to??"",state=filters.state??"all",dateMode=filters.dateMode??"all";
+ const validDate=d=>typeof d==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(Date.parse(d+"T00:00:00Z"))&&new Date(d+"T00:00:00Z").toISOString().slice(0,10)===d;
+ if((from&&!validDate(from))||(to&&!validDate(to))||(from&&to&&from>to))throw Error("invalid due date range");
+ if(!["all","active","closed"].includes(state)||!["all","dated","undated"].includes(dateMode))throw Error("invalid follow-up filter");
+ const gaps=records.gaps.filter(g=>g.companyId===null&&!g.classificationCodes.length),gapIds=new Set(gaps.map(g=>g.id));
+ const followUps=records.followUps.filter(f=>f.companyId===null&&(f.gapId===null||gapIds.has(f.gapId)));
+ const matches=(r,fields)=>{
+  const closed=["closed","cancelled"].includes(r.status),d=r.dueDate;
+  if(state==="active"&&closed||state==="closed"&&!closed)return false;
+  if(dateMode==="dated"&&!d||dateMode==="undated"&&d)return false;
+  if((from||to)&&(!d||from&&d<from||to&&d>to))return false;
+  return !query||fields.some(v=>String(v??"").toLocaleLowerCase().includes(query));
+ };
+ return {gaps:gaps.filter(g=>matches(g,[g.id,g.subject,g.reason,g.owner,g.closureReason])),followUps:followUps.filter(f=>matches(f,[f.id,f.action,f.owner,f.notes]))};
+}
+
+export {filterAdministrativeFollowUps,reportExcerptExport,searchPersonalHistory,applyAdministrativeCommand,applyKnowledgeCommand,ADMIN_REPORT_TYPES,localReportExport,reportCsv,reportMetadataExport};

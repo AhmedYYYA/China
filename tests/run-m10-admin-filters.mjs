@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {filterAdministrativeFollowUps as filter} from '../src/modules/administrative.mjs';
+const gaps=[{id:'A',companyId:null,classificationCodes:[],subject:'Receipt',owner:'Office',dueDate:'2026-12-06',status:'open'},{id:'B',companyId:null,classificationCodes:[],subject:'Paperwork',dueDate:null,status:'open'},{id:'C',companyId:null,classificationCodes:[],subject:'Invoice',dueDate:'2026-12-08',status:'closed'},{id:'D',companyId:'EXCLUDED',classificationCodes:[],subject:'Excluded',dueDate:null,status:'open'}];
+const followUps=[{id:'F1',companyId:null,gapId:'A',action:'File receipt',dueDate:'2026-12-06',status:'open'},{id:'F2',companyId:null,gapId:'B',action:'Paperwork',dueDate:null,status:'open'},{id:'F3',companyId:null,gapId:'C',action:'Archive invoice',dueDate:'2026-12-08',status:'cancelled'},{id:'F4',companyId:null,gapId:'D',action:'Excluded',dueDate:null,status:'open'}];
+const r={gaps,followUps},before=JSON.stringify(r),ids=xs=>xs.map(x=>x.id);
+assert.deepEqual(ids(filter(r).gaps),['A','B','C']);assert.deepEqual(ids(filter(r).followUps),['F1','F2','F3']);
+assert.deepEqual(ids(filter(r,{from:'2026-12-06',to:'2026-12-06'}).gaps),['A']);
+assert.deepEqual(ids(filter(r,{dateMode:'undated'}).followUps),['F2']);
+assert.deepEqual(ids(filter(r,{state:'closed'}).followUps),['F3']);
+assert.deepEqual(ids(filter(r,{state:'active',query:'RECEIPT',dateMode:'dated'}).gaps),['A']);
+assert.throws(()=>filter(r,{from:'2026-02-30'}));assert.throws(()=>filter(r,{from:'2026-12-09',to:'2026-12-01'}));assert.throws(()=>filter(r,{state:'invalid'}));
+assert.equal(JSON.stringify(r),before);
+console.log('PASS: personal administrative follow-up filters');

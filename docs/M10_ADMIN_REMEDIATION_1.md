@@ -1,0 +1,3 @@
+# M10 permitted remediation 1 — personal administrative follow-up filters
+
+Implements read-only combined due-date range, unknown-date, status and text filters for general administrative records. No cross-event, source-linked or operational association changes. Bilingual UI and clear/apply actions; creation options remain unfiltered. Actual isolated V8 checks: 14/ 14 targeted, 42/42 M06 and 46/46 M07. Source-free deterministic build in memory. Added regression script, not executed as full Node entrypoint. Original IV&V baseline remains frozen; this is a new remediation candidate requiring separate acceptance. FR-013 partial; no formal closure or deployment. No approved requirement, dataset or visual design changes.

@@ -1,0 +1,11 @@
+# M09 Phase 11 — source-free integrated local engineering build
+
+Base d7a0c13f31c88364bf3025578f7175529ac19f1f. Develop only. No release, deployment, dataset redistribution, or new acceptance closure.
+
+Executed actual renderM05/renderBuilds and current module sources in isolated V8. Input was the existing RC10 review seed (one event, eleven classification labels, one reference, all other record collections empty). Eight outputs generated in memory: portable HTML (191734 characters) and seven web files. Deterministic repeated build equality, web bundle syntax, content guard, UI baseline wiring and empty sensitive record collections verified. No build artifact published or committed. Existing tracked RC10 review shell and runtime version remain unchanged. This is a local engineering build, not a new hosted RC.
+
+Executed all 42 existing M06 controller tests against the same source-free seed, 42 passed. Seven additional synthetic foundation integration checks passed: draft creation, current-content comparison commit, stale completion atomic rejection, recovery persistence across reload, corrected-note history search, backup restoration, source seed conservation. No new defects observed in this limited suite. 49/49 controller/integration checks. In-memory storage and isolated execution only; no browser, full source dataset, full consolidated regression or native IndexedDB. Prior native navigation and checkout blockers remain unresolved; no circumvention attempted.
+
+Reproduction: node tests/run-m09-phase11-local.mjs (checks only), or specify a new private HTML output outside the repository. The added script was assembled from equivalent executed V8 assertions; its complete Node module invocation has not been executed here. The existing M06 suite was executed by extracting its runM06 function, not through its full original Node entrypoint with staged input.
+
+All 34 approved criteria retain prior dispositions (30 partial, 4 blocked, 0 closed). The earlier complete audit is tests/m08-acceptance-audit.json. Additional evidence supports component-level FR-009, FR-018, FR-019, FR-025, FR-030, FR-031, FR-032, not formal closure. No new functionality beyond Phase 10 integration. Source redistribution, physical-device and owner approval gates remain open. Do not deploy.

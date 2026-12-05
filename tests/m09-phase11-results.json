@@ -1,0 +1,50 @@
+{
+  "phase": 11,
+  "base": "d7a0c13f31c88364bf3025578f7175529ac19f1f",
+  "scope": "source-free review seed; actual module functions executed in isolated V8; synthetic administrative records only",
+  "build": {
+    "portableCharacters": 191734,
+    "webFiles": 7,
+    "deterministic": true,
+    "webSyntax": true,
+    "guardIntegrated": true,
+    "uiBaselineIntegrated": true,
+    "sourceRows": 0,
+    "companyRecords": 0,
+    "mapRecords": 0,
+    "published": false
+  },
+  "regression": {
+    "suite": "M06",
+    "passed": 42,
+    "failed": 0,
+    "fixture": "existing source-free RC10 seed"
+  },
+  "integration": {
+    "passed": 7,
+    "failed": 0,
+    "checks": [
+      "Actual foundation saves synthetic draft",
+      "Current content comparison commits through foundation",
+      "Stale completion rejects without changing snapshot",
+      "Unfinished recovery survives reload without overwriting draft",
+      "History search returns corrected synthetic note",
+      "Backup restores corrected draft into clean memory store",
+      "Seed remains unchanged"
+    ]
+  },
+  "acceptance": {
+    "total": 34,
+    "partial": 30,
+    "blocked": 4,
+    "closed": 0,
+    "release": "NO-GO"
+  },
+  "limitations": [
+    "No full Node script run",
+    "No full staged dataset regression",
+    "No native browser or IndexedDB",
+    "No tracked generated shell rebuild",
+    "No additional functional implementation"
+  ]
+}

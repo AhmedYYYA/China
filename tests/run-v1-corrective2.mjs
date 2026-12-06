@@ -1,0 +1,33 @@
+import fs from 'node:fs';
+const root=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8'),lib=fs.readFileSync(new URL('../library/index.html',import.meta.url),'utf8'),data=JSON.parse(fs.readFileSync(new URL('../library/public-references.json',import.meta.url),'utf8'));
+function crossPageTests(root,lib,data){
+ const start=root.indexOf("function mountCivilianLibrary("),end=root.indexOf("function launchHosted(",start);const mount=new Function(root.slice(start,end)+"\nreturn mountCivilianLibrary;")();
+ const node=()=>({children:[],value:"",textContent:"",hidden:false,append(x){this.children.push(x)},replaceChildren(...x){this.children=x},setAttribute(){}});
+ const nodes=new Map(),doc={createElement:node,getElementById(id){if(!nodes.has(id))nodes.set(id,node());return nodes.get(id)}};
+ const store=new Map(),localStorage={getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)},env={localStorage};
+ const Option=function(label,value){this.label=label;this.value=value;};
+ const seed=lib.match(/<script type="application\/json" id="public-seed">([\s\S]*?)<\/script>/)[1];
+ doc.getElementById("public-seed").textContent=seed;
+ const js=lib.match(/<script>([\s\S]*?)<\/script>/)[1];
+ const api=new Function("document","Option","localStorage",js+"\nreturn {openPublic,load,setReview};")(doc,Option,localStorage);
+ const a=mount(doc,env,node(),data),el=id=>doc.getElementById(id);
+ const checks=[],check=(ok,name)=>{if(!ok)throw Error(name);checks.push(name);};
+ check(el("summary").textContent==="20 matching public references","standalone public auto-load");
+ const first=a.list.children[0],select=first.children[first.children.length-1].children[0];select.value="Reviewed";select.onchange();
+ api.openPublic();el("review-filter").value="Reviewed";el("review-filter").oninput();
+ check(el("summary").textContent==="1 matching public references","main review restored in standalone");
+ api.setReview("PUB-002","Follow-up");
+ const second=a.list.children[1],select2=second.children[second.children.length-1].children[0];select2.value="To read";select2.onchange();
+ check(JSON.parse(store.get("tvp-public-reference-review-v1"))["PUB-001"]==="Reviewed","main update retains existing review");
+ api.setReview("PUB-003","Follow-up");
+ const reopened=mount(doc,env,node(),data);reopened.group.value="Follow-up";reopened.group.onchange();
+ check(reopened.list.children.length===1,"standalone review restored in main");
+ check(JSON.parse(store.get("tvp-public-reference-review-v1"))["PUB-002"]==="To read","stale standalone write preserves other review");
+ api.setReview("PUB-003","");check(!JSON.parse(store.get("tvp-public-reference-review-v1"))["PUB-003"],"clear review");
+ const personal={format:"TVP-personal-products-1",directorySource:"Synthetic",rows:[{id:"T1",name:"Example",country:"Example",page:1,booths:["A1"],products:[]}]};
+ api.load(personal);check(el("review-control").hidden&&el("summary").textContent==="1 matching directory records","personal import unchanged and review controls hidden");
+ api.setReview("PUB-001","");check(JSON.parse(store.get("tvp-public-reference-review-v1"))["PUB-001"]==="Reviewed","local mode cannot mutate public review");
+ api.openPublic();check(el("review-counts").textContent.includes("Reviewed: 1"),"public review counts restored");
+ return checks;
+}
+console.log(JSON.stringify(crossPageTests(root,lib,data),null,2));

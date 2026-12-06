@@ -1,0 +1,3 @@
+# V1 corrective increment 2 — public review-state continuity
+
+2026-12-07. Both public civilian reference interfaces now read and write the same browser-local review groups, with per-record merge on write, filtering and counts. Personal file import remains separate; no new exhibition associations or data records. Existing embedded seeds unchanged. Regression script now extracts the actual application function rather than testing a copied implementation. Eight existing and nine cross-page simulated DOM checks passed; JS syntax checked. Native browser, live hosting and original full application acceptance remain open. V1 remains an incomplete prototype.

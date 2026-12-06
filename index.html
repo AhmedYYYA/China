@@ -856,7 +856,7 @@ function mountCivilianLibrary(doc,env,host,data,query="",arabic=false){
     try{const u=new URL(p.source);if(["https:","http:"].includes(u.protocol)&&!u.username&&!u.password){const a=add(card,"a",L("Open source","فتح المصدر"));a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";}}catch{}
    }
    const label=add(card,"label",L("My review group","مجموعة المراجعة"));const select=add(label,"select");option(select,"",L("Not grouped","غير مصنف للمراجعة"));for(const g of groups)option(select,g,groupLabel(g));select.value=saved[r.id]||"";
-   select.onchange=()=>{if(groups.includes(select.value))saved[r.id]=select.value;else delete saved[r.id];try{env.localStorage.setItem(key,JSON.stringify(saved));stored=true;notice.textContent=L("Review group saved on this browser.","حُفظت مجموعة المراجعة في هذا المتصفح.");}catch{stored=false;notice.textContent=L("Review group changed for this session only.","تغيرت مجموعة المراجعة لهذه الجلسة فقط.");}render();};
+   select.onchange=()=>{if(groups.includes(select.value))saved[r.id]=select.value;else delete saved[r.id];try{const fresh=JSON.parse(env.localStorage.getItem(key)||"{}"),next={};for(const item of rows)if(groups.includes(fresh?.[item.id]))next[item.id]=fresh[item.id];if(groups.includes(select.value))next[r.id]=select.value;else delete next[r.id];env.localStorage.setItem(key,JSON.stringify(next));saved=next;stored=true;notice.textContent=L("Review group saved on this browser.","حُفظت مجموعة المراجعة في هذا المتصفح.");}catch{stored=false;notice.textContent=L("Review group changed for this session only.","تغيرت مجموعة المراجعة لهذه الجلسة فقط.");}render();};
   }
  }
  if(!stored)notice.textContent=L("Browser storage unavailable; session changes only.","التخزين غير متاح؛ التغييرات لهذه الجلسة فقط.");

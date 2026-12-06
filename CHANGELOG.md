@@ -1,3 +1,11 @@
+# Release and documentation change history
+
+## V1.0.0 — 6 December 2026
+- Owner accepted M17.2 as the first public release, with continued updates planned.
+- Updated version labels and cache revision; preserved current application and datasets.
+- Reran 11 targeted simulated-DOM checks and script syntax checks; no new native acceptance claimed.
+- Recorded outstanding data and verification limitations in `docs/RELEASE_V1.0.0.md`.
+
 # Documentation change history
 
 **Baseline:** 1.0.0-spec · 4 December 2026 · Owner-approved requirements; not a software release.

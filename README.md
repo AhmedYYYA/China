@@ -1,3 +1,15 @@
+# Technical Visit Platform — V1.0.0
+
+**Initial public release · 6 December 2026 · Owner-accepted current scope.**
+
+[Open application](https://ahmedyyya.github.io/China/) · [Knowledge Library](https://ahmedyyya.github.io/China/library/) · [Release record](docs/RELEASE_V1.0.0.md)
+
+V1 contains the current M17.2 interface and 20 public civilian reference profiles. B36 aggregate statistics are available; the full personal dataset remains local import. Native-browser and live-hosting verification, complete classification and public directory/map redistribution remain outstanding. This is an independent platform, not an official organiser publication.
+
+---
+
+## Historical engineering baseline
+
 # Technical Visit Platform — engineering handover
 
 **Baseline:** 1.0.0-spec · 4 December 2026 · Owner-approved requirements; not a software release.

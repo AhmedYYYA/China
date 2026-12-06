@@ -1,0 +1,191 @@
+{
+  "reviewedOn": "2026-12-07",
+  "scope": "Independent civilian activities only; web source snippets and accessible pages reviewed, not independently verified event participation.",
+  "counts": {
+    "direct": 17,
+    "historical": 2,
+    "limited": 1
+  },
+  "records": [
+    {
+      "id": "PUB-001",
+      "previousSource": "https://www.fipp.com/news/eastern-star-how-aerospace-knowledge-press-is-appealing-to-younger-readers-with-its-latest-launch/",
+      "source": "https://www.fipp.com/news/eastern-star-how-aerospace-knowledge-press-is-appealing-to-younger-readers-with-its-latest-launch/",
+      "evidenceScope": "FIPP publishing association interview; historical November 2024 youth magazine evidence",
+      "evidenceType": "historical",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-002",
+      "previousSource": "https://aviationweek.com/about",
+      "source": "https://aviationweek.com/about",
+      "evidenceScope": "Publisher about page; civil aviation publishing activity",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-003",
+      "previousSource": "https://www.abchina.com/en/aboutus/news/201603/t20160317_846111.htm",
+      "source": "https://www.abchina.com/en/aboutus/AboutAabc/network/holding-companiles/",
+      "evidenceScope": "Parent bank subsidiary list identifying ABC Financial Leasing; not a service catalogue",
+      "evidenceType": "limited",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-004",
+      "previousSource": "https://www.insta360.com/",
+      "source": "https://store.insta360.com/ae/consumer",
+      "evidenceScope": "Official consumer camera catalogue",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-005",
+      "previousSource": "https://www.caac-magazine.com/index.html",
+      "source": "https://www.caac-magazine.com/index.html",
+      "evidenceScope": "Publisher site identifies in-flight magazine distributed on airline routes",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-006",
+      "previousSource": "https://csair.com/sg/en/about/gongsijianjie/",
+      "source": "https://www.csair.com/sg/en/about/gongsijianjie/",
+      "evidenceScope": "Airline company profile; passenger air transportation",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-007",
+      "previousSource": "https://www.ceairgroup.com/ceairgroup/gsjs_151/dhgk_152/gsjj_153/",
+      "source": "https://www.ceairgroup.com/ceairgroup/gsjs_151/dhgk_152/",
+      "evidenceScope": "Holding group profile; commercial passenger air transportation",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-008",
+      "previousSource": "https://www.cdbaviation.aero/what-we-do/",
+      "source": "https://www.cdbaviation.aero/what-we-do/",
+      "evidenceScope": "Company commercial aircraft leasing overview",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-009",
+      "previousSource": "https://www.travelsky.cn/travelsky/gywm/A069004Gone1.html",
+      "source": "https://www.travelskyir.com/html/about_profile.php",
+      "evidenceScope": "Subsidiary corporate profile; travel-related information services",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-010",
+      "previousSource": "https://www.cauc.edu.cn/en/Study_with_us/Requirements.htm",
+      "source": "https://www.cauc.edu.cn/en/Study_with_us/Requirements.htm",
+      "evidenceScope": "University undergraduate and graduate admissions requirements, published 2014; institutional evidence only",
+      "evidenceType": "historical",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-011",
+      "previousSource": "https://en.sjtu.edu.cn/study-sjtu/prospective",
+      "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/notices",
+      "evidenceScope": "University notices include undergraduate admissions announcements dated November 2026",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-012",
+      "previousSource": "https://www.sysu.edu.cn/szdw1/xkjs1/ptbkzy.htm",
+      "source": "https://jwb.sysu.edu.cn/majors/undergraduate",
+      "evidenceScope": "University undergraduate major catalogue includes humanities and economics disciplines",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-013",
+      "previousSource": "https://en.tju.edu.cn/Admissions1/Undergraduates.htm",
+      "source": "https://en.tju.edu.cn/Admissions1/Undergraduates.htm",
+      "evidenceScope": "University undergraduate admissions overview",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-014",
+      "previousSource": "https://www.tsinghua.edu.cn/en/Admissions/Undergraduate/Degree_Programs.htm",
+      "source": "https://www.tsinghua.edu.cn/en/Admissions/Undergraduate/Degree_Programs.htm",
+      "evidenceScope": "University bachelor degree programme catalogue",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-015",
+      "previousSource": "https://www.international.gc.ca/country-pays/china-chine/guangzhou.aspx?lang=eng",
+      "source": "https://www.international.gc.ca/country-pays/china-chine/guangzhou-info.aspx?lang=eng",
+      "evidenceScope": "Government of Canada Guangzhou consular services information",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-016",
+      "previousSource": "https://www.dongfeng-global.com/business/pv",
+      "source": "https://www.dongfeng-global.com/business/pv",
+      "evidenceScope": "Manufacturer passenger vehicle catalogue",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-017",
+      "previousSource": "https://dsppaaudio.com/",
+      "source": "https://www.dsppaaudio.com/",
+      "evidenceScope": "Manufacturer catalogue lists home theater and karaoke products",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-018",
+      "previousSource": "https://www.pelican.com/us/en/products/coolers/personal-coolers",
+      "source": "https://www.pelican.com/us/en/discover/coolers",
+      "evidenceScope": "Manufacturer consumer cooler overview includes personal coolers",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-019",
+      "previousSource": "https://www.shincellfoam.com/applications/sports-footwear/",
+      "source": "https://www.shincellfoam.com/applications/sports-footwear/",
+      "evidenceScope": "Manufacturer sports and footwear materials application page",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    },
+    {
+      "id": "PUB-020",
+      "previousSource": "https://gotechcn.cn/en/",
+      "source": "https://www.gotechcn.cn/en/products/15880.html",
+      "evidenceScope": "Manufacturer audio/video product catalogue includes televisions",
+      "evidenceType": "direct",
+      "reviewedOn": "2026-12-07",
+      "eventParticipation": "Unconfirmed"
+    }
+  ]
+}

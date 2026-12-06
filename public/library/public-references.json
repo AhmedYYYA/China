@@ -1,0 +1,386 @@
+{
+  "format": "TVP-personal-products-1",
+  "directorySource": "Independent general civilian references from prior B36 research; not an exhibition directory or attendance list. Source links retained; not reverified for this release.",
+  "rows": [
+    {
+      "id": "PUB-001",
+      "name": "Aerospace Knowledge Press",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Youth science magazine publishing (documented November 2024)",
+          "categories": [
+            "Publishing"
+          ],
+          "source": "https://www.fipp.com/news/eastern-star-how-aerospace-knowledge-press-is-appealing-to-younger-readers-with-its-latest-launch/",
+          "sourceScope": "Publishing association interview; historical",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-002",
+      "name": "Aviation Week by Informa",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Civil aviation publishing",
+          "categories": [
+            "Publishing"
+          ],
+          "source": "https://aviationweek.com/about",
+          "sourceScope": "Publisher website",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-003",
+      "name": "Agricultural Bank of China / ABC Financial Leasing",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Financial leasing services",
+          "categories": [
+            "Financial services"
+          ],
+          "source": "https://www.abchina.com/en/aboutus/news/201603/t20160317_846111.htm",
+          "sourceScope": "Parent bank reference identifying subsidiary",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-004",
+      "name": "Insta360",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Consumer photography cameras",
+          "categories": [
+            "Consumer photography"
+          ],
+          "source": "https://www.insta360.com/",
+          "sourceScope": "Brand catalogue",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-005",
+      "name": "China Civil Aviation Magazine",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Passenger magazine publishing",
+          "categories": [
+            "Publishing"
+          ],
+          "source": "https://www.caac-magazine.com/index.html",
+          "sourceScope": "Publisher website",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-006",
+      "name": "China Southern Airlines",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Commercial passenger transportation",
+          "categories": [
+            "Airline services"
+          ],
+          "source": "https://csair.com/sg/en/about/gongsijianjie/",
+          "sourceScope": "Airline website",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-007",
+      "name": "China Eastern Airlines Holding",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Commercial passenger transportation",
+          "categories": [
+            "Airline services"
+          ],
+          "source": "https://www.ceairgroup.com/ceairgroup/gsjs_151/dhgk_152/gsjj_153/",
+          "sourceScope": "Holding group reference",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-008",
+      "name": "CDB Aviation",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Commercial aircraft leasing",
+          "categories": [
+            "Financial services"
+          ],
+          "source": "https://www.cdbaviation.aero/what-we-do/",
+          "sourceScope": "Corporate website",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-009",
+      "name": "TravelSky",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Travel information services",
+          "categories": [
+            "Travel services"
+          ],
+          "source": "https://www.travelsky.cn/travelsky/gywm/A069004Gone1.html",
+          "sourceScope": "Holding company overview",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-010",
+      "name": "Civil Aviation University of China",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Undergraduate and graduate education",
+          "categories": [
+            "Education"
+          ],
+          "source": "https://www.cauc.edu.cn/en/Study_with_us/Requirements.htm",
+          "sourceScope": "University admissions",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-011",
+      "name": "Shanghai Jiao Tong University",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Undergraduate education",
+          "categories": [
+            "Education"
+          ],
+          "source": "https://en.sjtu.edu.cn/study-sjtu/prospective",
+          "sourceScope": "University website",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-012",
+      "name": "Sun Yat-sen University",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Undergraduate humanities and economics education",
+          "categories": [
+            "Education"
+          ],
+          "source": "https://www.sysu.edu.cn/szdw1/xkjs1/ptbkzy.htm",
+          "sourceScope": "University programme catalogue",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-013",
+      "name": "Tianjin University",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Undergraduate degree education",
+          "categories": [
+            "Education"
+          ],
+          "source": "https://en.tju.edu.cn/Admissions1/Undergraduates.htm",
+          "sourceScope": "University admissions",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-014",
+      "name": "Tsinghua University",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Undergraduate degree education",
+          "categories": [
+            "Education"
+          ],
+          "source": "https://www.tsinghua.edu.cn/en/Admissions/Undergraduate/Degree_Programs.htm",
+          "sourceScope": "University programme catalogue",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-015",
+      "name": "Government of Canada",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Consular services in Guangzhou",
+          "categories": [
+            "Public services"
+          ],
+          "source": "https://www.international.gc.ca/country-pays/china-chine/guangzhou.aspx?lang=eng",
+          "sourceScope": "Government website",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-016",
+      "name": "Dongfeng Motor",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Passenger vehicles",
+          "categories": [
+            "Consumer transport"
+          ],
+          "source": "https://www.dongfeng-global.com/business/pv",
+          "sourceScope": "Corporate passenger vehicle catalogue",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-017",
+      "name": "Guangzhou DSPPA Audio",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Home entertainment audio",
+          "categories": [
+            "Consumer electronics"
+          ],
+          "source": "https://dsppaaudio.com/",
+          "sourceScope": "Manufacturer catalogue",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-018",
+      "name": "Pelican Products",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Personal coolers",
+          "categories": [
+            "Consumer goods"
+          ],
+          "source": "https://www.pelican.com/us/en/products/coolers/personal-coolers",
+          "sourceScope": "Company catalogue",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-019",
+      "name": "Shincell New Materials",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Sports footwear cushioning materials",
+          "categories": [
+            "Sporting goods"
+          ],
+          "source": "https://www.shincellfoam.com/applications/sports-footwear/",
+          "sourceScope": "Manufacturer application page",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    },
+    {
+      "id": "PUB-020",
+      "name": "Zhuhai Gotech",
+      "country": "",
+      "booths": [],
+      "page": null,
+      "products": [
+        {
+          "product": "Consumer televisions",
+          "categories": [
+            "Consumer electronics"
+          ],
+          "source": "https://gotechcn.cn/en/",
+          "sourceScope": "Manufacturer consumer catalogue",
+          "displayStatus": "Unconfirmed",
+          "reviewedOn": null
+        }
+      ]
+    }
+  ]
+}

@@ -19,7 +19,9 @@
     "nativeBrowserAcceptance": "pending",
     "liveHostingVerification": "pending",
     "correctiveSimulatedDOMChecksPassed": 17,
-    "correctiveScope": "Existing 20 public civilian reference records only; native browser and hosting unverified."
+    "correctiveScope": "Existing 20 public civilian reference records only; native browser and hosting unverified.",
+    "visitorPlanSimulatedChecksPassed": 13,
+    "visitorPlanScope": "Local user-selected raster map reference viewer; no verified geography or routing."
   },
   "limitations": [
     "Full B36 remains local import; exhibition directory and floor plan not publicly redistributed.",
@@ -27,5 +29,5 @@
     "Public source references have not been independently reverified in this release.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "2"
+  "correctiveIncrement": "3"
 }

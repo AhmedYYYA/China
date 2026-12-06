@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 const h=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const data=JSON.parse(fs.readFileSync(new URL('../library/public-references.json',import.meta.url),'utf8'));
-h=>{const a=h.indexOf("function mountCivilianLibrary("),b=h.indexOf("function launchHosted(",a);if(a<0||b<a)throw Error("Missing deployed function");return new Function(h.slice(a,b)+"\nreturn mountCivilianLibrary;")();}
+const extractMount=h=>{const a=h.indexOf("function mountCivilianLibrary("),b=h.indexOf("function launchHosted(",a);if(a<0||b<a)throw Error("Missing deployed function");return new Function(h.slice(a,b)+"\nreturn mountCivilianLibrary;")();}
 function tests(mount,data){
  const node=()=>({children:[],value:"",textContent:"",append(x){this.children.push(x)},replaceChildren(...x){this.children=x},setAttribute(){}});
  const doc={createElement:node};const store=new Map(),env={localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)}};

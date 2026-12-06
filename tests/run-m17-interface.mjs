@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const root=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
+const lib=fs.readFileSync(new URL('../library/index.html',import.meta.url),'utf8');
+const worker=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');
+for(const html of [root,lib])for(const m of html.matchAll(/<script(?:\\s[^>]*)?>([\\s\\S]*?)<\\/script>/g))if(!m[0].startsWith('<script type="application/json"'))new Function(m[1]);
+new Function(worker);
+assert.equal((root.match(/\\+researchBaseline\\(\\)\\+/g)||[]).length,3);
+assert.ok(root.includes('href="./library/"'));
+assert.ok(root.includes('For the separate B36 research JSON'));
+assert.ok(root.includes('.capability-layout>.card{grid-column:1/-1!important'));
+assert.ok(lib.includes('href="../"'));
+assert.ok(worker.includes('1.0.0-rc.10-m17.1'));
+console.log('M17.1 static checks passed');

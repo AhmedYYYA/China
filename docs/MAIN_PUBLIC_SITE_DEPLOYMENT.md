@@ -1,0 +1,3 @@
+# Main public website baseline
+
+2026-12-06. Main now mirrors all four files of the previously published GitHub Pages snapshot 118824931f1d2c1feeca3ece1c7883c199229a84 byte-for-byte: index.html, library/index.html, sw.js and .nojekyll. The B36 viewer still imports personal JSON locally. No private dataset, additional supplier classifications, unreleased development builds or unrelated commits are promoted. Existing develop and gh-pages branches are unchanged. The live Pages source configuration is not accessible via the connector and has not been changed; repository synchronization is not proof of a new hosting deployment or full production acceptance. Existing browser acceptance and redistribution gates remain open.

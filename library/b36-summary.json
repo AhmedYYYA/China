@@ -1,0 +1,16 @@
+{
+  "batch": "B36",
+  "date": "2026-12-06",
+  "format": "TVP-personal-products-1",
+  "directoryRecords": 1097,
+  "boothEntries": 1223,
+  "enrichedRecords": 155,
+  "pendingRecords": 942,
+  "researchEntries": 212,
+  "coveragePercent": 14.13,
+  "unknownReviewDates": 25,
+  "unconfirmedDisplayEntries": 212,
+  "sha256": "d33612261d8f1af311a3c73f89664b3868671152aa0ba023e6c66b9338c09e75",
+  "datasetPublished": false,
+  "scope": "Aggregate metadata for personal local import; not full classification or independent identity verification."
+}

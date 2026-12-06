@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>TVP · Personal product library</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui;background:#101d29;color:#edf4f5;margin:auto;max-width:1050px;padding:clamp(16px,4vw,48px)}h1{line-height:1.15}header,article{border-bottom:1px solid #3d5362;padding:12px 0}label{display:inline-grid;margin:4px 12px 8px 0;gap:4px}input,select,button{padding:8px;max-width:100%;font:inherit}strong,a{color:#ecd5a7}article h2{font-size:1.1rem;margin:0}p{margin:6px 0}#pager{display:flex;align-items:center;gap:12px;margin:16px 0}
+</style><main><header><h1>Personal product library</h1><p>Batch 36-compatible review · 6 December 2026</p><p>Choose your TVP data file to browse exhibitor booths and documented products. The file stays in this browser session.</p><label>TVP data file<input id="file" type="file" accept=".json,application/json"></label></header>
+<p id="message" role="status"></p><section id="controls" hidden><label>Company, booth or product<input id="query" type="search"></label><label>Product category<select id="category"></select></label><label>Review status<select id="status"><option value="">All listings</option><option value="classified">Research entry available</option><option value="pending">Pending research</option></select></label></section><p id="summary" role="status"></p><div id="list"></div><div id="pager" hidden><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></main>
+<script>
+const el=id=>document.getElementById(id);
+const add=(parent,tag,value)=>{const node=document.createElement(tag);node.textContent=value;parent.append(node);return node};
+let rows=[],pageIndex=0;const size=40;
+function render(){
+ const q=el('query').value.trim().toLowerCase(),category=el('category').value,status=el('status').value;
+ const matches=rows.filter(r=>(!status||(r.products.length?'classified':'pending')===status)&&(!category||r.products.some(p=>p.categories.includes(category)))&&[r.name,r.country,...r.booths,...r.products.flatMap(p=>[p.product,...p.categories])].join(' ').toLowerCase().includes(q));
+ const pages=Math.max(1,Math.ceil(matches.length/size));pageIndex=Math.min(pageIndex,pages-1);
+ el('summary').textContent=matches.length+' matching listings · '+rows.filter(r=>r.products.length).length+' enriched across '+rows.length+' directory listings · '+rows.reduce((n,r)=>n+r.products.length,0)+' research entries · '+rows.reduce((n,r)=>n+r.booths.length,0)+' booth entries';
+ const list=el('list');list.replaceChildren();
+ for(const r of matches.slice(pageIndex*size,(pageIndex+1)*size)){
+ const card=add(list,'article','');add(card,'h2',r.name);add(card,'strong','Booth · '+(r.booths.join(' / ')||'Unlisted'));add(card,'p',r.country+' · Directory p. '+r.page);
+ if(!r.products.length)add(card,'p','Pending product research');
+ for(const p of r.products){const line=add(card,'p',p.product+' · '+p.categories.join(' / ')+' · ');if(/^https?:\/\//i.test(p.source)){const link=add(line,'a','Research source');link.href=p.source;link.target='_blank';link.rel='noopener noreferrer'}const meta=(v,fallback)=>typeof v==='string'&&v.trim()?v:fallback;add(card,'p','Source scope: '+meta(p.sourceScope,'Not recorded')+' · Review date: '+meta(p.reviewedOn,'Unknown')+' · Exhibition display: '+meta(p.displayStatus,'Unconfirmed'));}
+ }
+ el('pager').style.display=matches.length>size?'flex':'none';el('prev').disabled=!pageIndex;el('next').disabled=pageIndex+1>=pages;el('page').textContent=(pageIndex+1)+' / '+pages;
+}
+function load(data){
+ const strings=a=>Array.isArray(a)&&a.every(v=>typeof v==='string');
+ if(!data||data.format!=='TVP-personal-products-1'||!Array.isArray(data.rows)||!data.rows.every(r=>r&&typeof r.name==='string'&&strings(r.booths)&&Array.isArray(r.products)&&r.products.every(p=>p&&typeof p.product==='string'&&strings(p.categories)&&typeof p.source==='string')))throw Error('Invalid file');
+ rows=data.rows;const cats=[...new Set(rows.flatMap(r=>r.products.flatMap(p=>p.categories)))].sort();el('category').replaceChildren(new Option('All categories',''),...cats.map(c=>new Option(c,c)));el('query').value='';el('status').value='';pageIndex=0;el('controls').hidden=false;el('message').textContent='Directory source · '+data.directorySource+'. Research entries may describe civilian products, services, institutional functions or historical activities. Source scope and review dates are reported as supplied; exhibition displays are unconfirmed unless separately established.';render();
+}
+el('pager').style.display='none';el('file').onchange=async e=>{try{if(e.target.files.length)load(JSON.parse(await e.target.files[0].text()))}catch{el('message').textContent='Could not read that TVP data file.'}};
+for(const id of ['query','category','status'])el(id).oninput=()=>{pageIndex=0;render()};el('prev').onclick=()=>{pageIndex--;render()};el('next').onclick=()=>{pageIndex++;render()};
+</script></html>

@@ -1,0 +1,3 @@
+# V1 corrective increment 3 — visitor floor-plan reference viewer
+
+2026-12-07. Added a local PNG/JPEG/WebP image viewer in Exhibition Explorer with size/type restrictions, zoom/fit, scrollable viewport, image removal, session retention across workspace changes and object URL cleanup. No upload, automated map interpretation, company/booth overlays, route generation or publication of map assets. Images and zoom remain in session memory only. The existing data seeds and administrative storage are unchanged. Thirteen simulated-DOM checks and script syntax checks passed against the actual updated application. No native-browser or live delivery claim. Full directory, people, location validation and navigation remain incomplete; V1 remains an incomplete prototype.

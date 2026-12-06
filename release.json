@@ -18,7 +18,8 @@
     "seedsUnchanged": true,
     "nativeBrowserAcceptance": "pending",
     "liveHostingVerification": "pending",
-    "correctiveSimulatedDOMChecksPassed": 8
+    "correctiveSimulatedDOMChecksPassed": 17,
+    "correctiveScope": "Existing 20 public civilian reference records only; native browser and hosting unverified."
   },
   "limitations": [
     "Full B36 remains local import; exhibition directory and floor plan not publicly redistributed.",
@@ -26,5 +27,5 @@
     "Public source references have not been independently reverified in this release.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "1"
+  "correctiveIncrement": "2"
 }

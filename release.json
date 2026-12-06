@@ -21,7 +21,18 @@
     "correctiveSimulatedDOMChecksPassed": 17,
     "correctiveScope": "Existing 20 public civilian reference records only; native browser and hosting unverified.",
     "visitorPlanSimulatedChecksPassed": 17,
-    "visitorPlanScope": "Local raster reference viewer, optional isolated IndexedDB storage; storage adapter mocked in tests. Native storage and browser acceptance pending."
+    "visitorPlanScope": "Local raster reference viewer, optional isolated IndexedDB storage; storage adapter mocked in tests. Native storage and browser acceptance pending.",
+    "consolidatedSimulatedChecks": 60,
+    "consolidatedSuites": 6,
+    "consolidatedScope": "Existing public reference, personal import and local image viewer regression checks; duplicate map suite excluded; native acceptance remains pending. Node subprocess runner not executed natively; reporting normalization checked against both result formats.",
+    "consolidatedSuiteCounts": [
+      8,
+      9,
+      17,
+      11,
+      10,
+      5
+    ]
   },
   "limitations": [
     "Full B36 remains local import; exhibition directory and floor plan not publicly redistributed.",
@@ -29,5 +40,5 @@
     "Public source references have not been independently reverified in this release.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "4"
+  "correctiveIncrement": "5"
 }

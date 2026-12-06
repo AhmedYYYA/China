@@ -32,13 +32,21 @@
       11,
       10,
       5
-    ]
+    ],
+    "publicReferenceReview": {
+      "date": "2026-12-07",
+      "records": 20,
+      "direct": 17,
+      "historical": 2,
+      "limited": 1,
+      "structuralChecksPassed": 8
+    }
   },
   "limitations": [
     "Full B36 remains local import; exhibition directory and floor plan not publicly redistributed.",
     "L01–L11 taxonomy retained without complete supplier associations.",
-    "Public source references have not been independently reverified in this release.",
+    "Public civilian activity sources reviewed on 2026-12-07; no event participation or display verification.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "5"
+  "correctiveIncrement": "7"
 }

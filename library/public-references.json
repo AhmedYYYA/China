@@ -1,6 +1,6 @@
 {
   "format": "TVP-personal-products-1",
-  "directorySource": "Independent general civilian references from prior B36 research; not an exhibition directory or attendance list. Source links retained; not reverified for this release.",
+  "directorySource": "Independent civilian activity references; public-source review 7 December 2026. Not an event participation or booth directory. Historical and limited evidence is labelled.",
   "rows": [
     {
       "id": "PUB-001",
@@ -15,9 +15,9 @@
             "Publishing"
           ],
           "source": "https://www.fipp.com/news/eastern-star-how-aerospace-knowledge-press-is-appealing-to-younger-readers-with-its-latest-launch/",
-          "sourceScope": "Publishing association interview; historical",
+          "sourceScope": "FIPP publishing association interview; historical November 2024 youth magazine evidence",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -34,9 +34,9 @@
             "Publishing"
           ],
           "source": "https://aviationweek.com/about",
-          "sourceScope": "Publisher website",
+          "sourceScope": "Publisher about page; civil aviation publishing activity",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -52,10 +52,10 @@
           "categories": [
             "Financial services"
           ],
-          "source": "https://www.abchina.com/en/aboutus/news/201603/t20160317_846111.htm",
-          "sourceScope": "Parent bank reference identifying subsidiary",
+          "source": "https://www.abchina.com/en/aboutus/AboutAabc/network/holding-companiles/",
+          "sourceScope": "Parent bank subsidiary list identifying ABC Financial Leasing; not a service catalogue",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -71,10 +71,10 @@
           "categories": [
             "Consumer photography"
           ],
-          "source": "https://www.insta360.com/",
-          "sourceScope": "Brand catalogue",
+          "source": "https://store.insta360.com/ae/consumer",
+          "sourceScope": "Official consumer camera catalogue",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -91,9 +91,9 @@
             "Publishing"
           ],
           "source": "https://www.caac-magazine.com/index.html",
-          "sourceScope": "Publisher website",
+          "sourceScope": "Publisher site identifies in-flight magazine distributed on airline routes",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -109,10 +109,10 @@
           "categories": [
             "Airline services"
           ],
-          "source": "https://csair.com/sg/en/about/gongsijianjie/",
-          "sourceScope": "Airline website",
+          "source": "https://www.csair.com/sg/en/about/gongsijianjie/",
+          "sourceScope": "Airline company profile; passenger air transportation",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -128,10 +128,10 @@
           "categories": [
             "Airline services"
           ],
-          "source": "https://www.ceairgroup.com/ceairgroup/gsjs_151/dhgk_152/gsjj_153/",
-          "sourceScope": "Holding group reference",
+          "source": "https://www.ceairgroup.com/ceairgroup/gsjs_151/dhgk_152/",
+          "sourceScope": "Holding group profile; commercial passenger air transportation",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -148,9 +148,9 @@
             "Financial services"
           ],
           "source": "https://www.cdbaviation.aero/what-we-do/",
-          "sourceScope": "Corporate website",
+          "sourceScope": "Company commercial aircraft leasing overview",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -166,10 +166,10 @@
           "categories": [
             "Travel services"
           ],
-          "source": "https://www.travelsky.cn/travelsky/gywm/A069004Gone1.html",
-          "sourceScope": "Holding company overview",
+          "source": "https://www.travelskyir.com/html/about_profile.php",
+          "sourceScope": "Subsidiary corporate profile; travel-related information services",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -186,9 +186,9 @@
             "Education"
           ],
           "source": "https://www.cauc.edu.cn/en/Study_with_us/Requirements.htm",
-          "sourceScope": "University admissions",
+          "sourceScope": "University undergraduate and graduate admissions requirements, published 2014; institutional evidence only",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -204,10 +204,10 @@
           "categories": [
             "Education"
           ],
-          "source": "https://en.sjtu.edu.cn/study-sjtu/prospective",
-          "sourceScope": "University website",
+          "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/notices",
+          "sourceScope": "University notices include undergraduate admissions announcements dated November 2026",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -223,10 +223,10 @@
           "categories": [
             "Education"
           ],
-          "source": "https://www.sysu.edu.cn/szdw1/xkjs1/ptbkzy.htm",
-          "sourceScope": "University programme catalogue",
+          "source": "https://jwb.sysu.edu.cn/majors/undergraduate",
+          "sourceScope": "University undergraduate major catalogue includes humanities and economics disciplines",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -243,9 +243,9 @@
             "Education"
           ],
           "source": "https://en.tju.edu.cn/Admissions1/Undergraduates.htm",
-          "sourceScope": "University admissions",
+          "sourceScope": "University undergraduate admissions overview",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -262,9 +262,9 @@
             "Education"
           ],
           "source": "https://www.tsinghua.edu.cn/en/Admissions/Undergraduate/Degree_Programs.htm",
-          "sourceScope": "University programme catalogue",
+          "sourceScope": "University bachelor degree programme catalogue",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -280,10 +280,10 @@
           "categories": [
             "Public services"
           ],
-          "source": "https://www.international.gc.ca/country-pays/china-chine/guangzhou.aspx?lang=eng",
-          "sourceScope": "Government website",
+          "source": "https://www.international.gc.ca/country-pays/china-chine/guangzhou-info.aspx?lang=eng",
+          "sourceScope": "Government of Canada Guangzhou consular services information",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -300,9 +300,9 @@
             "Consumer transport"
           ],
           "source": "https://www.dongfeng-global.com/business/pv",
-          "sourceScope": "Corporate passenger vehicle catalogue",
+          "sourceScope": "Manufacturer passenger vehicle catalogue",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -318,10 +318,10 @@
           "categories": [
             "Consumer electronics"
           ],
-          "source": "https://dsppaaudio.com/",
-          "sourceScope": "Manufacturer catalogue",
+          "source": "https://www.dsppaaudio.com/",
+          "sourceScope": "Manufacturer catalogue lists home theater and karaoke products",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -337,10 +337,10 @@
           "categories": [
             "Consumer goods"
           ],
-          "source": "https://www.pelican.com/us/en/products/coolers/personal-coolers",
-          "sourceScope": "Company catalogue",
+          "source": "https://www.pelican.com/us/en/discover/coolers",
+          "sourceScope": "Manufacturer consumer cooler overview includes personal coolers",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -357,9 +357,9 @@
             "Sporting goods"
           ],
           "source": "https://www.shincellfoam.com/applications/sports-footwear/",
-          "sourceScope": "Manufacturer application page",
+          "sourceScope": "Manufacturer sports and footwear materials application page",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     },
@@ -375,10 +375,10 @@
           "categories": [
             "Consumer electronics"
           ],
-          "source": "https://gotechcn.cn/en/",
-          "sourceScope": "Manufacturer consumer catalogue",
+          "source": "https://www.gotechcn.cn/en/products/15880.html",
+          "sourceScope": "Manufacturer audio/video product catalogue includes televisions",
           "displayStatus": "Unconfirmed",
-          "reviewedOn": null
+          "reviewedOn": "2026-12-07"
         }
       ]
     }

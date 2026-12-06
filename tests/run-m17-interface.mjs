@@ -15,7 +15,7 @@ check(root.includes('href="./library/"'),'library link');
 check(root.includes('For the separate B36 research JSON'),'separate legacy package guidance');
 check(root.includes('.capability-layout>.card{grid-column:1/-1!important'),'mobile layout fix retained');
 check(lib.includes('href="../"'),'return link');
-check(worker.includes('1.0.0-correction4'),'current cache revision');
+check(worker.includes('1.0.0-correction7'),'current cache revision');
 check(root.includes('id="visitor-plan-workspace"'),'visitor image workspace present');
 check(root.includes('id="civilian-workspace"'),'civilian reference workspace present');
 console.log(JSON.stringify(checks,null,2));

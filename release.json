@@ -45,6 +45,11 @@
       "reviewedOn": "2026-12-07",
       "dates": "published organiser dates; main public days reported separately",
       "structuralChecksPassed": 9
+    },
+    "publicWorkspaceIntegration": {
+      "checksPassed": 9,
+      "referenceRegressionChecksPassed": 17,
+      "scope": "Public civilian reference library and dynamic loaded-record counts; native browser verification pending"
     }
   },
   "limitations": [
@@ -53,5 +58,5 @@
     "Public civilian activity sources reviewed on 2026-12-07; no event participation or display verification.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "8"
+  "correctiveIncrement": "9"
 }

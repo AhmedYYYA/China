@@ -40,6 +40,11 @@
       "historical": 2,
       "limited": 1,
       "structuralChecksPassed": 8
+    },
+    "publicEventNotice": {
+      "reviewedOn": "2026-12-07",
+      "dates": "published organiser dates; main public days reported separately",
+      "structuralChecksPassed": 9
     }
   },
   "limitations": [
@@ -48,5 +53,5 @@
     "Public civilian activity sources reviewed on 2026-12-07; no event participation or display verification.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "7"
+  "correctiveIncrement": "8"
 }

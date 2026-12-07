@@ -1,0 +1,30 @@
+{
+  "format": "tvp-public-event-notice-1",
+  "reviewedOn": "2026-12-07",
+  "eventName": "16th Airshow China",
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-13",
+  "mainPublicDays": {
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-13",
+    "status": "reported by regional publication; admission not verified"
+  },
+  "sources": [
+    {
+      "title": "Zhuhai Airshow Group — public ticket information",
+      "url": "https://www.airshow.com.cn/Category_1278/Index.aspx",
+      "scope": "Overall dates; search excerpt reviewed"
+    },
+    {
+      "title": "Zhuhai Airshow Group — event information verification service notice",
+      "url": "https://www.airshow.com.cn/Print.aspx?id=14673",
+      "scope": "Overall dates; search excerpt reviewed, full page not accessible"
+    },
+    {
+      "title": "South — visitor information, 2 December 2026",
+      "url": "https://info.newsgd.com/node_8ac5858e3d/a6573235dc.shtml",
+      "scope": "Overall dates and reported main public days; full text reviewed"
+    }
+  ],
+  "limitations": "No live ticket availability, individual admission, opening hours, exhibitor attendance or verified route claims."
+}

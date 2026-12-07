@@ -55,6 +55,11 @@
       "checksPassed": 9,
       "referenceRegressionChecksPassed": 17,
       "scope": "Session filter state and public library/directory distinction; no native acceptance"
+    },
+    "reviewBackup": {
+      "checksPassed": 13,
+      "referenceRegressionChecksPassed": 26,
+      "scope": "Explicit JSON copy/paste backup for existing independent civilian review groups; merge only, existing conflicts retained. Simulated tests."
     }
   },
   "limitations": [
@@ -63,5 +68,5 @@
     "Public civilian activity sources reviewed on 2026-12-07; no event participation or display verification.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "10"
+  "correctiveIncrement": "11"
 }

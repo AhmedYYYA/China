@@ -916,6 +916,38 @@ function mountCivilianLibrary(doc,env,host,data,query="",arabic=false,filtersSta
  if(filtersState){sector.value=sectors.includes(filtersState.sector)?filtersState.sector:"";group.value=[...groups,"ungrouped"].includes(filtersState.group)?filtersState.group:"";}
  const reset=add(host,"button",L("Clear filters","مسح المرشحات"));reset.type="button";
  const notice=add(host,"p");notice.setAttribute("role","status");
+ const backup=add(host,"details");add(backup,"summary",L("Review backup and recovery","نسخ احتياطي واستعادة للمراجعات"));
+ add(backup,"p",L("Back up review groups for these independent civilian references only. Restore merges new assignments and keeps existing assignments when they conflict.","نسخ احتياطي لمجموعات مراجعة المراجع المدنية المستقلة فقط. تضيف الاستعادة التصنيفات الجديدة وتحتفظ بالتصنيفات الحالية عند التعارض."));
+ const backupLabel=add(backup,"label",L("Review backup JSON — copy or paste","بيانات النسخ الاحتياطي JSON — نسخ أو لصق"));
+ const backupText=add(backupLabel,"textarea");backupText.rows=5;backupText.maxLength=16384;backupText.spellcheck=false;
+ const exportReview=add(backup,"button",L("Generate backup","إنشاء نسخة احتياطية"));exportReview.type="button";
+ const importReview=add(backup,"button",L("Restore and merge","استعادة ودمج"));importReview.type="button";
+ const backupStatus=add(backup,"p");backupStatus.setAttribute("role","status");
+ const allowedIds=new Set(rows.map(r=>r.id));
+ const cleanReviews=obj=>{const out={};for(const r of rows)if(groups.includes(obj?.[r.id]))out[r.id]=obj[r.id];return out;};
+ function validateReviewBackup(text){
+  if(typeof text!=="string"||!text.trim()||text.length>16384)throw Error("invalid size");
+  const obj=JSON.parse(text);
+  if(!obj||obj.format!=="TVP-civilian-review-backup-1"||!obj.reviews||typeof obj.reviews!=="object"||Array.isArray(obj.reviews))throw Error("invalid format");
+  const items=Object.entries(obj.reviews);
+  if(items.length>allowedIds.size||items.some(([id,g])=>!allowedIds.has(id)||!groups.includes(g)))throw Error("invalid assignment");
+  return Object.fromEntries(items);
+ }
+ exportReview.onclick=()=>{
+  try{const fresh=cleanReviews(JSON.parse(env.localStorage.getItem(key)||"{}"));if(stored)saved=fresh;backupStatus.textContent="";}catch{}
+  backupText.value=JSON.stringify({format:"TVP-civilian-review-backup-1",reviews:cleanReviews(saved)},null,2);
+  backupStatus.textContent=L("Backup generated. Copy the JSON to your own file.","تم إنشاء النسخة. انسخ بيانات JSON إلى ملفك الخاص.");render();
+ };
+ importReview.onclick=()=>{
+  try{
+   const incoming=validateReviewBackup(backupText.value);
+   const fresh=cleanReviews(JSON.parse(env.localStorage.getItem(key)||"{}"));
+   const next={...saved,...fresh};let added=0,conflicts=0;
+   for(const [id,g] of Object.entries(incoming)){if(Object.hasOwn(next,id)){if(next[id]!==g)conflicts++;}else{next[id]=g;added++;}}
+   env.localStorage.setItem(key,JSON.stringify(next));saved=next;stored=true;
+   backupStatus.textContent=L("Added: ","تمت إضافة: ")+added+L(" · Existing conflicting assignments kept: "," · التصنيفات الحالية المتعارضة المحفوظة: ")+conflicts;render();
+  }catch{backupStatus.textContent=L("Restore failed: invalid backup or unavailable storage. Existing assignments retained.","تعذرت الاستعادة: نسخة غير صالحة أو تخزين غير متاح. تم الاحتفاظ بالتصنيفات الحالية.");}
+ };
  const summary=add(host,"p");summary.setAttribute("role","status");
  const counts=add(host,"p");counts.className="muted";
  const list=add(host,"div");list.className="civilian-results";
@@ -942,7 +974,7 @@ function mountCivilianLibrary(doc,env,host,data,query="",arabic=false,filtersSta
  if(!stored)notice.textContent=L("Browser storage unavailable; session changes only.","التخزين غير متاح؛ التغييرات لهذه الجلسة فقط.");
  search.oninput=()=>render();sector.onchange=()=>render();group.onchange=()=>render();reset.onclick=()=>{search.value="";sector.value="";group.value="";render();};
  render();
- return {render,search,sector,group,summary,counts,list,reset};
+ return {render,search,sector,group,summary,counts,list,reset,backupText,exportReview,importReview,backupStatus};
 }
 function launchHosted(doc=document,env=globalThis){
  const by=id=>doc.getElementById(id);

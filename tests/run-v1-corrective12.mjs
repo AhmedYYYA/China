@@ -1,0 +1,35 @@
+import fs from 'node:fs';
+const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8'),data=JSON.parse(fs.readFileSync(new URL('../library/public-references.json',import.meta.url),'utf8'));
+function recoveryTests(html,data){
+ const a=html.indexOf("function mountCivilianLibrary("),b=html.indexOf("function launchHosted(",a);
+ const mount=new Function(html.slice(a,b)+"\nreturn mountCivilianLibrary;")();
+ const node=()=>({children:[],value:"",textContent:"",append(x){this.children.push(x)},replaceChildren(...x){this.children=x},setAttribute(){}});
+ const storage=new Map(),key="tvp-public-reference-review-v1",doc={createElement:node};
+ let fail=false;
+ const env={localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>{if(fail)throw Error("Quota");storage.set(k,v);}}};
+ const ids=data.rows.filter(r=>r.id.startsWith("PUB-")&&r.booths.length===0).slice(0,4).map(r=>r.id);
+ const checks=[],check=(ok,name)=>{if(!ok)throw Error(name);checks.push(name);};
+ const api=mount(doc,env,node(),data);
+ const change=(i,g)=>{const select=api.list.children[i].children.at(-1).children[0];select.value=g;select.onchange();};
+ const current=()=>JSON.parse(storage.get(key)||"{}");
+ fail=true;change(0,"Reviewed");change(1,"Follow-up");
+ check(!Object.keys(current()).length,"failed writes do not mutate persisted state");
+ api.exportReview.onclick();let backup=JSON.parse(api.backupText.value).reviews;
+ check(backup[ids[0]]==="Reviewed"&&backup[ids[1]]==="Follow-up","backup includes both pending edits");
+ storage.set(key,JSON.stringify({[ids[2]]:"To read"}));
+ api.exportReview.onclick();backup=JSON.parse(api.backupText.value).reviews;
+ check(backup[ids[2]]==="To read"&&backup[ids[0]]==="Reviewed","backup merges fresh external changes and pending edits");
+ fail=false;change(3,"Reviewed");
+ check(Object.keys(current()).length===4&&current()[ids[0]]==="Reviewed"&&current()[ids[1]]==="Follow-up","next successful write persists all pending edits and external additions");
+ fail=true;change(0,"");
+ api.exportReview.onclick();
+ check(!Object.hasOwn(JSON.parse(api.backupText.value).reviews,ids[0]),"pending removal reflected in export");
+ fail=false;change(1,"To read");
+ check(!Object.hasOwn(current(),ids[0])&&current()[ids[1]]==="To read","pending removal persists on retry");
+ storage.set(key,JSON.stringify({[ids[1]]:"To read"}));
+ api.backupText.value=JSON.stringify({format:"TVP-civilian-review-backup-1",reviews:{[ids[0]]:"Reviewed"}});
+ api.importReview.onclick();
+ check(Object.keys(current()).length===2&&!Object.hasOwn(current(),ids[2]),"restore does not resurrect stale cross-tab deletions");
+ return checks;
+}
+console.log(JSON.stringify(recoveryTests(html,data),null,2));

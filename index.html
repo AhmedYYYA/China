@@ -899,6 +899,7 @@ function mountCivilianLibrary(doc,env,host,data,query="",arabic=false,filtersSta
  const groups=["To read","Reviewed","Follow-up"];
  const sectors=[...new Set(rows.flatMap(r=>r.products.flatMap(p=>p.categories)))].sort();
  let saved={},stored=true;
+ const pendingReviews=new Map();
  try{const parsed=JSON.parse(env.localStorage.getItem(key)||"{}");for(const r of rows)if(groups.includes(parsed?.[r.id]))saved[r.id]=parsed[r.id];}catch{stored=false;}
  const add=(parent,tag,value)=>{const n=doc.createElement(tag);if(value!==undefined)n.textContent=value;parent.append(n);return n;};
  const option=(parent,value,label)=>{const n=add(parent,"option",label);n.value=value;return n;};
@@ -925,6 +926,13 @@ function mountCivilianLibrary(doc,env,host,data,query="",arabic=false,filtersSta
  const backupStatus=add(backup,"p");backupStatus.setAttribute("role","status");
  const allowedIds=new Set(rows.map(r=>r.id));
  const cleanReviews=obj=>{const out={};for(const r of rows)if(groups.includes(obj?.[r.id]))out[r.id]=obj[r.id];return out;};
+ function overlayPending(fresh){
+  const next={...fresh};
+  for(const [id,g] of pendingReviews){if(groups.includes(g))next[id]=g;else delete next[id];}
+  return next;
+ }
+ function readCurrentReviews(){return overlayPending(cleanReviews(JSON.parse(env.localStorage.getItem(key)||"{}")));}
+ function persistReviews(next){env.localStorage.setItem(key,JSON.stringify(next));saved=next;pendingReviews.clear();stored=true;}
  function validateReviewBackup(text){
   if(typeof text!=="string"||!text.trim()||text.length>16384)throw Error("invalid size");
   const obj=JSON.parse(text);
@@ -934,17 +942,17 @@ function mountCivilianLibrary(doc,env,host,data,query="",arabic=false,filtersSta
   return Object.fromEntries(items);
  }
  exportReview.onclick=()=>{
-  try{const fresh=cleanReviews(JSON.parse(env.localStorage.getItem(key)||"{}"));if(stored)saved=fresh;backupStatus.textContent="";}catch{}
+  try{saved=readCurrentReviews();}catch{}
   backupText.value=JSON.stringify({format:"TVP-civilian-review-backup-1",reviews:cleanReviews(saved)},null,2);
   backupStatus.textContent=L("Backup generated. Copy the JSON to your own file.","تم إنشاء النسخة. انسخ بيانات JSON إلى ملفك الخاص.");render();
  };
  importReview.onclick=()=>{
   try{
    const incoming=validateReviewBackup(backupText.value);
-   const fresh=cleanReviews(JSON.parse(env.localStorage.getItem(key)||"{}"));
-   const next={...saved,...fresh};let added=0,conflicts=0;
+   const next=readCurrentReviews();let added=0,conflicts=0;
    for(const [id,g] of Object.entries(incoming)){if(Object.hasOwn(next,id)){if(next[id]!==g)conflicts++;}else{next[id]=g;added++;}}
-   env.localStorage.setItem(key,JSON.stringify(next));saved=next;stored=true;
+   persistReviews(next);
+   notice.textContent=L("Review groups saved on this browser.","حُفظت مجموعات المراجعة في هذا المتصفح.");
    backupStatus.textContent=L("Added: ","تمت إضافة: ")+added+L(" · Existing conflicting assignments kept: "," · التصنيفات الحالية المتعارضة المحفوظة: ")+conflicts;render();
   }catch{backupStatus.textContent=L("Restore failed: invalid backup or unavailable storage. Existing assignments retained.","تعذرت الاستعادة: نسخة غير صالحة أو تخزين غير متاح. تم الاحتفاظ بالتصنيفات الحالية.");}
  };
@@ -968,7 +976,7 @@ function mountCivilianLibrary(doc,env,host,data,query="",arabic=false,filtersSta
     try{const u=new URL(p.source);if(["https:","http:"].includes(u.protocol)&&!u.username&&!u.password){const a=add(card,"a",L("Open source","فتح المصدر"));a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";}}catch{}
    }
    const label=add(card,"label",L("My review group","مجموعة المراجعة"));const select=add(label,"select");option(select,"",L("Not grouped","غير مصنف للمراجعة"));for(const g of groups)option(select,g,groupLabel(g));select.value=saved[r.id]||"";
-   select.onchange=()=>{if(groups.includes(select.value))saved[r.id]=select.value;else delete saved[r.id];try{const fresh=JSON.parse(env.localStorage.getItem(key)||"{}"),next={};for(const item of rows)if(groups.includes(fresh?.[item.id]))next[item.id]=fresh[item.id];if(groups.includes(select.value))next[r.id]=select.value;else delete next[r.id];env.localStorage.setItem(key,JSON.stringify(next));saved=next;stored=true;notice.textContent=L("Review group saved on this browser.","حُفظت مجموعة المراجعة في هذا المتصفح.");}catch{stored=false;notice.textContent=L("Review group changed for this session only.","تغيرت مجموعة المراجعة لهذه الجلسة فقط.");}render();};
+   select.onchange=()=>{const value=groups.includes(select.value)?select.value:null;pendingReviews.set(r.id,value);if(value)saved[r.id]=value;else delete saved[r.id];try{saved=readCurrentReviews();persistReviews(saved);notice.textContent=L("Review group saved on this browser.","حُفظت مجموعة المراجعة في هذا المتصفح.");}catch{stored=false;notice.textContent=L("Review group changed for this session only.","تغيرت مجموعة المراجعة لهذه الجلسة فقط.");}render();};
   }
  }
  if(!stored)notice.textContent=L("Browser storage unavailable; session changes only.","التخزين غير متاح؛ التغييرات لهذه الجلسة فقط.");

@@ -60,6 +60,11 @@
       "checksPassed": 13,
       "referenceRegressionChecksPassed": 26,
       "scope": "Explicit JSON copy/paste backup for existing independent civilian review groups; merge only, existing conflicts retained. Simulated tests."
+    },
+    "reviewRecovery": {
+      "checksPassed": 7,
+      "previousBackupRegressionChecksPassed": 13,
+      "scope": "Simulated DOM and storage: multiple pending edits, pending deletion, recovery after write failure, fresh external changes, backup merge. No native browser acceptance."
     }
   },
   "limitations": [
@@ -68,5 +73,5 @@
     "Public civilian activity sources reviewed on 2026-12-07; no event participation or display verification.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "11"
+  "correctiveIncrement": "12"
 }

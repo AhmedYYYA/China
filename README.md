@@ -1,6 +1,6 @@
 # Technical Visit Platform — V1.0.0
 
-**Initial public release · 6 December 2026 · Owner-accepted current scope.**
+**Initial public release · 6 December 2026 · Owner rejected full delivery; corrective development ongoing.**
 
 [Open application](https://ahmedyyya.github.io/China/) · [Knowledge Library](https://ahmedyyya.github.io/China/library/) · [Release record](docs/RELEASE_V1.0.0.md)
 

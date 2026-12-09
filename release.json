@@ -80,7 +80,16 @@
     },
     "m18FunctionalIncrement2": {
       "scope": "General administrative follow-up correction and isolated native UI smoke",
-      "status": "pending CI"
+      "status": "targeted CI verified",
+      "testedCommit": "e4fc0c0516ddf9c970f67aaf938e34a14002fe84",
+      "workflowRun": 48215450377,
+      "compilerChecks": 9,
+      "simulatedChecks": 98,
+      "nativeLibraryChecks": 10,
+      "administrativeChecks": 28,
+      "nativeAdministrativeChecks": 8,
+      "totalChecks": 153,
+      "limitations": "Chromium smoke with synthetic records; no Safari, live hosting or complete acceptance verification."
     }
   },
   "limitations": [

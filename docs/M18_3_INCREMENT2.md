@@ -1,3 +1,6 @@
 # M18.3 increment 2 — general administrative follow-up editing
 
 Main branch, 9 December 2026. Scope FR-013, local FR-012 revision evidence. Active general personal follow-up records can now be corrected (action, owner, due date, notes, optional general gap link). Revision checks prevent stale writes; finished records must be reopened first. No-op and invalid corrections are rejected. Existing identity, state, source data and storage schema remain unchanged. Cancel discards only unsaved form changes. Native Chromium tests use fictional administrative records in an isolated profile. No new event data, classification or navigation work. Acceptance remains partial pending complete requirements evidence. No live deployment requested or verified.
+
+## Executed verification
+[GitHub Actions run 48215450377](https://github.com/AhmedYYYA/China/actions/runs/48215450377) succeeded at e4fc0c0516ddf9c970f67aaf938e34a14002fe84. 9 compiler checks, 98 simulated regression checks, 10 native library checks, 28 administrative controller/UI assertion checks and 8 native Chromium administrative checks: 153 total. Native test covered task edit availability, prefilled editor, cancel, save, due-date filtering/reset and reload persistence using synthetic records. No full acceptance requirement is newly closed. Safari and live-hosting verification remain open.

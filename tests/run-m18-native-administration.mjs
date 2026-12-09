@@ -55,6 +55,20 @@ try{
  await set('kn-follow-from','2026-12-10');await set('kn-follow-to','2026-12-10');await action('kn-follow-filter');check(!(await textPresent('Corrected native task')),'due-date filter excludes edited task');
  await action('kn-follow-reset');check(await textPresent('Corrected native task'),'reset restores edited task');
  await send('Page.reload',{ignoreCache:true});await openFollow();check(await textPresent('Corrected native task'),'edited task survives native reload');
+ await set('kn-gap-subject','Fictional native gap');await set('kn-gap-owner','Fictional coordinator');await action('kn-save:gap');await until(async()=>await idle()&&await textPresent('Fictional native gap'),'gap saved');
+ const gapAction=await ev("[...document.querySelectorAll('[data-action]')].find(b=>b.dataset.action.startsWith('kn-gap-edit:'))?.dataset.action");
+ check(!!gapAction,'created gap offers edit control');const gapId=gapAction.split(':')[1];
+ await action(gapAction);check(await ev("document.getElementById('kn-gap-subject').value==='Fictional native gap'"),'gap editor preloads record');
+ await set('kn-gap-subject','Corrected native gap');await action('kn-save:gap');await until(async()=>await idle()&&await textPresent('Corrected native gap'),'gap correction saved');
+ check(!(await textPresent('Fictional native gap')),'gap correction replaces displayed subject');
+ await action('kn-gap:'+gapId+':closed');check(await ev("!!document.getElementById('kn-closure-reason')"),'closure opens targeted rationale form');
+ await set('kn-closure-reason','Fictional cancelled rationale');await action('kn-gap-close-cancel');await until(()=>ev("!document.getElementById('kn-closure-reason')"),'closure cancelled');
+ check(!(await textPresent('Fictional cancelled rationale')),'cancelled closure does not save rationale');
+ await action('kn-gap:'+gapId+':closed');await set('kn-closure-reason','Fictional native rationale');await action('kn-gap-confirm');await until(async()=>await idle()&&await textPresent('Fictional native rationale'),'closure saved');
+ check(await ev("![...document.querySelectorAll('[data-action]')].some(b=>b.dataset.action==="+JSON.stringify(gapAction)+")"),'closed gap edit control removed');
+ await action('kn-gap:'+gapId+':open');await until(async()=>await idle()&&await ev("[...document.querySelectorAll('[data-action]')].some(b=>b.dataset.action==="+JSON.stringify(gapAction)+")"),'gap reopened');
+ check(await textPresent('Fictional native rationale'),'reopening preserves closure rationale');
+ await send('Page.reload',{ignoreCache:true});await openFollow();check(await textPresent('Fictional native rationale')&&await textPresent('Corrected native gap'),'gap correction and rationale survive native reload');
  const version=await send('Browser.getVersion');
  console.log(JSON.stringify({kind:'native-browser-administrative-smoke',engine:version.product,checks,total:checks.length},null,2));
 }catch(e){console.error(stderr);throw e;}

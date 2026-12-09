@@ -17,6 +17,8 @@ jobs:
           persist-credentials: false
       - name: Node runtime
         run: node --version
+      - name: Compile standalone HTML and check source drift
+        run: node scripts/generate-m18-html.mjs --check
       - name: Validate public artifact allowlist and hashes
         run: node scripts/build-m18-public.mjs --check
       - name: Run consolidated simulated suites

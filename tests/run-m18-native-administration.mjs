@@ -69,6 +69,16 @@ try{
  await action('kn-gap:'+gapId+':open');await until(async()=>await idle()&&await ev("[...document.querySelectorAll('[data-action]')].some(b=>b.dataset.action==="+JSON.stringify(gapAction)+")"),'gap reopened');
  check(await textPresent('Fictional native rationale'),'reopening preserves closure rationale');
  await send('Page.reload',{ignoreCache:true});await openFollow();check(await textPresent('Fictional native rationale')&&await textPresent('Corrected native gap'),'gap correction and rationale survive native reload');
+ await action('kn-tab:capture');await set('note-title','Fictional reference note');await set('note-summary','Fictional administrative summary');await action('note-save:draft');await until(async()=>await idle()&&await textPresent('Fictional reference note'),'reference note saved');
+ await action('kn-tab:references');await set('kn-reference-title','Fictional native reference');await set('kn-reference-description','Original fictional context');await action('kn-save:reference');await until(async()=>await idle()&&await textPresent('Fictional native reference'),'reference saved');
+ const refAction=await ev("[...document.querySelectorAll('[data-action]')].find(b=>b.dataset.action.startsWith('kn-reference-edit:'))?.dataset.action");
+ check(!!refAction,'saved reference offers metadata edit');
+ await action(refAction);check(await ev("document.getElementById('kn-referenceEdit-title').value==='Fictional native reference'"),'reference editor preloads metadata');
+ await set('kn-referenceEdit-title','Cancelled native correction');await action('kn-reference-cancel');await until(()=>ev("!document.getElementById('kn-referenceEdit-title')"),'reference edit cancelled');check(await textPresent('Fictional native reference'),'cancel preserves reference');
+ await action(refAction);await set('kn-referenceEdit-title','Corrected native reference');await set('kn-referenceEdit-description','Corrected native context');await action('kn-save:referenceEdit');await until(async()=>await idle()&&await textPresent('Corrected native reference'),'reference correction saved');check(await textPresent('Corrected native context'),'reference context updated');
+ await send('Page.reload',{ignoreCache:true});await openFollow();await action('kn-tab:references');check(await textPresent('Corrected native reference'),'reference correction survives browser reload');
+ await action('kn-tab:capture');const noteAction=await ev("[...document.querySelectorAll('[data-action]')].find(b=>b.dataset.action.startsWith('note-edit:'))?.dataset.action");await action(noteAction);await action('note-save:complete');await until(async()=>await idle()&&await ev("[...document.querySelectorAll('[data-action]')].some(b=>b.dataset.action.startsWith('note-reopen:'))"),'linked note completed');
+ await action('kn-tab:references');check(await textPresent('Corrected native reference')&&await ev("![...document.querySelectorAll('[data-action]')].some(b=>b.dataset.action==="+JSON.stringify(refAction)+")"),'completed note locks metadata editor');
  const version=await send('Browser.getVersion');
  console.log(JSON.stringify({kind:'native-browser-administrative-smoke',engine:version.product,checks,total:checks.length},null,2));
 }catch(e){console.error(stderr);throw e;}

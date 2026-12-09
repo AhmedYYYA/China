@@ -103,6 +103,10 @@
       "nativeAdministrativeChecks": 16,
       "totalChecks": 177,
       "limitations": "Synthetic administrative records in Chromium; Safari, live hosting and full acceptance unverified."
+    },
+    "m18FunctionalIncrement4": {
+      "scope": "Draft-only general administrative reference metadata correction and linked-note protection",
+      "status": "pending CI"
     }
   },
   "limitations": [
@@ -111,5 +115,5 @@
     "Public civilian activity sources reviewed on 2026-12-07; no event participation or display verification.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "15"
+  "correctiveIncrement": "16"
 }

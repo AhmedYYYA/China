@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 const read=p=>readFile(new URL('../'+p,import.meta.url),'utf8');
 const names=['01-attachments.js','02-contract.js','03-storage.js','04-administration.js','05-foundation.js'];
 const source=(await Promise.all(names.map(n=>read('src/public-app/js/'+n)))).join('');
-const {createFoundation,createMemoryStore,filterAdministrativeFollowups}=new Function('LOCAL_DATA_MODE',source+'\nreturn {createFoundation,createMemoryStore,filterAdministrativeFollowups};')(false);
+const {createFoundation,createMemoryStore,filterAdministrativeFollowups}=new Function(source+'\nreturn {createFoundation,createMemoryStore,filterAdministrativeFollowups};')();
 const seed=JSON.parse(await read('src/public-app/public-shell-seed.json')),now='2026-12-09T00:00:00Z',store=createMemoryStore(),app=createFoundation(store,()=>now),checks=[];
 await app.boot(seed);
 const record=()=>app.snapshot().privateWorkspace.records;

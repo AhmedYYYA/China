@@ -67,8 +67,16 @@
       "scope": "Simulated DOM and storage: multiple pending edits, pending deletion, recovery after write failure, fresh external changes, backup merge. No native browser acceptance."
     },
     "m18FunctionalIncrement": {
-      "scope": "Local general administrative question correction and follow-up status/due-date filters; candidate CI evidence required",
-      "status": "pending CI"
+      "scope": "Local general administrative question correction and follow-up status/due-date filters",
+      "status": "targeted CI verified",
+      "testedCommit": "6a0c22f1741aa856996036d84af8554a0fd0b5e5",
+      "workflowRun": 48213118321,
+      "compilerChecks": 9,
+      "simulatedChecks": 98,
+      "nativeLibraryChecks": 10,
+      "administrativeChecks": 15,
+      "totalChecks": 132,
+      "limitations": "New administrative controls tested through storage controller and generated UI assertions; no native-browser interaction acceptance for those controls."
     }
   },
   "limitations": [

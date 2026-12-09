@@ -26,3 +26,5 @@ jobs:
           node scripts/build-m18-public.mjs "$RUNNER_TEMP/tvp-build-a"
           node scripts/build-m18-public.mjs "$RUNNER_TEMP/tvp-build-b"
           diff -r "$RUNNER_TEMP/tvp-build-a" "$RUNNER_TEMP/tvp-build-b"
+      - name: Native Chromium library smoke (isolated local profile)
+        run: node tests/run-m18-native-library.mjs

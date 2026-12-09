@@ -106,7 +106,16 @@
     },
     "m18FunctionalIncrement4": {
       "scope": "Draft-only general administrative reference metadata correction and linked-note protection",
-      "status": "pending CI"
+      "status": "targeted CI verified",
+      "testedCommit": "5c279a4fb7e90bb5c6fbba06fec158f84af13305",
+      "workflowRun": 48225294761,
+      "compilerChecks": 9,
+      "simulatedChecks": 98,
+      "nativeLibraryChecks": 10,
+      "administrativeChecks": 56,
+      "nativeAdministrativeChecks": 22,
+      "totalChecks": 195,
+      "limitations": "Synthetic general administrative records and preview source in Chromium; Safari, live hosting and full acceptance unverified."
     }
   },
   "limitations": [

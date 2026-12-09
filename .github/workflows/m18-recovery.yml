@@ -34,3 +34,5 @@ jobs:
         run: node tests/run-m18-native-library.mjs
       - name: General administrative functional regression
         run: node tests/run-m18-functional.mjs
+      - name: Native Chromium administrative smoke (synthetic records)
+        run: node tests/run-m18-native-administration.mjs

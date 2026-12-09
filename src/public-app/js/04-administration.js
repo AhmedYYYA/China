@@ -92,6 +92,16 @@ function applyKnowledgeCommand(workspace,pub,command,now,snapshotRevision){
  case "gap":make("gaps",c.id,{subject:txt(c.subject,500,true),companyId:null,classificationCodes:[],reason:txt(c.reason??""),priority:choice(c.priority,["high","medium","low"]),owner:txt(c.owner??""),dueDate:due(c.dueDate??null),evidenceIds:[],status:"open",closureReason:""});break;
  case "gapStatus":{const g=by("gaps",c.id);if(g.companyId!==null||g.classificationCodes.length)throw Error("general administrative gap required");const transitions={open:["requested","closed"],requested:["received","open","closed"],received:["under_review","requested","closed"],under_review:["closed","requested"],closed:["open"]};const status=choice(c.status,transitions[g.status]);const reason=status==="closed"?txt(c.reason,12000,true):"";change("gaps",g,{status,closureReason:reason},"Administrative gap status changed");break;}
  case "followUp":{const g=c.gapId?by("gaps",c.gapId):null;if(g&&(g.companyId!==null||g.classificationCodes.length))throw Error("general gap required");make("followUps",c.id,{gapId:g?.id??null,companyId:null,action:txt(c.action,12000,true),owner:txt(c.owner??""),dueDate:due(c.dueDate??null),status:"open",notes:txt(c.notes??"")});break;}
+ case "followEdit":{
+ const f=by("followUps",c.id);
+ if(f.companyId!==null)throw Error("general follow-up required");
+ const generalGap=id=>{if(id===null||id==="")return null;const g=by("gaps",id);if(g.companyId!==null||g.classificationCodes.length)throw Error("general gap required");return g.id;};
+ generalGap(f.gapId);
+ if(!["open","in_progress"].includes(f.status))throw Error("finished follow-up is locked; reopen before editing");
+ if(c.expectedRevision!==f.revision)throw Error("follow-up revision changed; reopen editor");
+ const values={action:txt(c.action,12000,true),owner:txt(c.owner??""),dueDate:due(c.dueDate??null),notes:txt(c.notes??""),gapId:generalGap(c.gapId??null)};
+ if(Object.keys(values).every(k=>values[k]===(f[k]??(k==="owner"||k==="notes"?"":null))))throw Error("follow-up unchanged");
+ change("followUps",f,values,"General administrative follow-up details corrected");break;}
  case "followStatus":{const f=by("followUps",c.id);if(f.companyId!==null)throw Error("general follow-up required");const transitions={open:["in_progress","closed","cancelled"],in_progress:["closed","cancelled","open"],closed:["open"],cancelled:["open"]};change("followUps",f,{status:choice(c.status,transitions[f.status])},"Administrative follow-up status changed");break;}
  case "report":{const reportType=choice(c.reportType,ADMIN_REPORT_TYPES),lang=choice(c.language,["en","ar"]),l=(en,ar)=>lang==="ar"?ar:en,day=c.date?due(c.date):null;if(reportType==="daily"&&(!day||day<event.startDate||day>event.endDate))throw Error("daily report requires event date");if(reportType!=="daily"&&day)throw Error("date scope only for daily report");
  const p=pub.records,company=reportType==="company"?p.sourceRows.find(x=>x.id===c.sourceRowId&&x.eventId===event.id):null,category=reportType==="classification"?p.classifications.find(x=>x.code===c.classificationCode):null;

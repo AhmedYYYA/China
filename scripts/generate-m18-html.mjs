@@ -28,8 +28,8 @@ function assemble(template,values){
  assert(!/@@TVP_[A-Za-z0-9_-]+@@/.test(result),'Unresolved template marker');
  return result;
 }
-function executable(code){assert(!/<\\/script/i.test(code),'Script contains closing tag');new Function(code);return code;}
-function css(code){assert(!/<\\/style/i.test(code),'Style contains closing tag');return code;}
+function executable(code){assert(!code.toLowerCase().includes('</script'),'Script contains closing tag');new Function(code);return code;}
+function css(code){assert(!code.toLowerCase().includes('</style'),'Style contains closing tag');return code;}
 export async function generatePublicHtml(base=root){
  const get=p=>read(p,base);
  const publicData=JSON.parse(await get('library/public-references.json'));

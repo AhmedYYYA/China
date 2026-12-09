@@ -32,3 +32,5 @@ jobs:
           diff -r "$RUNNER_TEMP/tvp-build-a" "$RUNNER_TEMP/tvp-build-b"
       - name: Native Chromium library smoke (isolated local profile)
         run: node tests/run-m18-native-library.mjs
+      - name: General administrative functional regression
+        run: node tests/run-m18-functional.mjs

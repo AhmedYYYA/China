@@ -54,6 +54,7 @@ function applyKnowledgeCommand(workspace,pub,command,now,snapshotRevision){
  const change=(k,x,values,reason)=>{const prev=x.revision;Object.assign(x,values);x.revision++;x.updatedAt=now;audit(k,x,prev,reason);};
  switch(c.type){
  case "question":make("questions",c.id,{text:txt(c.text,12000,true),category:"Q10",classificationCodes:[],companyIds:[],active:true});break;
+ case "questionEdit":{const q=by("questions",c.id);if(q.category!=="Q10"||q.companyIds.length||q.classificationCodes.length)throw Error("general question required");if(c.expectedRevision!==q.revision)throw Error("question revision changed; reopen editor");if(r.answers.some(a=>a.questionId===q.id))throw Error("answered question is locked; create a new question");const next=txt(c.text,12000,true);if(next===q.text)throw Error("question text unchanged");change("questions",q,{text:next},"General question wording corrected before any answers");break;}
  case "questionActive":{const q=by("questions",c.id);if(q.category!=="Q10"||q.companyIds.length||q.classificationCodes.length)throw Error("general question required");if(typeof c.active!=="boolean")throw Error("invalid active flag");change("questions",q,{active:c.active},"Question availability changed");break;}
  case "answer":{const q=by("questions",c.questionId);if(!q.active||q.category!=="Q10"||q.companyIds.length||q.classificationCodes.length)throw Error("general active question required");
  const n=c.noteId?note(c.noteId):null;if(n&&n.status!=="draft")throw Error("link answers to draft notes only");
@@ -180,3 +181,15 @@ function searchPersonalHistory(records,publicRecords,filters={}){
 
 
 
+
+/* General personal administrative records only; no eventId in this schema. */
+function filterAdministrativeFollowups(records,filters={}){
+ const states={gap:["open","requested","received","under_review","closed"],task:["open","in_progress","closed","cancelled"]};
+ const status=filters.status??"all",from=filters.from??"",to=filters.to??"",undated=filters.undated===true;
+ const date=v=>typeof v==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v+"T00:00:00Z"))&&new Date(v+"T00:00:00Z").toISOString().slice(0,10)===v;
+ if(!undated&&((from&&!date(from))||(to&&!date(to))||(from&&to&&from>to)))throw Error("invalid administrative due date range");
+ if(!["all","active","finished"].includes(status))throw Error("invalid administrative status filter");
+ const match=(x,kind)=>states[kind].includes(x.status)&&(status==="all"||(status==="finished")===["closed","cancelled"].includes(x.status))&&(undated?x.dueDate===null:(!from&&!to||date(x.dueDate)&&(!from||x.dueDate>=from)&&(!to||x.dueDate<=to)));
+ const gaps=records.gaps.filter(g=>g.companyId===null&&!g.classificationCodes.length),eligible=new Set(gaps.map(g=>g.id));
+ return {gaps:gaps.filter(g=>match(g,"gap")),tasks:records.followUps.filter(t=>t.companyId===null&&(t.gapId===null||eligible.has(t.gapId))&&match(t,"task"))};
+}

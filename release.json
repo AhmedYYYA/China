@@ -65,6 +65,10 @@
       "checksPassed": 7,
       "previousBackupRegressionChecksPassed": 13,
       "scope": "Simulated DOM and storage: multiple pending edits, pending deletion, recovery after write failure, fresh external changes, backup merge. No native browser acceptance."
+    },
+    "m18FunctionalIncrement": {
+      "scope": "Local general administrative question correction and follow-up status/due-date filters; candidate CI evidence required",
+      "status": "pending CI"
     }
   },
   "limitations": [
@@ -73,5 +77,5 @@
     "Public civilian activity sources reviewed on 2026-12-07; no event participation or display verification.",
     "Development branch not merged."
   ],
-  "correctiveIncrement": "12"
+  "correctiveIncrement": "13"
 }

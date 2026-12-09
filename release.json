@@ -93,7 +93,16 @@
     },
     "m18FunctionalIncrement3": {
       "scope": "General administrative gap editing and targeted closure rationale preservation",
-      "status": "pending CI"
+      "status": "targeted CI verified",
+      "testedCommit": "f3b815a11b2e0d24d891054a7a78647f3ed2ea20",
+      "workflowRun": 48215856321,
+      "compilerChecks": 9,
+      "simulatedChecks": 98,
+      "nativeLibraryChecks": 10,
+      "administrativeChecks": 44,
+      "nativeAdministrativeChecks": 16,
+      "totalChecks": 177,
+      "limitations": "Synthetic administrative records in Chromium; Safari, live hosting and full acceptance unverified."
     }
   },
   "limitations": [

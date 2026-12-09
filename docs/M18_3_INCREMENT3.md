@@ -1,3 +1,6 @@
 # M18.3 increment 3 — general administrative gap editing
 
 Main branch, 9 December 2026. Scope FR-013, local FR-012 revision evidence. Edit open general personal gap subject, reason, priority, owner and due date; preserve existing identity and linked tasks. Closed records require reopening. Revision protection for edit and transition commands. Closing opens an explicit record-specific confirmation form; cancellation saves nothing. Previous closure rationale stays visible on reopening and is retained in existing revision history when later replaced. No automatic task closure or deletion. No new schema, public data, classifications or event navigation. Targeted controller and native tests use fictional administrative records. Full acceptance and live deployment remain open.
+
+## Executed verification
+[GitHub Actions run 48215856321](https://github.com/AhmedYYYA/China/actions/runs/48215856321) succeeded at f3b815a11b2e0d24d891054a7a78647f3ed2ea20. 9 compiler, 98 simulated regression, 10 native library, 44 administrative functional and 16 native administrative checks: 177 total. Verified gap editing, stale revision protection, targeted closure, cancellation, rationale retention, linked-task integrity and reload persistence using synthetic records. No full acceptance requirement is newly closed; Safari and live hosting remain open.

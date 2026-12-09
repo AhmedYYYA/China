@@ -1,7 +1,7 @@
 name: M18 recovery checks
 on:
   push:
-    branches: [recovery/m18-baseline]
+    branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:

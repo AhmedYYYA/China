@@ -1,0 +1,246 @@
+{
+  "milestone": "M18",
+  "baseline": "2baa29f7e378078bfffa5113a626b224fb42f009",
+  "historicalEvidence": "https://github.com/AhmedYYYA/China/blob/5554c0a63876242dc706c70c84246fbca9dfeb84/tests/m09-phase14-acceptance.json",
+  "scope": "No historical result promoted to acceptance of the current candidate.",
+  "requirements": [
+    {
+      "requirement": "FR-001",
+      "test": "AT-001",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-002",
+      "test": "AT-002",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-003",
+      "test": "AT-003",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-004",
+      "test": "AT-004",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-005",
+      "test": "AT-005",
+      "priorRecordedStatus": "Blocked",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-006",
+      "test": "AT-006",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-007",
+      "test": "AT-007",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-008",
+      "test": "AT-008",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-009",
+      "test": "AT-009",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-010",
+      "test": "AT-010",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-011",
+      "test": "AT-011",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-012",
+      "test": "AT-012",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-013",
+      "test": "AT-013",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-014",
+      "test": "AT-014",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-015",
+      "test": "AT-015",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-016",
+      "test": "AT-016",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-017",
+      "test": "AT-017",
+      "priorRecordedStatus": "Blocked",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-018",
+      "test": "AT-018",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-019",
+      "test": "AT-019",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-020",
+      "test": "AT-020",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-021",
+      "test": "AT-021",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-022",
+      "test": "AT-022",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-023",
+      "test": "AT-023",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-024",
+      "test": "AT-024",
+      "priorRecordedStatus": "Blocked",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-025",
+      "test": "AT-025",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-026",
+      "test": "AT-026",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-027",
+      "test": "AT-027",
+      "priorRecordedStatus": "Blocked",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-028",
+      "test": "AT-028",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-029",
+      "test": "AT-029",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-030",
+      "test": "AT-030",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-031",
+      "test": "AT-031",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-032",
+      "test": "AT-032",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-033",
+      "test": "AT-033",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    },
+    {
+      "requirement": "FR-034",
+      "test": "AT-034",
+      "priorRecordedStatus": "Partial",
+      "recoveryAcceptance": "not closed",
+      "evidenceRequired": "candidate-specific executed acceptance, documented result and owner approval"
+    }
+  ]
+}

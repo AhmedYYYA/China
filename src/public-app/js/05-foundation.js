@@ -1,0 +1,103 @@
+const FOUNDATION_VERSION="0.1.3-foundation";
+function requirePackage(p,type,context=null){
+ if(!p||p.packageType!==type)throw Error("incorrect package scope");
+ const v=validatePackage(p,context);if(!v.ok)throw Error(v.errors.slice(0,8).join("; "));
+ if(type==="public"&&(p.records.publicAssets.length||p.manifest.assetIds.length))throw Error("public binary assets are not supported; preserve original package");
+ return p;
+}
+function newWorkspace(pub,now){
+ const records=Object.fromEntries(makeContract().privateKeys.map(k=>[k,[]]));
+ records.settings.push({id:"LOCAL-SETTINGS",revision:1,createdAt:now,updatedAt:now,language:"ar",theme:"system",digits:"western",calendar:"gregory",activeEventId:pub.eventId,activeDate:null,context:"prepare"});
+ return requirePackage({schemaVersion:"1.0.0",packageType:"private",datasetVersion:"1.0.0-workspace",createdAt:now,sourceAsOfDate:null,eventId:pub.eventId,records,manifest:{sourceFiles:[],assetIds:[],sourcePackageVersion:null,stage:"workspace",publicationApproved:false,routingApproved:false}},"private",pub);
+}
+function validateNoteRecovery(x,eventId){
+ if(!x||Object.getPrototypeOf(x)!==Object.prototype||Object.keys(x).some(k=>!["captureMode","eventId","observation","savedAt","summary","title","purpose","administrativeOutcome","followUp","administrativeAppointmentId"].includes(k))||x.eventId!==eventId||!["quick","structured","detailed"].includes(x.captureMode)||typeof x.savedAt!=="string"||!Number.isFinite(Date.parse(x.savedAt)))throw Error("invalid unfinished note recovery");
+ for(const [k,n] of [["title",500],["summary",12000],["observation",12000]])if(typeof x[k]!=="string"||x[k].length>n)throw Error("invalid unfinished note recovery text");
+ for(const k of ["purpose","administrativeOutcome","followUp"])if(x[k]!==undefined&&(typeof x[k]!=="string"||x[k].length>12000))throw Error("invalid recovery detail");
+ if(x.administrativeAppointmentId!==undefined&&x.administrativeAppointmentId!==null&&(typeof x.administrativeAppointmentId!=="string"||!/^ADM-[A-Za-z0-9_-]{1,90}$/.test(x.administrativeAppointmentId)))throw Error("invalid recovery appointment link");
+ if(![x.title,x.summary,x.observation,x.purpose,x.administrativeOutcome,x.followUp].some(v=>v?.trim()))throw Error("unfinished note recovery is empty");return x;
+}
+function inspectSnapshot(s){
+ if(!s||!Number.isSafeInteger(s.revision)||s.revision<0)throw Error("invalid storage revision");
+ if(s.publicPackage===null&&s.privateWorkspace===null&&s.publicBackup===null&&s.revision===0&&!s.privateRecovery&&!s.noteRecovery)return s;
+ requirePackage(s.publicPackage,"public");requirePackage(s.privateWorkspace,"private",s.publicPackage);
+ if(s.revision===0)throw Error("nonempty snapshot has zero revision");
+ if(s.publicPackage.eventId!==s.privateWorkspace.eventId)throw Error("workspace event mismatch");
+ if(s.privateWorkspace.records.settings.length!==1)throw Error("exactly one settings record required");
+ if(s.publicBackup!==null){requirePackage(s.publicBackup,"public");if(s.publicBackup.eventId!==s.publicPackage.eventId)throw Error("backup event mismatch");}
+ if(s.privateRecovery!=null){const p=s.privateRecovery;if(!Number.isSafeInteger(p.revision)||p.revision<1||p.revision>s.revision)throw Error("invalid recovery revision");if(p.revision===s.revision){requirePackage(p.workspace,"private",s.publicPackage);if(p.workspace.eventId!==s.publicPackage.eventId||p.workspace.records.settings.length!==1)throw Error("invalid recovery workspace");}}
+ if(s.noteRecovery!=null)validateNoteRecovery(s.noteRecovery,s.publicPackage.eventId);
+ return s;
+}
+function directoryProjection(pub){
+ return requirePackage(pub,"public").records.sourceRows.map(r=>({id:r.id,name:r.companyNameAsPrinted,country:r.countryRegionAsPrinted,page:r.sourcePage}));
+}
+function searchDirectory(rows,query="",country="all"){
+ const q=String(query).slice(0,500).trim().toLocaleLowerCase();
+ return rows.filter(r=>(country==="all"||r.country===country)&&(!q||[r.id,r.name,r.country].some(v=>v.toLocaleLowerCase().includes(q))));
+}
+function createFoundation(store,clock=()=>new Date().toISOString()){
+ let state=null;
+ const active=()=>{if(!state)throw Error("not initialized");return state;};
+ async function reload(){const raw=await store.read();const checked=inspectSnapshot(raw);state=checked;return COPY(state);}
+ async function boot(seed){
+  requirePackage(seed,"public");
+  const raw=await store.read();inspectSnapshot(raw);if(LOCAL_DATA_MODE&&raw.revision!==0&&JSON.stringify(raw.publicPackage)!==JSON.stringify(seed))throw Error("Stored dataset differs from selected package; no records overwritten. Use matching package.");
+  if(raw.revision===0){const pub=COPY(seed),workspace=newWorkspace(pub,clock());const next=inspectSnapshot({revision:1,publicPackage:pub,privateWorkspace:workspace,publicBackup:null});try{const committed=await store.commit(0,{publicPackage:pub,privateWorkspace:workspace});if(committed!==1)throw Error("unexpected initial revision; reopen storage");state=next;return COPY(state);}catch(e){if(e.code!=="REVISION_CONFLICT")throw e;const winner=inspectSnapshot(await store.read());if(winner.revision===0||winner.publicPackage.eventId!==pub.eventId||LOCAL_DATA_MODE&&JSON.stringify(winner.publicPackage)!==JSON.stringify(pub))throw e;state=winner;return COPY(state);}}
+  if(raw.publicPackage.eventId!==seed.eventId){state=null;throw Error("stored event differs from embedded event; preserve storage and use the matching edition");}state=raw;return COPY(state);
+ }
+ async function write(patch){const s=active(),safe={privateRecovery:null,...patch},next={...s,...COPY(safe),revision:s.revision+1};for(const k of ["privateRecovery","noteRecovery"])if(next[k]===null)delete next[k];inspectSnapshot(next);const revision=await store.commit(s.revision,safe);if(revision!==next.revision)throw Error("unexpected committed revision; reload storage before retrying");state=next;return COPY(state);}
+ const checkpoint=()=>{const s=active(),p=s.privateRecovery;return p&&p.revision===s.revision?p:null;};
+ // Previous committed workspace and replacement are stored in the same transaction.
+ async function replacePrivate(p){const s=active();if(s.noteRecovery)throw Error("export or discard unfinished note recovery before replacing workspace");return write({privateWorkspace:p,privateRecovery:{workspace:s.privateWorkspace,revision:s.revision+1},noteRecovery:null});}
+
+ return {kind:store.kind,boot,reload,snapshot:()=>COPY(active()),
+  async setPreference(key,value){
+   const allowed={language:["ar","en"],theme:["light","dark","system"],digits:["western","arabic"],calendar:["gregory","hijri"],context:["prepare","explore","consolidate"]};
+   if(!Object.hasOwn(allowed,key)||!allowed[key].includes(value))throw Error("invalid preference");
+   const s=active(),w=COPY(s.privateWorkspace);
+   if(w.records.settings.length!==1)throw Error("settings identity review required");
+   const settings=w.records.settings[0];settings[key]=value;settings.revision++;settings.updatedAt=clock();
+   requirePackage(w,"private",s.publicPackage);return write({privateWorkspace:w});
+  },
+  async administrative(command){const s=active(),w=applyAdministrativeCommand(s.privateWorkspace,s.publicPackage,command,clock());requirePackage(w,"private",s.publicPackage);return write({privateWorkspace:w});},
+  async knowledge(command){const s=active(),w=applyKnowledgeCommand(s.privateWorkspace,s.publicPackage,command,clock(),s.revision);requirePackage(w,"private",s.publicPackage);return write({privateWorkspace:w});},
+  previewPublic(text){const s=active(),p=requirePackage(parsePackage(text),"public");return previewPublicUpdate(s.publicPackage,p,s.privateWorkspace);},
+  async updatePublic(text,approved=false){
+   const s=active(),next=requirePackage(parsePackage(text),"public");
+   const result=applyPublicUpdate(s.publicPackage,next,s.privateWorkspace,approved);
+   return write({publicPackage:result.publicPackage,publicBackup:result.backup});
+  },
+  exportPrivate(){const s=active();return JSON.stringify(s.privateWorkspace,null,2);},
+  exportPublic(){return JSON.stringify(active().publicPackage,null,2);},
+  recoveryInfo(){const p=checkpoint();return p?{revision:p.revision,recordCount:Object.values(p.workspace.records).reduce((n,x)=>n+x.length,0)}:null;},
+  exportRecovery(){const p=checkpoint();if(!p)throw Error("no current recovery checkpoint");return JSON.stringify(p.workspace,null,2);},
+  async undoPrivateReplacement(approved=false){const p=checkpoint();if(approved!==true||!p)throw Error("current checkpoint and explicit approval required");requirePackage(p.workspace,"private",active().publicPackage);return write({privateWorkspace:p.workspace});},
+  noteRecoveryInfo(){return active().noteRecovery?COPY(active().noteRecovery):null;},
+  async saveNoteRecovery(form,approved=false){if(approved!==true)throw Error("explicit recovery copy approval required");const s=active(),p=validateNoteRecovery({eventId:s.publicPackage.eventId,savedAt:clock(),title:form.title,summary:form.summary,observation:form.observation,captureMode:form.captureMode,...Object.fromEntries(["purpose","administrativeOutcome","followUp","administrativeAppointmentId"].filter(k=>form[k]!==undefined).map(k=>[k,k==="administrativeAppointmentId"?(form[k]||null):form[k]]))},s.publicPackage.eventId);return write({noteRecovery:p});},
+  async discardNoteRecovery(approved=false){if(approved!==true||!active().noteRecovery)throw Error("current recovery copy and explicit approval required");return write({noteRecovery:null});},
+  previewPrivate(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
+   if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");
+   if(p.records.settings.length!==1)throw Error("exactly one settings record required");
+   return Object.fromEntries(Object.entries(p.records).map(([k,v])=>[k,v.length]));},
+  async restorePrivate(text,approved=false){
+   if(approved!==true)throw Error("restore requires explicit approval");
+   const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);
+   if(p.eventId!==s.publicPackage.eventId)throw Error("workspace event mismatch");
+   if(p.records.settings.length!==1)throw Error("exactly one settings record required");
+   return replacePrivate(p);
+  },
+  verifyResetBackup(text){const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(JSON.stringify(p)!==JSON.stringify(s.privateWorkspace))throw Error("reset requires an exact current private JSON backup; export again");return true;},
+  async resetPrivate(text,approved=false){if(approved!==true)throw Error("reset requires explicit approval");const s=active(),p=requirePackage(parsePackage(text,s.publicPackage),"private",s.publicPackage);if(JSON.stringify(p)!==JSON.stringify(s.privateWorkspace))throw Error("reset requires an exact current private JSON backup; export again");return replacePrivate(newWorkspace(s.publicPackage,clock()));},
+  async rollbackPublic(approved=false){
+   if(!approved)throw Error("rollback requires explicit approval");
+   const s=active();if(!s.publicBackup)throw Error("no previous public snapshot");
+   requirePackage(s.publicBackup,"public");requirePackage(s.privateWorkspace,"private",s.publicBackup);
+   if(s.publicBackup.eventId!==s.publicPackage.eventId)throw Error("backup event mismatch");
+   return write({publicPackage:s.publicBackup,publicBackup:s.publicPackage});
+  },close(){store.close();}
+ };
+}
+
+
+

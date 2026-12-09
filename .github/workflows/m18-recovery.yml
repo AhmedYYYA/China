@@ -1,0 +1,34 @@
+name: M18 recovery checks
+on:
+  push:
+    branches: [recovery/m18-baseline]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulated-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Node runtime
+        run: node --version
+      - name: Compile standalone HTML and check source drift
+        run: node scripts/generate-m18-html.mjs --check
+      - name: Compiler negative and determinism tests
+        run: node tests/run-m18-generator.mjs
+      - name: Validate public artifact allowlist and hashes
+        run: node scripts/build-m18-public.mjs --check
+      - name: Run consolidated simulated suites
+        run: node tests/run-v1-consolidated.mjs
+      - name: Test deterministic packaging
+        run: |
+          node scripts/build-m18-public.mjs "$RUNNER_TEMP/tvp-build-a"
+          node scripts/build-m18-public.mjs "$RUNNER_TEMP/tvp-build-b"
+          diff -r "$RUNNER_TEMP/tvp-build-a" "$RUNNER_TEMP/tvp-build-b"
+      - name: Native Chromium library smoke (isolated local profile)
+        run: node tests/run-m18-native-library.mjs
